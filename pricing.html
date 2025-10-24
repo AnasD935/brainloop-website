@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Pricing</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f7f7f7;
+            margin: 0;
+            padding: 40px;
+        }
+
+        .pricing-container {
+            display: flex;
+            justify-content: center;
+            align-items: stretch;
+            gap: 20px;
+            flex-wrap: wrap; /* helps small screens */
+        }
+
+        .pricing-card {
+            background: white;
+            border-radius: 10px;
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+            flex: 1;
+            padding: 20px;
+            text-align: center;
+            transition: 0.3s ease;
+            min-width: 250px; /* prevents awkward shrinking */
+            max-width: 320px;
+        }
+
+        .pricing-card h2 {
+            color: #2e7d32;
+            text-transform: capitalize;
+        }
+
+        .price {
+            font-size: 32px;
+            font-weight: bold;
+            margin: 15px 0;
+            color: #2e7d32;
+        }
+
+        .features {
+            list-style: none;
+            padding: 0;
+            margin: 20px 0;
+        }
+
+        .features li {
+            margin: 8px 0;
+        }
+
+        .button {
+            background-color: #2e7d32;
+            color: white;
+            padding: 10px 20px;
+            border-radius: 5px;
+            text-decoration: none;
+            display: inline-block;
+            font-weight: bold;
+        }
+
+        .button:hover {
+            background-color: #256427;
+        }
+
+        .pricing-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 6px 15px rgba(0,0,0,0.2);
+        }
+
+        /* Highlight the middle plan */
+        .pricing-card:nth-child(2) {
+            border: 2px solid #2e7d32;
+            transform: scale(1.03);
+        }
+
+        @media (max-width: 768px) {
+            .pricing-container {
+                flex-direction: column;
+                align-items: center;
+            }
+
+            .pricing-card {
+                width: 80%;
+                max-width: none;
+            }
+        }
+    </style>
+</head>
+<body>
+
+<div class="pricing-container">
+    <div class="pricing-card">
+        <h2>Basic</h2>
+        <p class="price">Free</p>
+        <ul class="features">
+            <li>1 User</li>
+            <li>10GB Storage</li>
+            <li>Email Support</li>
+        </ul>
+        <a href="#" class="button">Choose Plan</a>
+    </div>
+
+    <div class="pricing-card">
+        <h2>Monthly</h2>
+        <p class="price">$20/mo</p>
+        <ul class="features">
+            <li>5 Users</li>
+            <li>100GB Storage</li>
+            <li>Priority Support</li>
+        </ul>
+        <a href="#" class="button">Choose Plan</a>
+    </div>
+
+    <div class="pricing-card">
+        <h2>Yearly</h2>
+        <p class="price">$192/year</p>
+        <ul class="features">
+            <li>Unlimited Users</li>
+            <li>1TB Storage</li>
+            <li>Dedicated Support</li>
+        </ul>
+        <a href="#" class="button">Choose Plan</a>
+    </div>
+
+
+</div>
+
+</body>
+</html>
