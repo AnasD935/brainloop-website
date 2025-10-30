@@ -9,7 +9,12 @@
         *{box-sizing:border-box}
         html,body{height:100%}
         body{margin:0;background:var(--bg);color:var(--text);font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,Ubuntu,"Helvetica Neue",Arial}
-        header{display:flex;align-items:center;justify-content:space-between;padding:.8rem 1rem;background:var(--panel);border-bottom:1px solid var(--border)}
+        header{display:flex;
+            align-items:center;
+            justify-content:space-between;
+            padding:.8rem 1rem;
+            background:var(--panel);
+            border-bottom:1px solid var(--border)}
         h1{font-size:1rem;margin:0;opacity:.95}
         .toolbar{display:flex;gap:.5rem;flex-wrap:wrap}
         button{background:#0e151b;color:var(--text);border:1px solid var(--border);padding:.5rem .8rem;border-radius:.5rem;font-weight:600;cursor:pointer}
@@ -45,7 +50,7 @@ for i in range(5):
     <div id="output" aria-live="polite"></div>
 </div>
 
-<!-- Load classic global build to avoid ESM export issues -->
+
 <script src="https://cdn.jsdelivr.net/pyodide/v0.24.1/full/pyodide.js"></script>
 <script>
     const outEl = document.getElementById('output');
