@@ -96,8 +96,7 @@
 
 <script>
     const API_URL = "https://openrouter.ai/api/v1/chat/completions";
-    const API_KEY = "YOUR_OPENROUTER_API_KEY"; // never commit this publicly
-
+    const API_KEY = process.env.OPENROUTER_API_KEY; // never commit this publicly
     const chatMessages = document.getElementById("chatMessages");
     const userInput = document.getElementById("userInput");
     const sendBtn = document.getElementById("sendBtn");
@@ -122,7 +121,9 @@
             const res = await fetch(API_URL, {
                 method: "POST",
                 headers: {
-                    "Authorization": `Bearer ${API_KEY}`,
+                    "Authorization": `Bearer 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
+
+`,
                     "HTTP-Referer": "https://your-site-url.com", // optional
                     "X-Title": "Your Site Name", // optional
                     "Content-Type": "application/json"
