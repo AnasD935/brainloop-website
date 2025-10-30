@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>LLM Chat (OpenRouter)</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: #f2f2f2;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+        }
+
+        .chat-box {
+            width: 380px;
+            height: 500px;
+            background: white;
+            border-radius: 10px;
+            display: flex;
+            flex-direction: column;
+            overflow: hidden;
+            box-shadow: 0 0 10px rgba(0,0,0,0.2);
+        }
+
+        .chat-header {
+            background: #0078d7;
+            color: white;
+            text-align: center;
+            padding: 10px;
+            font-weight: bold;
+        }
+
+        .chat-messages {
+            flex: 1;
+            padding: 10px;
+            overflow-y: auto;
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+            background: #fafafa;
+        }
+
+        .message {
+            max-width: 80%;
+            padding: 8px 12px;
+            border-radius: 10px;
+            word-wrap: break-word;
+        }
+
+        .user {
+            align-self: flex-end;
+            background: #dcf8c6;
+        }
+
+        .bot {
+            align-self: flex-start;
+            background: #e6e6e6;
+        }
+
+        .chat-input {
+            display: flex;
+            border-top: 1px solid #ddd;
+        }
+
+        .chat-input input {
+            flex: 1;
+            border: none;
+            padding: 10px;
+            outline: none;
+        }
+
+        .chat-input button {
+            background: #0078d7;
+            color: white;
+            border: none;
+            padding: 10px 15px;
+            cursor: pointer;
+        }
+
+        .chat-input button:hover {
+            background: #005fa3;
+        }
+    </style>
+</head>
+<body>
+<div class="chat-box">
+    <div class="chat-header">LLM Chat (OpenRouter)</div>
+    <div class="chat-messages" id="chatMessages"></div>
+    <div class="chat-input">
+        <input type="text" id="userInput" placeholder="Type your message...">
+        <button id="sendBtn">Send</button>
+    </div>
+</div>
+
+<script>
+    const API_URL = "https://openrouter.ai/api/v1/chat/completions";
+    const API_KEY = "YOUR_OPENROUTER_API_KEY"; // never commit this publicly
+
+    const chatMessages = document.getElementById("chatMessages");
+    const userInput = document.getElementById("userInput");
+    const sendBtn = document.getElementById("sendBtn");
+
+    function appendMessage(text, type) {
+        const div = document.createElement("div");
+        div.className = `message ${type}`;
+        div.textContent = text;
+        chatMessages.appendChild(div);
+        chatMessages.scrollTop = chatMessages.scrollHeight;
+    }
+
+    async function sendMessage() {
+        const message = userInput.value.trim();
+        if (!message) return;
+        appendMessage(message, "user");
+        userInput.value = "";
+
+        appendMessage("...", "bot"); // loading indicator
+
+        try {
+            const res = await fetch(API_URL, {
+                method: "POST",
+                headers: {
+                    "Authorization": `Bearer ${API_KEY}`,
+                    "HTTP-Referer": "https://your-site-url.com", // optional
+                    "X-Title": "Your Site Name", // optional
+                    "Content-Type": "application/json"
+                },
+                body: JSON.stringify({
+                    model: "cognitivecomputations/dolphin-mistral-24b-venice-edition:free",
+                    messages: [
+                        { role: "user", content: message }
+                    ]
+                })
+            });
+
+            const data = await res.json();
+            chatMessages.lastChild.remove(); // remove the "..." bubble
+
+            if (!res.ok) {
+                appendMessage(`Error ${res.status}: ${data.error?.message || "Unknown error"}`, "bot");
+                return;
+            }
+
+            const reply = data.choices?.[0]?.message?.content || "No reply.";
+            appendMessage(reply, "bot");
+        } catch (err) {
+            chatMessages.lastChild.remove();
+            appendMessage("Network error. Probably the LLM took a nap.", "bot");
+        }
+    }
+
+    sendBtn.addEventListener("click", sendMessage);
+    userInput.addEventListener("keypress", e => {
+        if (e.key === "Enter") sendMessage();
+    });
+</script>
+</body>
+</html>
