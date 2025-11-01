@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
-    <title>LLM Chat (OpenRouter)</title>
+    <title>LLM Chat (Direct Browser Call)</title>
     <style>
         body {
             font-family: Arial, sans-serif;
@@ -12,7 +12,6 @@
             align-items: center;
             height: 100vh;
         }
-
         .chat-box {
             width: 380px;
             height: 500px;
@@ -23,7 +22,6 @@
             overflow: hidden;
             box-shadow: 0 0 10px rgba(0,0,0,0.2);
         }
-
         .chat-header {
             background: #0078d7;
             color: white;
@@ -31,7 +29,6 @@
             padding: 10px;
             font-weight: bold;
         }
-
         .chat-messages {
             flex: 1;
             padding: 10px;
@@ -41,36 +38,24 @@
             gap: 10px;
             background: #fafafa;
         }
-
         .message {
             max-width: 80%;
             padding: 8px 12px;
             border-radius: 10px;
             word-wrap: break-word;
         }
-
-        .user {
-            align-self: flex-end;
-            background: #dcf8c6;
-        }
-
-        .bot {
-            align-self: flex-start;
-            background: #e6e6e6;
-        }
-
+        .user { align-self: flex-end; background: #dcf8c6; }
+        .bot { align-self: flex-start; background: #e6e6e6; }
         .chat-input {
             display: flex;
             border-top: 1px solid #ddd;
         }
-
         .chat-input input {
             flex: 1;
             border: none;
             padding: 10px;
             outline: none;
         }
-
         .chat-input button {
             background: #0078d7;
             color: white;
@@ -78,10 +63,7 @@
             padding: 10px 15px;
             cursor: pointer;
         }
-
-        .chat-input button:hover {
-            background: #005fa3;
-        }
+        .chat-input button:hover { background: #005fa3; }
     </style>
 </head>
 <body>
@@ -95,8 +77,10 @@
 </div>
 
 <script>
+    // yes, this key will be visible to anyone viewing the page
+    const API_KEY = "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";
     const API_URL = "https://openrouter.ai/api/v1/chat/completions";
-    const API_KEY = process.env.OPENROUTER_API_KEY; // never commit this publicly
+
     const chatMessages = document.getElementById("chatMessages");
     const userInput = document.getElementById("userInput");
     const sendBtn = document.getElementById("sendBtn");
@@ -115,40 +99,39 @@
         appendMessage(message, "user");
         userInput.value = "";
 
-        appendMessage("...", "bot"); // loading indicator
+        const loading = document.createElement("div");
+        loading.className = "message bot";
+        loading.textContent = "...";
+        chatMessages.appendChild(loading);
+        chatMessages.scrollTop = chatMessages.scrollHeight;
 
         try {
             const res = await fetch(API_URL, {
                 method: "POST",
                 headers: {
-                    "Authorization": `Bearer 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
-
-`,
-                    "HTTP-Referer": "https://your-site-url.com", // optional
-                    "X-Title": "Your Site Name", // optional
+                    "Authorization": `Bearer ${API_KEY}`,
+                    "HTTP-Referer": window.location.origin,
+                    "X-Title": "LLM Chat (Local)",
                     "Content-Type": "application/json"
                 },
                 body: JSON.stringify({
-                    model: "cognitivecomputations/dolphin-mistral-24b-venice-edition:free",
-                    messages: [
-                        { role: "user", content: message }
-                    ]
+                    model: "meta-llama/llama-3.2-3b-instruct:free",
+                    messages: [{ role: "user", content: message }]
                 })
             });
 
             const data = await res.json();
-            chatMessages.lastChild.remove(); // remove the "..." bubble
+            chatMessages.removeChild(loading);
 
             if (!res.ok) {
                 appendMessage(`Error ${res.status}: ${data.error?.message || "Unknown error"}`, "bot");
                 return;
             }
 
-            const reply = data.choices?.[0]?.message?.content || "No reply.";
-            appendMessage(reply, "bot");
+            appendMessage(data.choices?.[0]?.message?.content || "No reply.", "bot");
         } catch (err) {
-            chatMessages.lastChild.remove();
-            appendMessage("Network error. Probably the LLM took a nap.", "bot");
+            chatMessages.removeChild(loading);
+            appendMessage("Network error. Probably OpenRouter blocked browser calls.", "bot");
         }
     }
 
