@@ -3,29 +3,54 @@
 <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>Python Web Compiler — Pyodide (No-Worker, Fixed)</title>
+    <title>Python Web Compiler — Pyodide (Output Left)</title>
     <style>
-        :root { --bg:#0b0f14; --panel:#10161b; --muted:#9aa4b2; --text:#e5e7eb; --border:#1f2937; --good:#22c55e; --bad:#ef4444; }
+        :root {
+            --bg:#0b0f14; --panel:#10161b; --muted:#9aa4b2;
+            --text:#e5e7eb; --border:#1f2937;
+            --good:#22c55e; --bad:#ef4444;
+        }
         *{box-sizing:border-box}
         html,body{height:100%}
-        body{margin:0;background:var(--bg);color:var(--text);font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,Ubuntu,"Helvetica Neue",Arial}
-        header{display:flex;
-            align-items:center;
-            justify-content:space-between;
-            padding:.8rem 1rem;
-            background:var(--panel);
-            border-bottom:1px solid var(--border)}
+        body{
+            margin:0;background:var(--bg);color:var(--text);
+            font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,Ubuntu,"Helvetica Neue",Arial
+        }
+        header{
+            display:flex;align-items:center;justify-content:space-between;
+            padding:.8rem 1rem;background:var(--panel);border-bottom:1px solid var(--border)
+        }
         h1{font-size:1rem;margin:0;opacity:.95}
         .toolbar{display:flex;gap:.5rem;flex-wrap:wrap}
-        button{background:#0e151b;color:var(--text);border:1px solid var(--border);padding:.5rem .8rem;border-radius:.5rem;font-weight:600;cursor:pointer}
+        button{
+            background:#0e151b;color:var(--text);
+            border:1px solid var(--border);padding:.5rem .8rem;
+            border-radius:.5rem;font-weight:600;cursor:pointer
+        }
         button:hover{border-color:#22c55e}
-        .wrap{display:grid;grid-template-rows:1fr 42%;height:calc(100vh - 56px)}
-        textarea{width:100%;height:100%;resize:none;padding:1rem;background:#0a0f14;border:none;outline:none;color:#dbeafe;font:13.5px/1.45 ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,"Liberation Mono","Courier New",monospace}
-        #output{background:#06090d;border-top:1px solid var(--border);padding:.75rem;overflow:auto;white-space:pre-wrap;font:13.5px/1.5 ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,"Liberation Mono","Courier New",monospace}
+        .wrap{
+            display:grid;
+            grid-template-columns:40% 60%;   /* output left, editor right */
+            height:calc(100vh - 56px);
+        }
+        #output{
+            background:#06090d;border-right:1px solid var(--border);
+            padding:.75rem;overflow:auto;white-space:pre-wrap;
+            font:13.5px/1.5 ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,"Liberation Mono","Courier New",monospace
+        }
+        textarea{
+            width:100%;height:100%;resize:none;padding:1rem;
+            background:#0a0f14;border:none;outline:none;
+            color:#dbeafe;
+            font:13.5px/1.45 ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,"Liberation Mono","Courier New",monospace
+        }
         .line.err{color:#fca5a5}
         .line.out{color:#93c5fd}
         .status{font-size:.8rem;color:var(--muted)}
-        .test-result{margin:.15rem 0;padding:.25rem .5rem;border-radius:.35rem;border:1px solid var(--border)}
+        .test-result{
+            margin:.15rem 0;padding:.25rem .5rem;
+            border-radius:.35rem;border:1px solid var(--border)
+        }
         .pass{color:var(--good);border-color:#153a23;background:#0c1a13}
         .fail{color:#fca5a5;border-color:#3b1111;background:#160d0d}
     </style>
@@ -42,14 +67,11 @@
 </header>
 
 <div class="wrap">
-    <textarea id="editor"># Python in your browser. No servers. Have fun.
-print("Hello from Pyodide!")
-for i in range(5):
-    print(i)
-</textarea>
     <div id="output" aria-live="polite"></div>
+    <textarea id="editor"># Python in your browser. No servers. Have fun.
+name = input("What's your name? ")
+print("Hello,", name or "Anonymous!")</textarea>
 </div>
-
 
 <script src="https://cdn.jsdelivr.net/pyodide/v0.24.1/full/pyodide.js"></script>
 <script>
@@ -67,11 +89,22 @@ for i in range(5):
     let pyodide;
     (async function boot(){
         statusEl.textContent = 'loading Pyodide…';
-        // Use global loadPyodide from the classic script include
         pyodide = await loadPyodide({
             stdout: (t)=>write(t,'out'),
             stderr: (t)=>write(t,'err')
         });
+
+        // Override input() to avoid hanging
+        await pyodide.runPython(`
+import builtins, js
+def _js_input(prompt=''):
+    try:
+        return js.prompt(prompt) or ''
+    except Exception:
+        return ''
+builtins.input = _js_input
+`);
+
         statusEl.textContent = 'ready (Python ' + pyodide.runPython('import sys; sys.version.split()[0]') + ')';
     })();
 
@@ -87,13 +120,11 @@ for i in range(5):
 
     document.getElementById('clearBtn').onclick = ()=>{ outEl.textContent=''; };
 
-    // Simple tests: verifies print/loop, exception path, numpy availability via loadPackage
     document.getElementById('testsBtn').onclick = async ()=>{
         outEl.textContent = '';
         const results = [];
         const eq = (a,b)=> a === b;
 
-        // Test 1: basic stdout
         try{
             outEl.textContent = '';
             await pyodide.runPythonAsync('print("T1");\nfor i in range(3):\n    print(i)');
@@ -102,19 +133,14 @@ for i in range(5):
             results.push(['stdout basic', eq(got.trim(), expect) ]);
         }catch(e){ results.push(['stdout basic', false, String(e)]); }
 
-        // Clear between tests
         outEl.textContent = '';
-
-        // Test 2: exception surfaces to stderr
         try{
             await pyodide.runPythonAsync('raise ValueError("boom")');
             results.push(['exception path', false, 'no error thrown']);
         }catch(e){
-            // pyodide throws to JS; we mark pass if ValueError appears
             results.push(['exception path', /ValueError/.test(String(e))]);
         }
 
-        // Test 3: numpy via loadPackage works
         try{
             outEl.textContent = '';
             await pyodide.loadPackage('numpy');
@@ -122,7 +148,6 @@ for i in range(5):
             results.push(['numpy loadPackage', eq(String(sum), '15')]);
         }catch(e){ results.push(['numpy loadPackage', false, String(e)]); }
 
-        // Report
         results.forEach(([name, pass, info])=>{
             const div = document.createElement('div');
             div.className = 'test-result ' + (pass ? 'pass' : 'fail');
