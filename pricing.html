@@ -8,7 +8,7 @@
             font-family: Arial, sans-serif;
             background-color: #f7f7f7;
             margin: 0;
-            padding: 40px;
+            padding: 100px;
         }
 
         .pricing-container {
@@ -16,7 +16,7 @@
             justify-content: center;
             align-items: stretch;
             gap: 20px;
-            flex-wrap: wrap; /* helps small screens */
+            flex-wrap: wrap;
         }
 
         .pricing-card {
@@ -27,7 +27,7 @@
             padding: 20px;
             text-align: center;
             transition: 0.3s ease;
-            min-width: 250px; /* prevents awkward shrinking */
+            min-width: 250px;
             max-width: 320px;
         }
 
@@ -72,7 +72,6 @@
             box-shadow: 0 6px 15px rgba(0,0,0,0.2);
         }
 
-        /* Highlight the middle plan */
         .pricing-card:nth-child(2) {
             border: 2px solid #2e7d32;
             transform: scale(1.03);
@@ -89,6 +88,64 @@
                 max-width: none;
             }
         }
+
+        /* Table styling */
+        h1 {
+            text-align: center;
+            color: #2e7d32;
+            margin: 80px 0 30px;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            background: white;
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+            border-radius: 10px;
+            overflow: hidden;
+        }
+
+        th, td {
+            padding: 15px;
+            text-align: center;
+            border-bottom: 1px solid #ddd;
+        }
+
+        th {
+            background-color: #2e7d32;
+            color: white;
+            font-size: 18px;
+        }
+
+        tr:nth-child(even) {
+            background-color: #f2f2f2;
+        }
+
+        .yes {
+            color: #2e7d32;
+            font-weight: bold;
+        }
+
+        .no {
+            color: #888;
+        }
+
+        .coming {
+            color: #999;
+            font-style: italic;
+        }
+
+        .price-table {
+            font-weight: bold;
+            font-size: 20px;
+        }
+
+        @media (max-width: 768px) {
+            table {
+                font-size: 14px;
+            }
+        }
+
     </style>
 </head>
 <body>
@@ -98,9 +155,12 @@
         <h2>Basic</h2>
         <p class="price">Free</p>
         <ul class="features">
-            <li>1 User</li>
-            <li>10GB Storage</li>
-            <li>Email Support</li>
+            <li>Limited courses</li>
+            <li>No certificate</li>
+            <li>No sandbox access</li>
+            <li>Limited challenges</li>
+            <li>Basic dashboard (progress only)</li>
+            <li>Limited AI usage</li>
         </ul>
         <a href="#" class="button">Choose Plan</a>
     </div>
@@ -109,9 +169,12 @@
         <h2>Monthly</h2>
         <p class="price">$20/mo</p>
         <ul class="features">
-            <li>5 Users</li>
-            <li>100GB Storage</li>
-            <li>Priority Support</li>
+            <li>All courses unlocked</li>
+            <li>Certificates per course</li>
+            <li>Full sandbox access</li>
+            <li>All challenges unlocked</li>
+            <li>Full dashboard with badges</li>
+            <li>Unlimited AI Assistance</li>
         </ul>
         <a href="#" class="button">Choose Plan</a>
     </div>
@@ -120,15 +183,78 @@
         <h2>Yearly</h2>
         <p class="price">$192/year</p>
         <ul class="features">
-            <li>Unlimited Users</li>
-            <li>1TB Storage</li>
-            <li>Dedicated Support</li>
+            <li>All monthly features</li>
+            <li>Extra premium certificate</li>
+            <li>Priority AI mode</li>
         </ul>
         <a href="#" class="button">Choose Plan</a>
     </div>
-
-
 </div>
+
+<h1>Compare Plans</h1>
+
+<table>
+    <tr>
+        <th>Feature</th>
+        <th>Basic</th>
+        <th>Monthly</th>
+        <th>Yearly</th>
+    </tr>
+    <tr>
+        <td>Price</td>
+        <td class="price-table">Free</td>
+        <td class="price-table">$20/mo</td>
+        <td class="price-table">$192/yr</td>
+    </tr>
+    <tr>
+        <td>Courses</td>
+        <td class="no">Limited (easy + mid-lessons)</td>
+        <td class="yes">✔ All unlocked</td>
+        <td class="yes">✔ All unlocked</td>
+    </tr>
+    <tr>
+        <td>Certificates</td>
+        <td class="no">✖ None</td>
+        <td class="yes">✔ Course certificates</td>
+        <td class="yes">✔ + Premium certificate</td>
+    </tr>
+    <tr>
+        <td>Sandbox</td>
+        <td class="no">✖ No</td>
+        <td class="yes">✔ Full access</td>
+        <td class="yes">✔ Full access</td>
+    </tr>
+    <tr>
+        <td>Challenges</td>
+        <td class="no">✖ Limited</td>
+        <td class="yes">✔ All levels</td>
+        <td class="yes">✔ All levels</td>
+    </tr>
+    <tr>
+        <td>Dashboard (Skill / Level / Progress / Badges)</td>
+        <td class="no">Partial (progress only)</td>
+        <td class="yes">✔ Full dashboard</td>
+        <td class="yes">✔ Full + bonus badges</td>
+    </tr>
+    <tr>
+        <td>AI Assistant</td>
+        <td class="no">✖ Limited</td>
+        <td class="yes">✔ Unlimited</td>
+        <td class="yes">✔ Unlimited + Priority mode</td>
+    </tr>
+    <tr>
+        <td>Rooms</td>
+        <td class="coming">🚧 Coming Soon</td>
+        <td class="coming">🚧 Beta access soon</td>
+        <td class="yes">✔ Early access</td>
+    </tr>
+    <tr>
+        <td>Community</td>
+        <td class="no">✖ View only</td>
+        <td class="yes">✔ Post & Comment</td>
+        <td class="yes">✔ Moderator tools</td>
+    </tr>
+</table>
 
 </body>
 </html>
