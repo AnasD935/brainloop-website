@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Python Course Admin Panel</title>
+    <style>
+        body { margin:0; font-family:Arial, sans-serif; background:#f5f5f5; color:#222; }
+        .sidebar {
+            position:fixed; top:0; left:0; width:230px; height:100vh;
+            background:#1e1e2f; color:#fff; padding:20px 0;
+        }
+        .sidebar h2 { text-align:center; margin-bottom:30px; }
+        .sidebar a {
+            display:block; color:#fff; text-decoration:none;
+            padding:12px 20px; transition:0.3s;
+        }
+        .sidebar a:hover { background:#343450; }
+        .content {
+            margin-left:230px; padding:25px;
+        }
+        .header {
+            background:#fff; padding:15px 25px; margin-bottom:20px;
+            box-shadow:0 2px 4px rgba(0,0,0,0.1); display:flex; justify-content:space-between; align-items:center;
+        }
+        .dashboard-cards {
+            display:grid; grid-template-columns:repeat(auto-fit,minmax(220px,1fr)); gap:20px;
+        }
+        .card {
+            background:#fff; border-radius:10px; padding:20px; box-shadow:0 2px 6px rgba(0,0,0,0.1);
+        }
+        .card h3 { margin:0; font-size:22px; color:#333; }
+        .card p { margin-top:8px; color:#777; }
+        table {
+            width:100%; border-collapse:collapse; margin-top:20px; background:#fff; box-shadow:0 2px 6px rgba(0,0,0,0.1);
+        }
+        th, td { padding:12px; text-align:left; border-bottom:1px solid #ddd; }
+        th { background:#f0f0f0; }
+        button {
+            background:#2d89ef; border:none; color:#fff; padding:8px 12px;
+            border-radius:5px; cursor:pointer; transition:0.3s;
+        }
+        button:hover { background:#1868c3; }
+    </style>
+</head>
+<body>
+
+<div class="sidebar">
+    <h2>Admin</h2>
+    <a href="#dashboard">Dashboard</a>
+    <a href="#courses">Courses</a>
+    <a href="#students">Students</a>
+    <a href="#quizzes">Quizzes</a>
+    <a href="#certificates">Certificates</a>
+    <a href="#community">Community</a>
+    <a href="#payments">Payments</a>
+    <a href="#settings">Settings</a>
+    <a href="#logout">Logout</a>
+</div>
+
+<div class="content">
+    <div class="header">
+        <h1>Admin Dashboard</h1>
+        <span id="datetime"></span>
+    </div>
+
+    <!-- Dashboard -->
+    <section id="dashboard">
+        <div class="dashboard-cards">
+            <div class="card">
+                <h3>1,254</h3>
+                <p>Total Students</p>
+            </div>
+            <div class="card">
+                <h3>18</h3>
+                <p>Active Courses</p>
+            </div>
+            <div class="card">
+                <h3>352</h3>
+                <p>Quizzes Taken Today</p>
+            </div>
+            <div class="card">
+                <h3>87%</h3>
+                <p>Avg Completion Rate</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Courses -->
+    <section id="courses">
+        <h2>Course Management</h2>
+        <button>Add New Course</button>
+        <table>
+            <tr><th>Course</th><th>Category</th><th>Status</th><th>Actions</th></tr>
+            <tr><td>Python Basics</td><td>Beginner</td><td>Published</td>
+                <td><button>Edit</button> <button>Delete</button></td></tr>
+            <tr><td>Advanced Functions</td><td>Intermediate</td><td>Draft</td>
+                <td><button>Edit</button> <button>Delete</button></td></tr>
+        </table>
+    </section>
+
+    <!-- Students -->
+    <section id="students">
+        <h2>Student Management</h2>
+        <button>Add Student</button>
+        <table>
+            <tr><th>Name</th><th>Email</th><th>Progress</th><th>Action</th></tr>
+            <tr><td>Mohammed Saeed</td><td>saeed@najah.edu</td><td>92%</td><td><button>View</button></td></tr>
+            <tr><td>Lina Code</td><td>lina@example.com</td><td>60%</td><td><button>View</button></td></tr>
+        </table>
+    </section>
+
+    <!-- Quizzes -->
+    <section id="quizzes">
+        <h2>Quiz Management</h2>
+        <button>Create New Quiz</button>
+        <table>
+            <tr><th>Quiz</th><th>Course</th><th>Attempts</th><th>Actions</th></tr>
+            <tr><td>If Statements</td><td>Python Basics</td><td>520</td><td><button>Edit</button></td></tr>
+            <tr><td>Functions Challenge</td><td>Advanced Functions</td><td>243</td><td><button>Edit</button></td></tr>
+        </table>
+    </section>
+
+    <!-- Certificates -->
+    <section id="certificates">
+        <h2>Certificates</h2>
+        <p>Generate and manage course completion certificates.</p>
+        <button>Generate Certificate</button>
+    </section>
+
+    <!-- Community -->
+    <section id="community">
+        <h2>Community Moderation</h2>
+        <table>
+            <tr><th>User</th><th>Comment</th><th>Action</th></tr>
+            <tr><td>Ali</td><td>“Can we use input() with int() together?”</td><td><button>Delete</button></td></tr>
+            <tr><td>Salma</td><td>“Loved the Functions section!”</td><td><button>Pin</button></td></tr>
+        </table>
+    </section>
+
+    <!-- Payments -->
+    <section id="payments">
+        <h2>Payments</h2>
+        <table>
+            <tr><th>Student</th><th>Course</th><th>Amount</th><th>Status</th></tr>
+            <tr><td>Yousef</td><td>Python Basics</td><td>$20</td><td>Paid</td></tr>
+            <tr><td>Lina</td><td>Functions Pro</td><td>$15</td><td>Pending</td></tr>
+        </table>
+    </section>
+
+    <!-- Settings -->
+    <section id="settings">
+        <h2>System Settings</h2>
+        <button>Backup Database</button>
+        <button>Manage Admins</button>
+    </section>
+</div>
+
+<script>
+    function updateDateTime() {
+        document.getElementById('datetime').textContent = new Date().toLocaleString();
+    }
+    setInterval(updateDateTime, 1000);
+    updateDateTime();
+</script>
+
+</body>
+</html>
