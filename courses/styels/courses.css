@@ -1,0 +1,132 @@
+/* ===== GLOBAL STYLES ===== */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f7f7f7;
+    color: #333;
+    margin: 30px;
+    line-height: 1.6;
+}
+
+/* ===== HEADINGS ===== */
+h1, h2 {
+    color: #2b5dff;
+    text-transform: capitalize;
+}
+
+p {
+    font-size: 1.1em;
+    margin: 20px 0;
+}
+
+/* ===== CODE BLOCKS ===== */
+code {
+    background-color: #eee;
+    padding: 3px 6px;
+    border-radius: 4px;
+    font-family: "Courier New", monospace;
+}
+
+/* ===== TABLES ===== */
+.table-container {
+    display: flex;
+    justify-content: flex-start;
+}
+
+table {
+    width: 60%;
+    border-collapse: collapse;
+    background: #fff;
+    border-radius: 10px;
+    overflow: hidden;
+    margin-top: 20px;
+}
+
+th, td {
+    padding: 15px;
+    text-align: left;
+    border-bottom: 1px solid #ddd;
+}
+
+th {
+    background-color: #2e7d32;
+    color: #fff;
+    font-size: 18px;
+}
+
+tr:nth-child(even) {
+    background-color: #f2f2f2;
+}
+
+/* ===== IMAGES ===== */
+.img-left, .img-left2 {
+    display: block;
+    float: left;
+    margin: 15px 20px 25px 0;
+    border-radius: 8px;
+    width: 100%;
+    height: auto;
+    image-rendering: crisp-edges;
+}
+
+.img-left {
+    max-width: 600px;
+}
+
+.img-left2 {
+    max-width: 1000px;
+}
+
+.clear {
+    clear: both;
+}
+
+/* ===== LESSON NAVIGATION ===== */
+.lesson-nav {
+    display: flex;
+    justify-content: space-between; /* places Prev on left, Next on right */
+    margin-top: 50px;
+    clear: both;
+}
+
+.next-btn, .prev-btn {
+    display: inline-block;
+    background-color: #2b5dff;
+    color: white;
+    padding: 12px 28px;
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: background 0.2s ease;
+}
+
+.next-btn:hover, .prev-btn:hover {
+    background-color: #1f46c2;
+}
+
+/* ===== FOOTER ===== */
+footer {
+    text-align: center;
+    margin-top: 50px;
+    font-size: 0.9em;
+    color: #666;
+}
+
+/* ===== RESPONSIVE DESIGN ===== */
+@media (max-width: 900px) {
+    table {
+        width: 90%;
+    }
+
+    .img-left, .img-left2 {
+        float: none;
+        display: block;
+        margin: 20px auto;
+        width: 90%;
+    }
+
+    .lesson-nav {
+        flex-direction: column;
+        align-items: center;
+        gap: 10px;
+    }
+}
