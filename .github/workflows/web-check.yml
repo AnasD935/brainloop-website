@@ -1,0 +1,152 @@
+name: "Web — quick checks"
+
+on:
+  push:
+    branches:
+      - main
+      - dev
+  pull_request:
+    branches:
+      - main
+      - dev
+
+permissions:
+  contents: write
+
+jobs:
+  quick-checks:
+    name: Quick static-site checks
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Confirm required files (non-fatal)
+        run: |
+          echo "Checking for important files..."
+          for file in index.html README.md; do
+            if [ -f "$file" ]; then
+              echo "FOUND: $file"
+            else
+              echo "::warning::Required file not found: $file"
+            fi
+          done
+          echo "Required-files check finished (warnings are non-fatal)."
+          exit 0
+
+      - name: HTML5 validation (W3C Nu Validator API — non-fatal)
+        run: |
+          echo "Searching for HTML files..."
+          html_files=$(git ls-files '*.html' || true)
+          if [ -z "$html_files" ]; then
+            echo "No HTML files to validate."
+            exit 0
+          fi
+
+          for f in $html_files; do
+            echo "Validating: $f"
+            resp=$(curl -s -H "Content-Type: text/html; charset=utf-8" --data-binary @"$f" "https://validator.w3.org/nu/?out=json")
+            if command -v jq >/dev/null 2>&1; then
+              errors=$(echo "$resp" | jq '.messages | map(select(.type=="error")) | length' || echo "0")
+              if [ "$errors" != "0" ]; then
+                echo "::warning file=$f::HTML validator found $errors error(s) in $f"
+                echo "$resp" | jq '.messages[]' || echo "$resp"
+              else
+                echo "OK: $f"
+              fi
+            else
+              if echo "$resp" | grep -q '"type":"error"'; then
+                echo "::warning file=$f::HTML validator reported issues for $f (jq not available for pretty output)"
+                echo "$resp"
+              else
+                echo "OK: $f"
+              fi
+            fi
+          done
+          exit 0
+
+      - name: CSS validation (W3C CSS Validator API — non-fatal)
+        run: |
+          echo "Searching for CSS files..."
+          css_files=$(git ls-files '*.css' || true)
+          if [ -z "$css_files" ]; then
+            echo "No CSS files to validate."
+            exit 0
+          fi
+
+          for f in $css_files; do
+            echo "Validating: $f"
+            resp=$(curl -s --data-urlencode "text@${f}" "https://jigsaw.w3.org/css-validator/validator?output=json")
+            if command -v jq >/dev/null 2>&1; then
+              errcount=$(echo "$resp" | jq '.cssvalidation.errors | length' 2>/dev/null || echo "0")
+              if [ "$errcount" != "0" ]; then
+                echo "::warning file=$f::CSS validator found $errcount error(s) in $f"
+                echo "$resp" | jq '.cssvalidation.errors' || echo "$resp"
+              else
+                echo "OK: $f"
+              fi
+            else
+              if echo "$resp" | grep -q '"errors":\s*\['; then
+                echo "::warning file=$f::CSS validator reported issues for $f (jq not available for pretty output)"
+                echo "$resp"
+              else
+                echo "OK: $f"
+              fi
+            fi
+          done
+          exit 0
+
+      - name: JavaScript lightweight syntax check (best-effort, non-fatal)
+        run: |
+          echo "Searching for JS files..."
+          js_files=$(git ls-files '*.js' || true)
+          if [ -z "$js_files" ]; then
+            echo "No JavaScript files to check."
+            exit 0
+          fi
+
+          if command -v node >/dev/null 2>&1; then
+            echo "Node.js detected — using node --check for syntax checks (non-fatal)."
+            for f in $js_files; do
+              echo "Checking $f"
+              if node --check "$f" 2>&1; then
+                echo "OK: $f"
+              else
+                echo "::warning file=$f::Node syntax check reported issues in $f (non-fatal)"
+              fi
+            done
+          else
+            echo "Node.js not available — running a lightweight heuristic (brace-balance) using Python (best-effort)."
+            for f in $js_files; do
+              echo "Heuristic-checking $f"
+              python3 - <<'PY' "$f"
+import sys
+p=sys.argv[1]
+try:
+    s=open(p, errors='ignore').read()
+except Exception:
+    print("ERROR reading", p)
+    sys.exit(0)
+b=0
+for i,ch in enumerate(s):
+    if ch=='{':
+        b+=1
+    elif ch=='}':
+        b-=1
+        if b<0:
+            print("UNEXPECTED_CLOSING_BRACE at", i)
+            sys.exit(1)
+if b!=0:
+    print("UNBALANCED_BRACES")
+    sys.exit(2)
+print("OK")
+PY
+              rc=$?
+              if [ $rc -eq 0 ]; then
+                echo "OK: $f"
+              else
+                echo "::warning file=$f::Heuristic JS check raised concerns in $f (non-fatal)"
+              fi
+            done
+          fi
+          exit 0
