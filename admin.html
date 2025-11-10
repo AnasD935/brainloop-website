@@ -43,7 +43,7 @@
         button:hover { background:#1868c3; }
     </style>
 </head>
-<body>
+
 
 <div class="sidebar">
     <h2>Admin</h2>
@@ -124,8 +124,11 @@
     <!-- Certificates -->
     <section id="certificates">
         <h2>Certificates</h2>
-        <p>Generate and manage course completion certificates.</p>
-        <button>Generate Certificate</button>
+        <p>Generate and download course completion certificates.</p>
+
+        <input type="text" id="studentName" placeholder="Enter Student Name"
+               style="padding:8px;border:1px solid #ccc;border-radius:4px;">
+        <button id="generateBtn">Generate Certificate</button>
     </section>
 
     <!-- Community -->
@@ -155,7 +158,8 @@
         <button>Manage Admins</button>
     </section>
 </div>
-
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+<script src="certificates.js"></script><body>
 <script>
     function updateDateTime() {
         document.getElementById('datetime').textContent = new Date().toLocaleString();
