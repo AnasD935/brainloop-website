@@ -1,4 +1,4 @@
-name: "Web — full static checks"
+name: "Web — full recursive checks"
 
 on:
   push:
@@ -10,35 +10,32 @@ permissions:
   contents: read
 
 jobs:
-  full-checks:
+  web-checks:
     runs-on: ubuntu-latest
 
     steps:
-      - name: Checkout repo
+      - name: Checkout repository
         uses: actions/checkout@v4
-
-      - name: List project files
-        run: ls -R .
 
       # ---------------------------------------------------
       # HTML VALIDATION
       # ---------------------------------------------------
-      - name: HTML validation (W3C API — non-fatal)
+      - name: Validate all HTML files recursively
         run: |
-          html_files=$(git ls-files '*.html' || true)
+          html_files=$(find . -type f -name "*.html")
           if [ -z "$html_files" ]; then
             echo "No HTML files found."
             exit 0
           fi
-
+          
           for f in $html_files; do
             echo "Validating HTML: $f"
             resp=$(curl -s -H "Content-Type: text/html; charset=utf-8" \
-                   --data-binary @"$f" \
-                   "https://validator.w3.org/nu/?out=text")
+                        --data-binary @"$f" \
+                        "https://validator.w3.org/nu/?out=text")
 
             if echo "$resp" | grep -qi "error"; then
-              echo "::warning file=$f::HTML validation issues detected:"
+              echo "::warning file=$f::HTML validation issues:"
               echo "$resp"
             else
               echo "OK: $f"
@@ -48,21 +45,21 @@ jobs:
       # ---------------------------------------------------
       # CSS VALIDATION
       # ---------------------------------------------------
-      - name: CSS validation (W3C API — non-fatal)
+      - name: Validate all CSS files recursively
         run: |
-          css_files=$(git ls-files '*.css' || true)
+          css_files=$(find . -type f -name "*.css")
           if [ -z "$css_files" ]; then
             echo "No CSS files found."
             exit 0
           fi
-
+          
           for f in $css_files; do
             echo "Validating CSS: $f"
             resp=$(curl -s --data-urlencode "text@${f}" \
-                   "https://jigsaw.w3.org/css-validator/validator?output=text")
+                        "https://jigsaw.w3.org/css-validator/validator?output=text")
 
             if echo "$resp" | grep -qi "Error"; then
-              echo "::warning file=$f::CSS validation issues detected:"
+              echo "::warning file=$f::CSS validation issues:"
               echo "$resp"
             else
               echo "OK: $f"
@@ -72,16 +69,15 @@ jobs:
       # ---------------------------------------------------
       # JAVASCRIPT SYNTAX CHECK
       # ---------------------------------------------------
-      - name: JS syntax check (node --check — non-fatal)
+      - name: Validate all JS syntax recursively
         run: |
-          js_files=$(git ls-files '*.js' || true)
+          js_files=$(find . -type f -name "*.js")
           if [ -z "$js_files" ]; then
             echo "No JS files found."
             exit 0
           fi
 
           if ! command -v node >/dev/null 2>&1; then
-            echo "Node not found — installing..."
             sudo apt-get update
             sudo apt-get install -y nodejs npm
           fi
@@ -91,6 +87,6 @@ jobs:
             if node --check "$f" 2>&1; then
               echo "OK: $f"
             else
-              echo "::warning file=$f::JavaScript syntax issue detected"
+              echo "::warning file=$f::JS syntax error"
             fi
           done
