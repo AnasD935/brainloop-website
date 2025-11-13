@@ -97,6 +97,7 @@ async function callGroq(text) {
         "explanation. Focus on the exact solution, best practice, and minimal words what is " + text;
     const res = await fetch("https://api.groq.com/openai/v1/chat/completions", {
         method: "POST",
+
         headers: {
             "Authorization": `Bearer ${GROQ_API_KEY}`,
             "Content-Type": "application/json"
