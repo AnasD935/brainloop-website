@@ -61,6 +61,8 @@
 <script>
     /* ------------ Groq API function (Browser Safe) ---------------- */
     async function callGroq(userMessage) {
+        let x = "You are a Python expert. Give short, clean answers. Use examples only when needed. Never use bold text or markdown decorations. Keep the answer minimal and Python-focused. Question: " + userMessage;
+
         const response = await fetch("https://api.groq.com/openai/v1/chat/completions", {
             method: "POST",
             headers: {
@@ -70,7 +72,7 @@
             body: JSON.stringify({
                 model: "moonshotai/kimi-k2-instruct-0905",
                 messages: [
-                    { role: "user", content: userMessage }
+                    { role: "user", content: x }
                 ],
                 temperature: 0.6,
                 max_tokens: 4096,

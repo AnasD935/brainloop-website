@@ -93,6 +93,8 @@ function appendMessage(text, type) {
 
 /* -------- Groq Request -------- */
 async function callGroq(text) {
+    let promt = "You are a Python expert. For every Python question, give direct, technically correct answer with no unnecessary " +
+        "explanation. Focus on the exact solution, best practice, and minimal words what is " + text;
     const res = await fetch("https://api.groq.com/openai/v1/chat/completions", {
         method: "POST",
         headers: {
@@ -102,7 +104,7 @@ async function callGroq(text) {
         body: JSON.stringify({
             model: MODEL_NAME,
             messages: [
-                { role: "user", content: text }
+                { role: "user", content: promt }
             ],
             temperature: 0.6,
             max_tokens: 4096
