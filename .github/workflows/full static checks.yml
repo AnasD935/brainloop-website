@@ -1,0 +1,96 @@
+name: "Web — full static checks"
+
+on:
+  push:
+    branches: [ main ]
+  pull_request:
+    branches: [ main ]
+
+permissions:
+  contents: read
+
+jobs:
+  full-checks:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repo
+        uses: actions/checkout@v4
+
+      - name: List project files
+        run: ls -R .
+
+      # ---------------------------------------------------
+      # HTML VALIDATION
+      # ---------------------------------------------------
+      - name: HTML validation (W3C API — non-fatal)
+        run: |
+          html_files=$(git ls-files '*.html' || true)
+          if [ -z "$html_files" ]; then
+            echo "No HTML files found."
+            exit 0
+          fi
+
+          for f in $html_files; do
+            echo "Validating HTML: $f"
+            resp=$(curl -s -H "Content-Type: text/html; charset=utf-8" \
+                   --data-binary @"$f" \
+                   "https://validator.w3.org/nu/?out=text")
+
+            if echo "$resp" | grep -qi "error"; then
+              echo "::warning file=$f::HTML validation issues detected:"
+              echo "$resp"
+            else
+              echo "OK: $f"
+            fi
+          done
+
+      # ---------------------------------------------------
+      # CSS VALIDATION
+      # ---------------------------------------------------
+      - name: CSS validation (W3C API — non-fatal)
+        run: |
+          css_files=$(git ls-files '*.css' || true)
+          if [ -z "$css_files" ]; then
+            echo "No CSS files found."
+            exit 0
+          fi
+
+          for f in $css_files; do
+            echo "Validating CSS: $f"
+            resp=$(curl -s --data-urlencode "text@${f}" \
+                   "https://jigsaw.w3.org/css-validator/validator?output=text")
+
+            if echo "$resp" | grep -qi "Error"; then
+              echo "::warning file=$f::CSS validation issues detected:"
+              echo "$resp"
+            else
+              echo "OK: $f"
+            fi
+          done
+
+      # ---------------------------------------------------
+      # JAVASCRIPT SYNTAX CHECK
+      # ---------------------------------------------------
+      - name: JS syntax check (node --check — non-fatal)
+        run: |
+          js_files=$(git ls-files '*.js' || true)
+          if [ -z "$js_files" ]; then
+            echo "No JS files found."
+            exit 0
+          fi
+
+          if ! command -v node >/dev/null 2>&1; then
+            echo "Node not found — installing..."
+            sudo apt-get update
+            sudo apt-get install -y nodejs npm
+          fi
+
+          for f in $js_files; do
+            echo "Checking JS syntax: $f"
+            if node --check "$f" 2>&1; then
+              echo "OK: $f"
+            else
+              echo "::warning file=$f::JavaScript syntax issue detected"
+            fi
+          done
