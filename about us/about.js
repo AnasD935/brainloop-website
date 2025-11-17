@@ -23,3 +23,4 @@ function flip(card) {
         gallery.classList.remove('active');
     }
 }
+
