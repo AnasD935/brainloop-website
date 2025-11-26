@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Password Reset Test</title>
+    <style>
+        body {
+            font-family: system-ui, sans-serif;
+            background: #f3f5f6;
+            display: flex;
+            justify-content: center;
+            padding-top: 80px;
+        }
+        form {
+            background: #fff;
+            padding: 22px;
+            width: 360px;
+            border-radius: 8px;
+            box-shadow: 0 0 12px rgba(0,0,0,0.1);
+        }
+        input {
+            width: 100%;
+            padding: 10px;
+            border: 1px solid #ccc;
+            border-radius: 6px;
+            margin-bottom: 12px;
+            font-size: 14px;
+        }
+        button {
+            width: 100%;
+            padding: 10px;
+            background: #3498db;
+            color: white;
+            border: none;
+            border-radius: 6px;
+            cursor: pointer;
+            font-size: 15px;
+        }
+        button:hover {
+            background: #2277b8;
+        }
+    </style>
+</head>
+<body>
+
+<form id="resetForm">
+    <h3>Password Reset</h3>
+    <input type="email" id="email" placeholder="Enter your email" required />
+    <button type="submit">Send Code</button>
+</form>
+
+<!-- EmailJS -->
+<script src="https://cdn.jsdelivr.net/npm/emailjs-com@3/dist/email.min.js"></script>
+<script>
+
+    emailjs.init("uPAaZaPgRMm3c5amk");
+
+    document.getElementById("resetForm").addEventListener("submit", function(e) {
+        e.preventDefault();
+
+        const code = Math.floor(100000 + Math.random() * 900000);
+
+        const params = {
+            to_email: document.getElementById("email").value.trim(),
+            code: code,
+            time: new Date().toLocaleString(),
+        };
+
+        console.log("Sending params:", params);
+
+        emailjs.send("service_joeltjp", "template_zimypjp", params)
+            .then(function() {
+                alert("Reset code sent: " + code);
+            })
+            .catch(function(error) {
+                console.error("EmailJS error:", error);
+                alert("Error sending reset code");
+            });
+    });
+</script>
+
+</body>
+</html>
