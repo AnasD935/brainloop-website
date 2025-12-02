@@ -26,11 +26,12 @@ ul {
 #content {
     display: flex;
     height: 92vh;
+    padding-inline: 100px;
 }
 
 #leftContent {
      /* border: 2px solid white;  */
-    flex: 2;
+    flex: 1;
 }
 
 #courseContent {
@@ -70,8 +71,15 @@ ul {
 }
 
 #dashBoard {
-    /* border: 2px solid white;  */
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    border: 7px solid #00E098;
+    margin: 20px;
+    border-radius: 15px; 
     flex: 2;
+    background: white;
+    margin-block: 34px;
 }
 
 .progress {
@@ -94,7 +102,6 @@ ul {
     position: relative;
 }
 
-/* Dot */
 .dot {
     display: flex;
     justify-content: center;
@@ -111,7 +118,7 @@ ul {
     transform: scale(1.1);
 }
 
-/* Line under each dot */
+
 .road::after {
     content: "";
     position: absolute;
@@ -119,11 +126,10 @@ ul {
     left: 50%;
     transform: translateX(-50%);
     width: 2px;
-    height: 205px; /* adjust if needed */
+    height: 205px; 
     background-color: #FFFFFF;
 }
 
-/* Remove the final line */
 .road:last-child::after {
     display: none;
 }
@@ -150,20 +156,20 @@ ul {
 
 .course-progress {
     flex: 2;
-    border: 2px solid black;
+    border: 1px solid #4a4a4a;
     width: 200px;
-    height: 20px; /* Moderate height */
+    height: 20px; 
     background: #e6e6e6;
-    border-radius: 12px; /* Slightly smaller radius for balance */
+    border-radius: 12px; 
     overflow: hidden;
     margin-top: 12px;
 }
 
 .course-progress-fill {
-    height: 100%; /* Fill full height of progress bar */
-    width: 40%; /* Example progress */
+    height: 100%; 
+    width: 40%; 
     background: #00e098;
-    border-radius: 12px; /* Match container radius */
+    border-radius: 12px; 
     transition: width 0.4s ease;
 }
 
@@ -173,4 +179,33 @@ ul {
     font-weight: 600;
     color: #00e098;
     margin-top: 6px;
+    margin-bottom: 10px;
 }
+
+.skillMtrx {
+  margin: 20px;
+  width: 200px;
+  height: 200px;
+  background: black; /* color you wanted */
+  clip-path: polygon(
+    50% 0%,   /* top */
+    100% 38%, /* top-right */
+    80% 100%, /* bottom-right */
+    20% 100%, /* bottom-left */
+    0% 38%    /* top-left */
+  );
+}
+
+.skillMtrxData {
+   width: 200px;
+  height: 200px;
+  background: #00e098;
+  clip-path: polygon(50% 0%, 100% 40%, 80% 100%, 20% 100%, 0% 40%);
+}
+
+.activity{
+    border-top: 2px solid #00e098;
+    width: 90%;
+    height: 52%;
+}
+
