@@ -29,16 +29,16 @@ ul {
 }
 
 #leftContent {
-    /* border: 2px solid white; */
-    flex: 1;
+     /* border: 2px solid white;  */
+    flex: 2;
 }
 
 #courseContent {
     display: flex;
-    flex: 2;
+    flex: 3;
     flex-wrap: wrap;
     height: 91vh;
-    border: 2px solid white;
+    /* border: 2px solid white; */
     justify-content: center;
     align-items: center;
 }
@@ -46,9 +46,11 @@ ul {
 .course {
     display: flex;
     background: white;
-    border-radius: 10px;
-    width: 470px;
-    height: 150px;
+    border-radius: 15px;
+    width: 450px;
+    height: 130px;
+    box-shadow: 5px 5px 5px #1E1E10;
+    margin-right: 50px;
 }
 
 .left {
@@ -58,7 +60,7 @@ ul {
     flex-direction: column;
     align-items: center; 
     background-color: #00E098;
-    border-radius: 10px 0px 0px 10px;
+    border-radius: 15px 0px 0px 15px;
     font-weight: 600;
     color: white;
 }
@@ -68,7 +70,107 @@ ul {
 }
 
 #dashBoard {
-    /* border: 2px solid white; */
-    flex: 1;
+    /* border: 2px solid white;  */
+    flex: 2;
 }
 
+.progress {
+    display: flex;
+    /* border: 2px solid white; */
+    width: 50px;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    gap: 170px;
+}
+
+.road {
+    margin-left: 10px;
+    display: flex;
+    width: 50px;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    position: relative;
+}
+
+/* Dot */
+.dot {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 25px;
+    height: 25px;
+    background-color: #00E098;
+    border-radius: 50%;
+    margin-bottom: 5px;
+    border: 3px white solid;
+    box-shadow:
+        0 0 5px 1px #00e098,
+        0 0 3px 2px rgba(0, 224, 152, 0.5);
+    transform: scale(1.1);
+}
+
+/* Line under each dot */
+.road::after {
+    content: "";
+    position: absolute;
+    top: 30px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 2px;
+    height: 205px; /* adjust if needed */
+    background-color: #FFFFFF;
+}
+
+/* Remove the final line */
+.road:last-child::after {
+    display: none;
+}
+
+.course:hover {
+    transform: translateY(-1px);
+}
+
+.dot.locked {
+    background: #00E098;
+}
+
+.right {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin: 0;
+    font-size: 14px;
+    line-height: 1.5;
+    color: #4a4a4a;
+    font-weight: 700;
+    opacity: 0.9;
+}
+
+.course-progress {
+    flex: 2;
+    border: 2px solid black;
+    width: 200px;
+    height: 20px; /* Moderate height */
+    background: #e6e6e6;
+    border-radius: 12px; /* Slightly smaller radius for balance */
+    overflow: hidden;
+    margin-top: 12px;
+}
+
+.course-progress-fill {
+    height: 100%; /* Fill full height of progress bar */
+    width: 40%; /* Example progress */
+    background: #00e098;
+    border-radius: 12px; /* Match container radius */
+    transition: width 0.4s ease;
+}
+
+
+.course-progress-text {
+    font-size: 13px;
+    font-weight: 600;
+    color: #00e098;
+    margin-top: 6px;
+}
