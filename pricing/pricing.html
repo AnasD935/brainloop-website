@@ -32,8 +32,8 @@
         }
 
         .pricing-card h2 {
-            color: #2e7d32;
             text-transform: capitalize;
+            color: #2e7d32;
         }
 
         .price {
@@ -41,6 +41,21 @@
             font-weight: bold;
             margin: 15px 0;
             color: #2e7d32;
+            display: inline-block;
+            transition: 0.3s ease;
+        }
+
+        /* Card hover lift */
+        .pricing-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 6px 15px rgba(0,0,0,0.2);
+        }
+
+        /* Price hover effect */
+        .pricing-card:hover .price {
+            transform: scale(1.25);
+            color: #1b5e20;
+            text-shadow: 0 0 10px rgba(46,125,50,0.4);
         }
 
         .features {
@@ -54,27 +69,48 @@
         }
 
         .button {
-            background-color: #2e7d32;
-            color: white;
+            background-color: white;
             padding: 10px 20px;
             border-radius: 5px;
             text-decoration: none;
             display: inline-block;
             font-weight: bold;
+            border: 1px solid #2e7d32;
+            color: #2e7d32;
         }
 
         .button:hover {
             background-color: #256427;
+            color: white;
         }
 
-        .pricing-card:hover {
-            transform: translateY(-5px);
-            box-shadow: 0 6px 15px rgba(0,0,0,0.2);
-        }
-
+        /* 👑 Highlight middle plan */
         .pricing-card:nth-child(2) {
+            background-color: #2e7d32;
+            color: white;
+            transform: scale(1.07);
             border: 2px solid #2e7d32;
-            transform: scale(1.03);
+        }
+
+        .pricing-card:nth-child(2) h2,
+        .pricing-card:nth-child(2) .price,
+        .pricing-card:nth-child(2) .features li {
+            color: white;
+        }
+
+        .pricing-card:nth-child(2) .button {
+            background: white;
+            color: #2e7d32;
+        }
+
+        .pricing-card:nth-child(2) .button:hover {
+            background: #e8e8e8;
+            color: #1b5e20;
+        }
+
+        .pricing-card:nth-child(2):hover {
+            transform: scale(1.1);
+            box-shadow: 0 6px 18px rgba(0,0,0,0.25);
         }
 
         @media (max-width: 768px) {
@@ -89,7 +125,6 @@
             }
         }
 
-        /* Table styling */
         h1 {
             text-align: center;
             color: #2e7d32;
@@ -145,12 +180,13 @@
                 font-size: 14px;
             }
         }
-
     </style>
 </head>
 <body>
 
 <div class="pricing-container">
+
+    <!-- FREE PLAN -->
     <div class="pricing-card">
         <h2>Basic</h2>
         <p class="price">Free</p>
@@ -162,9 +198,10 @@
             <li>Basic dashboard (progress only)</li>
             <li>Limited AI usage</li>
         </ul>
-        <a href="#" class="button">Choose Plan</a>
+        <a href="payment.html?plan=basic&amount=0" class="button">Choose Plan</a>
     </div>
 
+    <!-- MONTHLY -->
     <div class="pricing-card">
         <h2>Monthly</h2>
         <p class="price">$20/mo</p>
@@ -176,9 +213,10 @@
             <li>Full dashboard with badges</li>
             <li>Unlimited AI Assistance</li>
         </ul>
-        <a href="#" class="button">Choose Plan</a>
+        <a href="payment.html?plan=monthly&amount=20" class="button">Choose Plan</a>
     </div>
 
+    <!-- YEARLY -->
     <div class="pricing-card">
         <h2>Yearly</h2>
         <p class="price">$192/year</p>
@@ -187,7 +225,7 @@
             <li>Extra premium certificate</li>
             <li>Priority AI mode</li>
         </ul>
-        <a href="#" class="button">Choose Plan</a>
+        <a href="payment.html?plan=yearly&amount=192" class="button">Choose Plan</a>
     </div>
 </div>
 
@@ -231,8 +269,8 @@
         <td class="yes">✔ All levels</td>
     </tr>
     <tr>
-        <td>Dashboard (Skill / Level / Progress / Badges)</td>
-        <td class="no">Partial (progress only)</td>
+        <td>Dashboard</td>
+        <td class="no">Progress only</td>
         <td class="yes">✔ Full dashboard</td>
         <td class="yes">✔ Full + bonus badges</td>
     </tr>
