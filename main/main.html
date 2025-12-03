@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="style.css" rel="stylesheet">
+    <title>main</title>
+    <script type="text/javascript" src="https://www.gstatic.com/charts/loader.js"></script>
+<script type="text/javascript">
+  google.charts.load('current', {'packages':['corechart']});
+  google.charts.setOnLoadCallback(drawChart);
+
+  function drawChart() {
+    var data = google.visualization.arrayToDataTable([
+      ['Day', 'Score'],
+      ['Sat',  20],
+      ['Sun',  14],
+      ['Mon',  16],
+      ['Tue',  9],
+      ['Wed',  17],
+      ['Thu',  11],
+      ['Fri',  13]
+    ]);
+
+    var options = {
+      title: 'Weekly Activity',
+      hAxis: {
+        title: 'Days',
+        titleTextStyle: {color: '#333'}
+      },
+      vAxis: {minValue: 0},
+      colors: ['#00E098'], // main theme color
+      areaOpacity: 0.3, // transparency for gradient feel
+      curveType: 'function', // smooth lines
+      legend: { position: 'none' }
+    };
+
+    var chart = new google.visualization.AreaChart(document.getElementById('chart_div'));
+    chart.draw(data, options);
+  }
+</script>
+</head>
+<body>
+    <div id="bar">
+        <ul>
+            <li>Courses</li>
+            <li>Problem solving</li>
+            <li>Rooms</li>
+            <li>Sandbox</li>
+        </ul>
+        <img id="profile" src="../img/user.png" height="35" width="35" style=" margin: 8px 24px 8px 0px;">
+        
+    </div>
+    <div id="content">
+        <!-- <div id="leftContent">
+
+        </div> -->
+
+        <div class="progress">
+            <div class="road">
+                <div class="dot">
+
+                </div>
+                
+            </div>
+            <div class="road">
+                <div class="dot">
+                    <img src="../img/lock.png" width="13px" height="16px">
+                </div>
+                
+            </div>
+            <div class="road">
+                <div class="dot">
+                    <img src="../img/lock.png" width="13px" height="16px">
+                </div>
+                
+            </div>
+        </div>
+
+        <div id="courseContent">
+            
+            <div class="course">
+                <div class="left">
+                    <div style="font-size: 14px; margin: 13px 47px 0px 0px;">COURSE</div>
+                    <div style="font-size: 20px; margin: 10px 0px 0px 6px;">Intermediate</div>
+                    <img src="../img/arrow.png" height="60" width="40">
+                </div>
+                <div class="right">
+                    <p style="padding-left: 10px;">
+                        Learn the fundamentals of Python, Perfect for absolute beginners!
+                    </p>
+                    <div class="course-progress">
+                    <div class="course-progress-fill" style="width: 40%;"></div>
+                    </div>
+                    <div class="course-progress-text">40% completed</div>
+                </div>
+            </div>
+            <div class="course">
+                <div class="left">
+                    <div style="font-size: 14px; margin: 13px 47px 0px 0px;">COURSE</div>
+                    <div style="font-size: 20px; margin: 10px 0px 0px 6px;">Intermediate</div>
+                    <img src="../img/arrow.png" height="60" width="40">
+                </div>
+                <div class="right">
+                    <p style="padding-left: 10px;">
+                        Strengthen your logic and coding skills by solving real challenges!
+                    </p>
+                    <div class="course-progress">
+                    <div class="course-progress-fill" style="width: 0%;"></div>
+                    </div>
+                    <div class="course-progress-text">0% completed</div>
+                </div>
+            </div>
+            <div class="course">
+                <div class="left">
+                    <div style="font-size: 14px; margin: 13px 47px 0px 0px;">COURSE</div>
+                    <div style="font-size: 20px; margin-top: 10px;">Professional</div>
+                    <img  src="../img/arrow.png" height="60" width="40">
+                </div>
+                <div class="right">
+                    <p style="padding-left: 10px;">
+                        Master advanced Python concepts to prepare for professional development!
+                    </p>
+                    <div class="course-progress">
+                    <div class="course-progress-fill" style="width: 0%;"></div>
+                    </div>
+                    <div class="course-progress-text">0% completed</div>
+                </div>
+            </div>
+        </div>
+
+        <div id="dashBoard">
+            <div class="skillMtrx">
+                
+            </div>
+            <div class="skillMtrx" style="background-color: white; height: 198px; width: 198px; position: absolute; margin-top: 21px;">
+
+            </div>
+            <div class="skillMtrx" style=" height: 140px; width: 140px; position: absolute; margin-top: 53px;">
+
+            </div>
+            <div class="skillMtrx" style=" background-color: white; height: 138px; width: 138px; position: absolute; margin-top: 54px;">
+
+            </div>
+            <div class="skillMtrx" style=" height: 90px; width: 90px; position: absolute; margin-top: 80px;">
+
+            </div>  
+            <div class="skillMtrx" style=" background-color: white;height: 88px; width: 88px; position: absolute; margin-top: 81px;">
+
+            </div>
+             
+            <div class="activity">
+                <div id="chart_div" style="width: 100%; height: 100%;"></div>
+            </div>
+        </div>
+    </div>
+    
+</body>
+</html>
