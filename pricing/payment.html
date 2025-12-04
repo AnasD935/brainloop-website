@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Payment Card Form</title>
+    <link rel="stylesheet" href="visa.css">
+
+</head>
+<body>
+
+<div class="layout">
+
+    <div class="credit-card">
+        <div class="front card-face">
+            <div class="chip"></div>
+            <div class="card-number-display">#### #### #### ####</div>
+            <div class="card-holder">
+                <label>Card Holder</label>
+                <div class="card-holder-name">FULL NAME</div>
+            </div>
+            <div class="card-exp">
+                <label>Expires</label>
+                <div class="exp-date">MM/YY</div>
+            </div>
+        </div>
+
+        <div class="back card-face">
+            <div class="stripe"></div>
+            <div class="cvv-box">***</div>
+        </div>
+    </div>
+
+    <form id="paymentForm">
+
+        <!-- 🔥 Here is the plan + amount area -->
+        <h3 id="selected-plan"></h3>
+        <h2 id="selected-amount"></h2>
+
+        <label>Name on Card</label>
+        <input type="text" id="name" placeholder="John Doe" required>
+
+        <label>Card Number</label>
+        <input type="text" id="cardnumber" maxlength="19" placeholder="1234 5678 9012 3456" required>
+
+        <label>Expiration (MM/YY)</label>
+        <input type="text" id="exp" maxlength="5" placeholder="10/27" required>
+
+        <label>CVV</label>
+        <input type="password" id="cvv" maxlength="3" placeholder="123" required>
+
+        <button type="submit">Confirm Payment</button>
+
+        <p id="error" style="color:red;"></p>
+        <p id="success" style="color:green;"></p>
+    </form>
+
+</div>
+
+
+<script src="cheak.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/emailjs-com@3/dist/email.min.js"></script>
+<script>
+    emailjs.init("uPAaZaPgRMm3c5amk");
+</script>
+</body>
+</html>
