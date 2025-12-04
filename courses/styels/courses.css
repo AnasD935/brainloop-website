@@ -1,86 +1,79 @@
-/* ===== GLOBAL STYLES ===== */
+@import url('https://fonts.googleapis.com/css?family=Montserrat:400,600');
 body {
-    font-family: Arial, sans-serif;
-    background-color: #f7f7f7;
-    color: #333;
-    margin: 30px;
-    line-height: 1.6;
+    padding: 0px;
+    margin: 0px;
+    background-color: #1E1E1E;
+    font-family: 'Montserrat', sans-serif;
+    color: white;
+
 }
 
-/* ===== HEADINGS ===== */
-h1, h2 {
-    color: #2b5dff;
-    text-transform: capitalize;
+a {
+    text-decoration: none;
+    color: white;
 }
 
-p {
-    font-size: 1.1em;
-    margin: 20px 0;
-}
-
-/* ===== CODE BLOCKS ===== */
-code {
-    background-color: #eee;
-    padding: 3px 6px;
-    border-radius: 4px;
-    font-family: "Courier New", monospace;
-}
-
-/* ===== TABLES ===== */
-.table-container {
+.barList{
     display: flex;
-    justify-content: flex-start;
+    list-style-type: none;
+    margin: 0px;
+    padding: 15px 0px 15px 15px;
+    gap: 25px;
+    font-weight: 600;
+    color: #FFFFFF;
+
 }
 
-table {
-    width: 60%;
-    border-collapse: collapse;
-    background: #fff;
-    border-radius: 10px;
-    overflow: hidden;
-    margin-top: 20px;
+#bar {
+    display: flex;
+    justify-content: space-between;
+    background-color: #00E098;
+    height: 50px;
+    align-items: center;   /* vertical centering */
 }
 
-th, td {
-    padding: 15px;
-    text-align: left;
-    border-bottom: 1px solid #ddd;
+.barList li {
+    display: flex;
+    align-items: center;   /* makes the logo inside li align too */
 }
 
-th {
-    background-color: #2e7d32;
-    color: #fff;
-    font-size: 18px;
+.block{
+    display: flex;
+    justify-content: end;
 }
 
-tr:nth-child(even) {
-    background-color: #f2f2f2;
+.left{
+    flex: 1;
 }
 
-/* ===== IMAGES ===== */
-.img-left, .img-left2 {
-    display: block;
-    float: left;
-    margin: 15px 20px 25px 0;
-    border-radius: 8px;
-    width: 100%;
-    height: auto;
-    image-rendering: crisp-edges;
+.content{
+    display: flex;
+    flex: 2;
+    margin-inline: 270px;
+    margin-block: 50px;
+    flex-direction: column;
 }
 
-.img-left {
-    max-width: 600px;
+.navigate{
+    margin-top: 100px;
+    margin-right: 100px;
+    position: fixed;
+    flex: 1;
 }
 
-.img-left2 {
-    max-width: 1000px;
+.listNav{
+    border-left: 2px #00E098 solid;
+    display: flex;
+    flex-direction: column;
+    height: 200px;
+    list-style-type: none;
+    margin: 0px;
+    padding: 15px 0px 15px 24px;
+    gap: 25px;
+    font-weight: 600;
+    color: #FFFFFF;
 }
 
-.clear {
-    clear: both;
-}
-
-/* ===== LESSON NAVIGATION ===== */
 .lesson-nav {
     display: flex;
     justify-content: space-between; /* places Prev on left, Next on right */
@@ -89,44 +82,21 @@ tr:nth-child(even) {
 }
 
 .next-btn, .prev-btn {
-    display: inline-block;
-    background-color: #2b5dff;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 50px;
+    text-align: center;
+    background-color: #00E098;
     color: white;
     padding: 12px 28px;
     border-radius: 8px;
     text-decoration: none;
     font-weight: bold;
     transition: background 0.2s ease;
+    width: 170px;
 }
 
 .next-btn:hover, .prev-btn:hover {
     background-color: #1f46c2;
-}
-
-/* ===== FOOTER ===== */
-footer {
-    text-align: center;
-    margin-top: 50px;
-    font-size: 0.9em;
-    color: #666;
-}
-
-/* ===== RESPONSIVE DESIGN ===== */
-@media (max-width: 900px) {
-    table {
-        width: 90%;
-    }
-
-    .img-left, .img-left2 {
-        float: none;
-        display: block;
-        margin: 20px auto;
-        width: 90%;
-    }
-
-    .lesson-nav {
-        flex-direction: column;
-        align-items: center;
-        gap: 10px;
-    }
 }
