@@ -1,0 +1,228 @@
+@import url('https://fonts.googleapis.com/css?family=Montserrat:400,600');
+body {
+    padding: 0px;
+    margin: 0px;
+    background-color: #1E1E1E;
+    font-family: 'Montserrat', sans-serif;
+}
+
+ul {
+    display: flex;
+    list-style-type: none;
+    margin: 0px;
+    padding: 15px 0px 15px 24px;
+    gap: 25px;
+    font-weight: 600;
+    color: #FFFFFF;
+}
+
+.barList{
+    display: flex;
+    list-style-type: none;
+    margin: 0px;
+    padding: 15px 0px 15px 15px;
+    gap: 25px;
+    font-weight: 600;
+    color: #FFFFFF;
+
+}
+
+#bar {
+    display: flex;
+    justify-content: space-between;
+    background-color: #00E098;
+    height: 50px;
+    align-items: center;   /* vertical centering */
+}
+
+.barList li {
+    display: flex;
+    align-items: center;   /* makes the logo inside li align too */
+}
+
+#content {
+    display: flex;
+    height: 92vh;
+    padding-inline: 100px;
+}
+
+#leftContent {
+     /* border: 2px solid white;  */
+    flex: 1;
+}
+
+#courseContent {
+    display: flex;
+    flex: 3;
+    flex-wrap: wrap;
+    height: 91vh;
+    /* border: 2px solid white; */
+    justify-content: center;
+    align-items: center;
+}
+
+.course {
+    display: flex;
+    background: white;
+    border-radius: 15px;
+    width: 450px;
+    height: 130px;
+    box-shadow: 5px 5px 5px #1E1E10;
+    margin-right: 50px;
+}
+
+.left {
+    display: flex;
+    flex: 1;
+    flex-wrap: wrap;
+    flex-direction: column;
+    align-items: center; 
+    background-color: #00E098;
+    border-radius: 15px 0px 0px 15px;
+    font-weight: 600;
+    color: white;
+}
+
+.right {
+    flex: 2;
+}
+
+#dashBoard {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    border: 7px solid #00E098;
+    margin: 20px;
+    border-radius: 15px; 
+    flex: 2;
+    background: white;
+    margin-block: 34px;
+}
+
+.progress {
+    display: flex;
+    /* border: 2px solid white; */
+    width: 50px;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    gap: 170px;
+}
+
+.road {
+    margin-left: 10px;
+    display: flex;
+    width: 50px;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    position: relative;
+}
+
+.dot {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 25px;
+    height: 25px;
+    background-color: #00E098;
+    border-radius: 50%;
+    margin-bottom: 5px;
+    border: 3px white solid;
+    box-shadow:
+        0 0 5px 1px #00e098,
+        0 0 3px 2px rgba(0, 224, 152, 0.5);
+    transform: scale(1.1);
+}
+
+
+.road::after {
+    content: "";
+    position: absolute;
+    top: 30px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 2px;
+    height: 205px; 
+    background-color: #FFFFFF;
+}
+
+.road:last-child::after {
+    display: none;
+}
+
+.course:hover {
+    transform: translateY(-1px);
+}
+
+.dot.locked {
+    background: #00E098;
+}
+
+.right {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin: 0;
+    font-size: 14px;
+    line-height: 1.5;
+    color: #4a4a4a;
+    font-weight: 700;
+    opacity: 0.9;
+}
+
+.course-progress {
+    flex: 2;
+    border: 1px solid #4a4a4a;
+    width: 200px;
+    height: 20px; 
+    background: #e6e6e6;
+    border-radius: 12px; 
+    overflow: hidden;
+    margin-top: 12px;
+}
+
+.course-progress-fill {
+    height: 100%; 
+    width: 40%; 
+    background: #00e098;
+    border-radius: 12px; 
+    transition: width 0.4s ease;
+}
+
+
+.course-progress-text {
+    font-size: 13px;
+    font-weight: 600;
+    color: #00e098;
+    margin-top: 6px;
+    margin-bottom: 10px;
+}
+
+.skillMtrx {
+  margin: 20px;
+  width: 200px;
+  height: 200px;
+  background: black; /* color you wanted */
+  clip-path: polygon(
+    50% 0%,   /* top */
+    100% 38%, /* top-right */
+    80% 100%, /* bottom-right */
+    20% 100%, /* bottom-left */
+    0% 38%    /* top-left */
+  );
+}
+
+.skillMtrxData {
+   width: 200px;
+  height: 200px;
+  background: #00e098;
+  clip-path: polygon(50% 0%, 100% 40%, 80% 100%, 20% 100%, 0% 40%);
+}
+
+.activity{
+    border-top: 2px solid #00e098;
+    width: 90%;
+    height: 52%;
+}
+

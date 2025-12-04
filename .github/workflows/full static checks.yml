@@ -1,0 +1,92 @@
+name: "Web — full recursive checks"
+
+on:
+  push:
+    branches: [ main ]
+  pull_request:
+    branches: [ main ]
+
+permissions:
+  contents: read
+
+jobs:
+  web-checks:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      # ---------------------------------------------------
+      # HTML VALIDATION
+      # ---------------------------------------------------
+      - name: Validate all HTML files recursively
+        run: |
+          html_files=$(find . -type f -name "*.html")
+          if [ -z "$html_files" ]; then
+            echo "No HTML files found."
+            exit 0
+          fi
+          
+          for f in $html_files; do
+            echo "Validating HTML: $f"
+            resp=$(curl -s -H "Content-Type: text/html; charset=utf-8" \
+                        --data-binary @"$f" \
+                        "https://validator.w3.org/nu/?out=text")
+
+            if echo "$resp" | grep -qi "error"; then
+              echo "::warning file=$f::HTML validation issues:"
+              echo "$resp"
+            else
+              echo "OK: $f"
+            fi
+          done
+
+      # ---------------------------------------------------
+      # CSS VALIDATION
+      # ---------------------------------------------------
+      - name: Validate all CSS files recursively
+        run: |
+          css_files=$(find . -type f -name "*.css")
+          if [ -z "$css_files" ]; then
+            echo "No CSS files found."
+            exit 0
+          fi
+          
+          for f in $css_files; do
+            echo "Validating CSS: $f"
+            resp=$(curl -s --data-urlencode "text@${f}" \
+                        "https://jigsaw.w3.org/css-validator/validator?output=text")
+
+            if echo "$resp" | grep -qi "Error"; then
+              echo "::warning file=$f::CSS validation issues:"
+              echo "$resp"
+            else
+              echo "OK: $f"
+            fi
+          done
+
+      # ---------------------------------------------------
+      # JAVASCRIPT SYNTAX CHECK
+      # ---------------------------------------------------
+      - name: Validate all JS syntax recursively
+        run: |
+          js_files=$(find . -type f -name "*.js")
+          if [ -z "$js_files" ]; then
+            echo "No JS files found."
+            exit 0
+          fi
+
+          if ! command -v node >/dev/null 2>&1; then
+            sudo apt-get update
+            sudo apt-get install -y nodejs npm
+          fi
+
+          for f in $js_files; do
+            echo "Checking JS syntax: $f"
+            if node --check "$f" 2>&1; then
+              echo "OK: $f"
+            else
+              echo "::warning file=$f::JS syntax error"
+            fi
+          done

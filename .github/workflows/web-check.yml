@@ -1,0 +1,36 @@
+name: "Web — basic checks"
+
+on:
+  push:
+    branches: [ main ]
+  pull_request:
+    branches: [ main ]
+
+permissions:
+  contents: read
+
+jobs:
+  basic-checks:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repo
+        uses: actions/checkout@v4
+
+      - name: List project files
+        run: |
+          echo "Listing files in the repository:"
+          ls -R .
+
+      - name: Check for required root files
+        run: |
+          missing=0
+          for file in index.html; do
+            if [ ! -f "$file" ]; then
+              echo "::warning::Missing file: $file"
+              missing=1
+            else
+              echo "Found: $file"
+            fi
+          done
+          exit 0
