@@ -1,0 +1,315 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Recursion in Python</title>
+    <link href="../../lesson/style.css" rel="stylesheet">
+
+    <style>
+        /* Small extra styles for recursion visuals */
+        .tree-note {
+            font-size: 14px;
+            color: #cccccc;
+            margin-top: 6px;
+        }
+
+        .control-row {
+            margin-top: 10px;
+        }
+
+        .control-row input {
+            padding: 6px 8px;
+            border-radius: 6px;
+            border: 1px solid #444;
+            background: #111;
+            color: #e6e6e6;
+            font-size: 13px;
+            margin-right: 6px;
+        }
+
+        .control-row button {
+            padding: 6px 10px;
+            border-radius: 6px;
+            border: none;
+            cursor: pointer;
+            font-size: 13px;
+            font-weight: 600;
+            background: #00e098;
+            color: #000;
+        }
+
+        .control-row button:hover {
+            background: #0bbf82;
+        }
+    </style>
+</head>
+<body>
+
+<div id="bar">
+    <ul class="barList">
+        <li><img src="../../img/logoWhite.png" width="50px" height="50px"></li>
+        <li>Courses</li>
+        <li>Problem solving</li>
+        <li>Rooms</li>
+        <li>Sandbox</li>
+    </ul>
+    <img id="profile" src="../../img/user.png" height="35" width="35" style="margin: 8px 24px 8px 0px;">
+</div>
+
+<div class="block">
+    <div class="content">
+        <h1 style="text-align: center;">Recursion</h1>
+
+        <h2 id="What is recursion?">What is Recursion?</h2>
+        <p>
+            Recursion is when a function <strong>calls itself</strong> to solve a smaller version
+            of the same problem.
+        </p>
+        <p>
+            You can think of it like this:
+        </p>
+        <ul style="padding-left:5%;">
+            <li>“To clean my room, I first clean half of it, then clean the rest the same way.”</li>
+            <li>“To solve a problem, I break it into a smaller problem, solve that, and combine.”</li>
+        </ul>
+
+        <p>
+            In code, recursion always has two parts:
+        </p>
+        <ul style="padding-left:5%;">
+            <li><strong>Base case</strong>: When to stop.</li>
+            <li><strong>Recursive case</strong>: When the function calls itself again.</li>
+        </ul>
+
+        <h2 id="why recursion?">Why Use Recursion?</h2>
+        <p>Sometimes recursion makes code easier to understand, especially when the problem is:</p>
+        <ul style="padding-left:5%;">
+            <li>Repeated but smaller (factorial, sum, power)</li>
+            <li>Tree-shaped (file systems, game trees, Fibonacci)</li>
+            <li>Defined in terms of itself (like <code>fib(n) = fib(n-1) + fib(n-2)</code>)</li>
+        </ul>
+
+        <h2 id="factorial">Example 1 — Factorial (Simple Recursion)</h2>
+        <p>
+            The factorial of a number <code>n</code> is:
+        </p>
+        <div class="output-box">
+<pre>
+5! = 5 × 4 × 3 × 2 × 1 = 120
+</pre>
+        </div>
+
+        <p>Using recursion:</p>
+
+        <code>
+            <p>def factorial(n):</p>
+            <p>&nbsp;&nbsp;&nbsp;&nbsp;if n == 0 or n == 1:   # base case</p>
+            <p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;return 1</p>
+            <p>&nbsp;&nbsp;&nbsp;&nbsp;return n * factorial(n - 1)  # recursive case</p>
+        </code>
+
+        <h3>How the calls work (factorial(4))</h3>
+        <div class="output-box">
+<pre>
+factorial(4)
+ → 4 * factorial(3)
+      → 3 * factorial(2)
+           → 2 * factorial(1)
+                → 1   (base case)
+           ← 2 * 1 = 2
+      ← 3 * 2 = 6
+ ← 4 * 6 = 24
+</pre>
+        </div>
+
+        <p>
+            The calls go <strong>down</strong> until the base case, then results bubble <strong>back up</strong>.
+        </p>
+
+        <h2 id="tree recursion">Example 2 — Fibonacci & Tree Recursion</h2>
+        <p>
+            Now for tree recursion, where one function call makes <strong>more than one</strong> recursive call.
+        </p>
+        <p>
+            Fibonacci is a classic example:
+        </p>
+
+        <code>
+            <p>def fib(n):</p>
+            <p>&nbsp;&nbsp;&nbsp;&nbsp;if n == 0 or n == 1:</p>
+            <p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;return n</p>
+            <p>&nbsp;&nbsp;&nbsp;&nbsp;return fib(n - 1) + fib(n - 2)</p>
+        </code>
+
+        <p>
+            The calls form a <strong>tree</strong> of recursive calls, not just a straight line.
+        </p>
+
+        <h3>Call Tree for fib(4)</h3>
+        <div class="output-box">
+<pre>
+fib(4)
+├── fib(3)
+│   ├── fib(2)
+│   │   ├── fib(1)
+│   │   └── fib(0)
+│   └── fib(1)
+└── fib(2)
+    ├── fib(1)
+    └── fib(0)
+</pre>
+        </div>
+
+        <p>
+            Each node in the tree is a function call.
+            Children are the calls it makes.
+        </p>
+
+        <h2 id="visual tree">Visual Recursion Tree (Interactive)</h2>
+        <p>
+            Use this small tool to visualize the recursion tree of <code>fib(n)</code>.
+            Keep <code>n</code> small (like 3–6), or the tree explodes.
+        </p>
+
+        <div class="control-row">
+            <label for="fibInput">n = </label>
+            <input type="number" id="fibInput" min="0" max="6" value="4">
+            <button onclick="showFibTree()">Generate Tree</button>
+        </div>
+
+        <div class="output-box" style="margin-top: 15px;">
+            <pre id="treeDisplay">fib(4)
+├── fib(3)
+│   ├── fib(2)
+│   │   ├── fib(1)
+│   │   └── fib(0)
+│   └── fib(1)
+└── fib(2)
+    ├── fib(1)
+    └── fib(0)</pre>
+        </div>
+
+        <p class="tree-note">
+            Each line is one function call.
+            The indentation and branches show who called who.
+        </p>
+
+        <div class="output-box" style="margin-top: 10px;">
+            <pre id="fibResult">fib(4) = 3</pre>
+        </div>
+
+        <h2 id="common mistakes">Common Recursion Mistakes</h2>
+        <ol style="padding:5%; line-height:2; background-color:#1a1a1a; border-radius:12px; width:80%;">
+            <li>
+                <strong>No base case</strong>
+                The function never stops calling itself → infinite recursion → crash.
+            </li>
+            <li>
+                <strong>Wrong base case</strong>
+                The function stops too early or too late → wrong answer.
+            </li>
+            <li>
+                <strong>Not moving toward the base case</strong>
+                Example: always calling <code>f(n + 1)</code> instead of <code>f(n - 1)</code>.
+            </li>
+            <li>
+                <strong>Using recursion where a simple loop is enough</strong>
+                Recursion is powerful, but also slower and heavier if misused.
+            </li>
+        </ol>
+
+        <h2 id="when to use">When to Use Recursion</h2>
+        <p>Recursion is a good idea when:</p>
+        <ul style="padding-left:5%;">
+            <li>The problem is naturally recursive (Fibonacci, factorial, power).</li>
+            <li>You are working with trees or graphs (folders, game states, DOM).</li>
+            <li>The non-recursive version (loop) is much harder to read.</li>
+        </ul>
+        <p>
+            If the loop version is easy and clear, use a loop. The goal is clean code, not showing off.
+        </p>
+
+        <div class="lesson-nav">
+            <a href="linkedlist.html" class="prev-btn">◀ Previous Lesson</a>
+            <a class="prev-btn">
+                <img src="../../img/correct%20icon.png" height="25px" width="25px">
+                Complete
+            </a>
+            <a href="practice.html" class="next-btn">Next Lesson ▶</a>
+        </div>
+    </div>
+
+    <div class="navigate">
+        <h3>Lesson Content</h3>
+        <ul class="listNav">
+            <li><a href="#What is recursion?">What is Recursion?</a></li>
+            <li><a href="#why recursion?">Why Use Recursion?</a></li>
+            <li><a href="#factorial">Factorial Example</a></li>
+            <li><a href="#tree recursion">Fibonacci & Tree Recursion</a></li>
+            <li><a href="#visual tree">Visual Recursion Tree</a></li>
+            <li><a href="#common mistakes">Common Mistakes</a></li>
+            <li><a href="#when to use">When to Use Recursion</a></li>
+        </ul>
+    </div>
+</div>
+
+<footer style="text-align: center; margin-block: 50px;">
+    © 2025 Python Basics — Learn, Build, and Have Fun
+</footer>
+
+<script>
+    function buildFibTree(n) {
+        if (n === 0 || n === 1) {
+            return { label: "fib(" + n + ")", children: [] };
+        }
+        return {
+            label: "fib(" + n + ")",
+            children: [
+                buildFibTree(n - 1),
+                buildFibTree(n - 2)
+            ]
+        };
+    }
+
+    function renderTree(node, prefix = "", isLast = true, lines = []) {
+        const connector = prefix === "" ? "" : (isLast ? "└── " : "├── ");
+        lines.push(prefix + connector + node.label);
+
+        const newPrefix = prefix + (prefix === "" ? "" : (isLast ? "    " : "│   "));
+        node.children.forEach((child, index) => {
+            const lastChild = index === node.children.length - 1;
+            renderTree(child, newPrefix, lastChild, lines);
+        });
+
+        return lines;
+    }
+
+    function fib(n) {
+        if (n === 0 || n === 1) return n;
+        return fib(n - 1) + fib(n - 2);
+    }
+
+    function showFibTree() {
+        let input = document.getElementById("fibInput");
+        let n = parseInt(input.value);
+        if (isNaN(n)) n = 4;
+
+        if (n < 0) n = 0;
+        if (n > 6) n = 6;
+
+        input.value = n;
+
+        const tree = buildFibTree(n);
+        const lines = renderTree(tree);
+        document.getElementById("treeDisplay").innerText = lines.join("\\n");
+        document.getElementById("fibResult").innerText = "fib(" + n + ") = " + fib(n);
+    }
+
+    // initial render
+    window.addEventListener("load", showFibTree);
+</script>
+
+<script src="../../lesson/chat-widget.js"></script>
+</body>
+</html>
