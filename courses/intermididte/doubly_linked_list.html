@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Doubly Linked List</title>
+    <link href="../../lesson/style.css" rel="stylesheet">
+
+    <style>
+        .dll-container {
+            display: flex;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 18px;
+            margin-top: 25px;
+        }
+
+        .dll-node {
+            display: flex;
+            align-items: center;
+            background: #1a1a1a;
+            padding: 10px 18px;
+            border-radius: 10px;
+            border: 2px solid #00e098;
+            color: #00e098;
+            font-family: monospace;
+            transition: 0.25s ease;
+        }
+
+        .dll-node.highlight {
+            background: #00e098;
+            color: #000;
+            border-color: #ffffff;
+        }
+
+        .arrow {
+            font-size: 22px;
+            color: #ccc;
+        }
+
+        button {
+            padding: 8px 14px;
+            background: #00e098;
+            border: none;
+            border-radius: 6px;
+            cursor: pointer;
+            font-weight: bold;
+            margin: 5px;
+        }
+
+        button:hover {
+            background: #0bbf82;
+        }
+
+        input {
+            padding: 6px;
+            border: 1px solid #444;
+            background: #111;
+            color: white;
+            border-radius: 6px;
+        }
+
+        #msg {
+            background: #111;
+            padding: 10px;
+            border-radius: 10px;
+            border: 1px solid #00e098;
+            width: 60%;
+            margin-top: 15px;
+            color: #00e098;
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body>
+
+<div id="bar">
+    <ul class="barList">
+        <li><img src="../../img/logoWhite.png" width="50px"></li>
+        <li>Courses</li>
+        <li>Problem solving</li>
+        <li>Rooms</li>
+        <li>Sandbox</li>
+    </ul>
+    <img id="profile" src="../../img/user.png" width="35">
+</div>
+
+<div class="block">
+    <div class="content">
+
+        <h1 style="text-align:center;">Doubly Linked List</h1>
+
+        <h2 id="what">What is a Doubly Linked List?</h2>
+        <p>
+            A <strong>Doubly Linked List</strong> is just like a normal linked list… but smarter.
+            Each node doesn’t just know who comes next, it also remembers who came before.
+        </p>
+
+        <p>So instead of:</p>
+
+        <div class="output-box"><pre>[A] → [B] → [C] → None</pre></div>
+
+        <p>You get:</p>
+
+        <div class="output-box"><pre>
+None ← [A] ↔ [B] ↔ [C] → None
+</pre></div>
+
+        <p>
+            This means you can move forward and backward through the list, like scrolling through messages you regret sending.
+        </p>
+
+        <h2 id="node-structure">Node Structure</h2>
+
+        <code>
+            <p>class Node:</p>
+            <p>&nbsp;&nbsp;&nbsp;&nbsp;def __init__(self, data):</p>
+            <p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;self.data = data</p>
+            <p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;self.prev = None</p>
+            <p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;self.next = None</p>
+        </code>
+
+        <h2 id="operations">Basic Operations</h2>
+
+        <p>Think of this list like a train. We can:</p>
+
+        <ul style="padding-left:5%;">
+            <li><strong>Insert at beginning</strong> — new leader</li>
+            <li><strong>Insert at end</strong> — add last wagon</li>
+            <li><strong>Delete front</strong> — kick the leader out</li>
+            <li><strong>Delete end</strong> — remove lazy last wagon</li>
+            <li><strong>Delete value</strong> — remove one wagon from middle</li>
+            <li><strong>Search</strong> — find value (slow but works)</li>
+        </ul>
+
+        <h2 id="visual">Visual Doubly Linked List (Interactive)</h2>
+
+        <p>Play with the list below and see how nodes connect both ways.</p>
+
+        <div class="dll-container" id="dll"></div>
+
+        <div style="margin-top:20px;">
+            <button onclick="addFront()">Add Front</button>
+            <button onclick="addEnd()">Add End</button>
+            <button onclick="deleteFront()">Delete Front</button>
+            <button onclick="deleteEnd()">Delete End</button>
+            <br><br>
+            <input type="number" id="deleteValueInput" placeholder="Value">
+            <button onclick="deleteValue()">Delete Value</button>
+
+            <input type="number" id="searchInput" placeholder="Search">
+            <button onclick="search()">Search</button>
+        </div>
+
+        <div id="msg">Waiting...</div>
+
+        <br>
+
+        <h2 id="when">When Should You Use a Doubly Linked List?</h2>
+        <p>Use it when:</p>
+
+        <ul style="padding-left:5%;">
+            <li>You need to move forward and backward easily.</li>
+            <li>You often insert or delete from both ends.</li>
+            <li>You don’t need fast random access.</li>
+        </ul>
+
+        <p>
+            If you need fast access to index numbers, use an <strong>array/list</strong>.
+            If you need flexibility and controlled chaos → doubly linked list.
+        </p>
+
+
+
+        <div class="lesson-nav">
+            <a href="recursion.html" class="prev-btn">◀ Previous Lesson</a>
+            <a class="prev-btn"><img src="../../img/correct%20icon.png" width="20"> Complete</a>
+            <a href="next.html" class="next-btn">Next Lesson ▶</a>
+        </div>
+
+    </div>
+
+    <div class="navigate">
+        <h3>Lesson Content</h3>
+        <ul class="listNav">
+            <li><a href="#what">What is a Doubly Linked List?</a></li>
+            <li><a href="#node-structure">Node Structure</a></li>
+            <li><a href="#operations">Operations</a></li>
+            <li><a href="#visual">Interactive Visual</a></li>
+            <li><a href="#when">When to Use</a></li>
+        </ul>
+    </div>
+</div>
+
+<footer style="text-align:center;margin:50px 0;">
+    © 2025 Python Basics — Learn, Build, and Have Fun
+</footer>
+
+<script>
+
+    let dll = [10,20,30];
+
+    function render(highlight=null){
+        let box = document.getElementById("dll");
+        box.innerHTML = "";
+
+        let noneL = document.createElement("span");
+        noneL.innerText="None";
+        noneL.style.color="gray";
+        box.appendChild(noneL);
+
+        dll.forEach((v,i)=>{
+            let arrow1=document.createElement("div");
+            arrow1.className="arrow";
+            arrow1.innerText="↔";
+            box.appendChild(arrow1);
+
+            let node=document.createElement("div");
+            node.className="dll-node";
+            if(v===highlight) node.classList.add("highlight");
+            node.innerText=v;
+            box.appendChild(node);
+        });
+
+        let arrow2=document.createElement("div");
+        arrow2.className="arrow";
+        arrow2.innerText="↔";
+        box.appendChild(arrow2);
+
+        let noneR = document.createElement("span");
+        noneR.innerText="None";
+        noneR.style.color="gray";
+        box.appendChild(noneR);
+    }
+
+    function msg(text){ document.getElementById("msg").innerText=text; }
+
+    function addFront(){
+        let val=Math.floor(Math.random()*100);
+        dll.unshift(val);
+        render(val);
+        msg("Added to front: "+val);
+    }
+
+    function addEnd(){
+        let val=Math.floor(Math.random()*100);
+        dll.push(val);
+        render(val);
+        msg("Added to end: "+val);
+    }
+
+    function deleteFront(){
+        if(!dll.length) return msg("List empty.");
+        let val=dll.shift();
+        render();
+        msg("Deleted front: "+val);
+    }
+
+    function deleteEnd(){
+        if(!dll.length) return msg("List empty.");
+        let val=dll.pop();
+        render();
+        msg("Deleted end: "+val);
+    }
+
+    function deleteValue(){
+        let val=parseInt(document.getElementById("deleteValueInput").value);
+        if(isNaN(val)) return msg("Enter a value.");
+        let i=dll.indexOf(val);
+        if(i===-1) return msg("Value not found.");
+        dll.splice(i,1);
+        render();
+        msg("Deleted value: "+val);
+    }
+
+    function search(){
+        let val=parseInt(document.getElementById("searchInput").value);
+        if(isNaN(val)) return msg("Enter a value.");
+        if(dll.includes(val)) {
+            render(val);
+            msg("Value found: "+val);
+        } else {
+            render();
+            msg("Not found.");
+        }
+    }
+
+    render();
+
+</script>
+
+<script src="../../lesson/chat-widget.js"></script>
+
+</body>
+</html>
