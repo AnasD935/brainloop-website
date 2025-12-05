@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dictionaries in Python</title>
+    <link href="../../lesson/style.css" rel="stylesheet">
+</head>
+<body>
+
+<div id="bar">
+    <ul class="barList">
+        <li><img src="../../img/logoWhite.png" width="50px" height="50px"></li>
+        <li>Courses</li>
+        <li>Problem solving</li>
+        <li>Rooms</li>
+        <li>Sandbox</li>
+    </ul>
+    <img id="profile" src="../../img/user.png" height="35px" width="35px" style="margin: 8px 24px 8px 0px;">
+</div>
+
+<div class="block">
+    <div class="content">
+
+        <h1 style="text-align:center;">Dictionaries</h1>
+
+        <h2 id="intro">What Is a Dictionary?</h2>
+        <p>
+            A dictionary is one of the most powerful data types in Python.
+            Instead of accessing items by index like a list, a dictionary stores data using
+            <strong>key → value</strong> pairs.
+        </p>
+
+        <p>Just like a real dictionary:</p>
+        <ul>
+            <li>The <strong>word</strong> is the key</li>
+            <li>The <strong>definition</strong> is the value</li>
+        </ul>
+
+        <code>
+<pre>student = {
+    "name": "Ali",
+    "age": 20,
+    "major": "Computer Science"
+}
+print(student)</pre>
+        </code>
+
+        <div class="output-box">
+            <pre>{'name': 'Ali', 'age': 20, 'major': 'Computer Science'}</pre>
+        </div>
+
+
+        <h2 id="Accessing">Accessing Values</h2>
+        <p>Instead of using an index, we use the key name:</p>
+
+        <code>
+            <p>print(student["name"])</p>
+        </code>
+
+        <div class="output-box">
+            <pre>Ali</pre>
+        </div>
+
+
+        <h2 id="Modify">Changing Values</h2>
+        <p>Dictionaries are editable.</p>
+
+        <code>
+            <p>student["age"] = 21</p>
+            <p>print(student)</p>
+        </code>
+
+        <div class="output-box">
+            <pre>{'name': 'Ali', 'age': 21, 'major': 'Computer Science'}</pre>
+        </div>
+
+
+        <h2 id="Add">Adding New Key-Value Pairs</h2>
+
+        <code>
+            <p>student["grade"] = "A"</p>
+            <p>print(student)</p>
+        </code>
+
+        <div class="output-box">
+            <pre>{'name': 'Ali', 'age': 21, 'major': 'Computer Science', 'grade': 'A'}</pre>
+        </div>
+
+
+        <h2 id="Remove">Removing Items</h2>
+
+        <h3>pop()</h3>
+        <code>
+            <p>student.pop("age")</p>
+            <p>print(student)</p>
+        </code>
+
+        <div class="output-box">
+            <pre>{'name': 'Ali', 'major': 'Computer Science', 'grade': 'A'}</pre>
+        </div>
+
+        <h3>clear()</h3>
+        <p>Removes everything:</p>
+
+        <code>
+            <p>student.clear()</p>
+            <p>print(student)</p>
+        </code>
+
+        <div class="output-box">
+            <pre>{}</pre>
+        </div>
+
+
+        <h2 id="Looping">Looping Through a Dictionary</h2>
+
+        <h3>Loop through keys:</h3>
+        <code>
+<pre>for key in student:
+    print(key)</pre>
+        </code>
+
+        <div class="output-box">
+            <pre>name
+major
+grade</pre>
+        </div>
+
+        <h3>Loop through values:</h3>
+        <code>
+<pre>for value in student.values():
+    print(value)</pre>
+        </code>
+
+        <div class="output-box">
+            <pre>Ali
+Computer Science
+A</pre>
+        </div>
+
+        <h3>Loop through both:</h3>
+        <code>
+<pre>for key, value in student.items():
+    print(key, ":", value)</pre>
+        </code>
+
+        <div class="output-box">
+            <pre>name : Ali
+major : Computer Science
+grade : A</pre>
+        </div>
+
+
+        <h2 id="Check">Checking if a Key Exists</h2>
+        <code>
+<pre>if "name" in student:
+    print("Name is available")</pre>
+        </code>
+
+        <div class="output-box">
+            <pre>Name is available</pre>
+        </div>
+
+
+        <h2 id="Mini Challenge">Mini Challenge</h2>
+        <p>Create a dictionary with your name, age, city, and print keys and values using a loop.</p>
+
+        <code>
+<pre>info = {
+    "name": "Saeed",
+    "age": 22,
+    "city": "Nablus"
+}
+
+for key, value in info.items():
+    print(key, "=>", value)</pre>
+        </code>
+
+        <div class="output-box">
+            <pre>name => Saeed
+age => 22
+city => Nablus</pre>
+        </div>
+
+
+        <div class="lesson-nav">
+            <a href="sets.html" class="prev-btn">◀ Previous Lesson</a>
+            <a class="prev-btn">
+                <img src="../../img/correct%20icon.png" height="25px" width="25px">
+                Complete
+            </a>
+            <a href="summary.html" class="next-btn">Next Lesson ▶</a>
+        </div>
+
+    </div>
+
+
+    <div class="navigate">
+        <h3>Lesson Content</h3>
+        <ul class="listNav">
+            <li><a href="#intro">Intro</a></li>
+            <li><a href="#Accessing">Accessing</a></li>
+            <li><a href="#Modify">Modify</a></li>
+            <li><a href="#Add">Add Items</a></li>
+            <li><a href="#Remove">Remove Items</a></li>
+            <li><a href="#Looping">Looping</a></li>
+            <li><a href="#Check">Check Key</a></li>
+            <li><a href="#Mini Challenge">Challenge</a></li>
+        </ul>
+    </div>
+</div>
+
+</body>
+<footer style="text-align:center; margin-block:50px;">
+    © 2025 Python Basics — Learn, Build, and Have Fun
+</footer>
+<script src="../../lesson/chat-widget.js"></script>
+</html>

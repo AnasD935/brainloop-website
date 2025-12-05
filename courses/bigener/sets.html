@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sets in Python</title>
+    <link href="../../lesson/style.css" rel="stylesheet">
+</head>
+<body>
+
+<div id="bar">
+    <ul class="barList">
+        <li><img src="../../img/logoWhite.png" width="50px" height="50px"></li>
+        <li>Courses</li>
+        <li>Problem solving</li>
+        <li>Rooms</li>
+        <li>Sandbox</li>
+    </ul>
+    <img id="profile" src="../../img/user.png" height="35px" width="35px" style="margin: 8px 24px 8px 0px;">
+</div>
+
+<div class="block">
+    <div class="content">
+
+        <h1 style="text-align:center;">Sets</h1>
+
+        <h2 id="intro">What Is a Set?</h2>
+        <p>
+            We already learned:
+        </p>
+        <ul>
+            <li><strong>Lists</strong> → ordered and editable</li>
+            <li><strong>Tuples</strong> → ordered and fixed</li>
+        </ul>
+        <p>
+            Now we meet the third type:
+            <strong>a Set</strong>.
+        </p>
+        <p>
+            A set is a collection where:
+        </p>
+
+        <ul>
+            <li>Items are <strong>not ordered</strong></li>
+            <li><strong>No duplicated values</strong></li>
+            <li>Items cannot be changed individually</li>
+        </ul>
+
+        <p>Think of it like a group of unique items.</p>
+
+
+        <h2 id="Create">Creating a Set</h2>
+
+        <code>
+            <p>fruits = {"apple", "banana", "cherry"}</p>
+            <p>print(fruits)</p>
+        </code>
+
+        <div class="output-box">
+            <pre>{'banana', 'apple', 'cherry'}</pre>
+        </div>
+
+        <p>Notice the order changed — sets don’t care about order.</p>
+
+
+        <h2 id="Duplicates">No Duplicate Items</h2>
+
+        <code>
+            <p>items = {"apple", "banana", "apple", "banana"}</p>
+            <p>print(items)</p>
+        </code>
+
+        <div class="output-box">
+            <pre>{'apple', 'banana'}</pre>
+        </div>
+
+
+        <h2 id="Membership">Check if Value Exists</h2>
+
+        <code>
+            <p>fruits = {"apple", "banana", "cherry"}</p>
+            <p>if "banana" in fruits:</p>
+            <p style="margin-left:25px;">print("Banana is here!")</p>
+        </code>
+
+        <div class="output-box">
+            <pre>Banana is here!</pre>
+        </div>
+
+
+        <h2 id="Add">Adding Items</h2>
+
+        <code>
+            <p>numbers = {1, 2, 3}</p>
+            <p>numbers.add(4)</p>
+            <p>print(numbers)</p>
+        </code>
+
+        <div class="output-box">
+            <pre>{1, 2, 3, 4}</pre>
+        </div>
+
+
+        <h2 id="Join">Joining Sets</h2>
+
+        <code>
+            <p>set1 = {"apple", "banana"}</p>
+            <p>set2 = {"cherry", "orange"}</p>
+            <p>set1.update(set2)</p>
+            <p>print(set1)</p>
+        </code>
+
+        <div class="output-box">
+            <pre>{'apple', 'banana', 'cherry', 'orange'}</pre>
+        </div>
+
+
+        <h2 id="Remove">Removing Items</h2>
+
+        <p><strong>remove()</strong> → removes item, error if not found</p>
+
+        <code>
+            <p>fruits = {"apple", "banana", "cherry"}</p>
+            <p>fruits.remove("banana")</p>
+            <p>print(fruits)</p>
+        </code>
+
+        <div class="output-box">
+            <pre>{'apple', 'cherry'}</pre>
+        </div>
+
+
+        <p><strong>discard()</strong> → same as remove, but no error if item doesn't exist</p>
+
+        <p><strong>clear()</strong> → removes everything</p>
+
+        <code>
+            <p>fruits.clear()</p>
+            <p>print(fruits)</p>
+        </code>
+
+        <div class="output-box">
+            <pre>set()</pre>
+        </div>
+
+
+        <h2 id="Loop">Looping Through a Set</h2>
+
+        <code>
+<pre>fruits = {"apple", "banana", "cherry"}
+
+for item in fruits:
+    print(item)</pre>
+        </code>
+
+        <div class="output-box">
+            <pre>apple
+banana
+cherry</pre>
+        </div>
+
+        <p>Order may change every time — totally normal.</p>
+
+
+        <h2 id="Why">Why Use Sets?</h2>
+
+        <p>Sets are useful when:</p>
+
+        <ul>
+            <li>You want only unique values</li>
+            <li>You need fast checking ("is this value here?")</li>
+            <li>Order does not matter</li>
+        </ul>
+
+
+        <h2 id="Mini Challenge">Mini Challenge</h2>
+
+        <p>Create a set and remove duplicates from this list:</p>
+
+        <code>
+<pre>items = [1, 2, 2, 3, 3, 4, 5, 5]
+unique_items = set(items)
+print(unique_items)</pre>
+        </code>
+
+        <div class="output-box">
+            <pre>{1, 2, 3, 4, 5}</pre>
+        </div>
+
+
+        <div class="lesson-nav">
+            <a href="tuples.html" class="prev-btn">◀ Previous Lesson</a>
+            <a class="prev-btn">
+                <img src="../../img/correct%20icon.png" height="25px" width="25px">
+                Complete
+            </a>
+            <a href="dictionary.html" class="next-btn">Next Lesson ▶</a>
+        </div>
+
+    </div>
+
+    <div class="navigate">
+        <h3>Lesson Content</h3>
+        <ul class="listNav">
+            <li><a href="#intro">Intro</a></li>
+            <li><a href="#Create">Creating Sets</a></li>
+            <li><a href="#Duplicates">Duplicate Rule</a></li>
+            <li><a href="#Membership">Membership Check</a></li>
+            <li><a href="#Add">Adding Items</a></li>
+            <li><a href="#Join">Joining Sets</a></li>
+            <li><a href="#Remove">Removing Items</a></li>
+            <li><a href="#Loop">Looping</a></li>
+            <li><a href="#Why">Why Sets?</a></li>
+            <li><a href="#Mini Challenge">Challenge</a></li>
+        </ul>
+    </div>
+</div>
+
+
+</body>
+<footer style="text-align:center; margin-block:50px;">
+    © 2025 Python Basics — Learn, Build, and Have Fun
+</footer>
+<script src="../../lesson/chat-widget.js"></script>
+</html>
