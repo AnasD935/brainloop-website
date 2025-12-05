@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Functions in Python</title>
+    <link href="../../lesson/style.css" rel="stylesheet">
+</head>
+<body>
+
+<div id="bar">
+    <ul class="barList">
+        <li><img src="../../img/logoWhite.png" width="50px" height="50px"></li>
+        <li>Courses</li>
+        <li>Problem solving</li>
+        <li>Rooms</li>
+        <li>Sandbox</li>
+    </ul>
+    <img id="profile" src="../../img/user.png" height="35px" width="35px" style="margin: 8px 24px 8px 0px;">
+</div>
+
+
+<div class="block">
+    <div class="content">
+
+        <h1 style="text-align:center;">Functions</h1>
+
+        <h2 id="What is Function?">What Is a Function?</h2>
+        <p style="width: 90%">
+            As programs grow, repeating the same logic again and again becomes messy and painful.
+            A <strong>function</strong> lets you group code into a reusable block.
+        </p>
+
+        <code>
+            <p>def say_hello():</p>
+            <p style="margin-left:25px;">print("Hello there!")</p>
+        </code>
+
+        <p>Calling a function:</p>
+
+        <code>
+            <p>say_hello()</p>
+        </code>
+
+        <div class="output-box">
+            <pre>Hello there!</pre>
+        </div>
+
+
+        <h2 id="Why use functions">Why Use Functions?</h2>
+        <ul>
+            <li><strong>Cleaner code:</strong> No repeating lines again and again.</li>
+            <li><strong>Reusable:</strong> Use the same function many times.</li>
+            <li><strong>Easier to maintain:</strong> Fix once, update everywhere.</li>
+            <li><strong>Organized:</strong> Makes your program easier to understand.</li>
+        </ul>
+
+
+        <h2 id="Parameters">Functions with Parameters</h2>
+        <p>You can pass data into a function using parameters.</p>
+
+        <code>
+            <p>def greet(name):</p>
+            <p style="margin-left:25px;">print("Hello, " + name + "!")</p>
+        </code>
+
+        <code>
+            <p>greet("Saeed")</p>
+            <p>greet("Aisha")</p>
+        </code>
+
+        <div class="output-box">
+            <pre>Hello, Saeed!
+Hello, Aisha!</pre>
+        </div>
+
+
+        <h2 id="Return">Returning Values</h2>
+        <p>Instead of printing, a function can <strong>return</strong> a value.</p>
+
+        <code>
+            <p>def add(a, b):</p>
+            <p style="margin-left:25px;">return a + b</p>
+            <p>result = add(5, 3)</p>
+            <p>print("Sum =", result)</p>
+        </code>
+
+        <div class="output-box">
+            <pre>Sum = 8</pre>
+        </div>
+
+
+        <h2 id="Default Parameters">Default Parameters</h2>
+        <p>If a parameter has a default value, you don’t have to pass it every time.</p>
+
+        <code>
+            <p>def greet(name="Friend"):</p>
+            <p style="margin-left:25px;">print("Hello, " + name + "!")</p>
+            <p>greet()</p>
+            <p>greet("Sara")</p>
+        </code>
+
+        <div class="output-box">
+            <pre>Hello, Friend!
+Hello, Sara!</pre>
+        </div>
+
+
+        <h2 id="Multiple Return">Returning Multiple Values</h2>
+        <p>Python can return multiple values at once (as a tuple).</p>
+
+        <code>
+            <p>def math_ops(a, b):</p>
+            <p style="margin-left:25px;">return a + b, a - b, a * b</p>
+            <p>add_r, sub_r, mul_r = math_ops(10, 5)</p>
+            <p>print(add_r, sub_r, mul_r)</p>
+        </code>
+
+        <div class="output-box">
+            <pre>15 5 50</pre>
+        </div>
+
+
+        <h2 id="Docstrings">Docstrings (Function Notes)</h2>
+        <p>
+            You can add documentation inside a function using triple quotes.
+            This helps others understand what your function does.
+        </p>
+
+        <code>
+            <p>def multiply(a, b):</p>
+            <p style="margin-left:25px;">"""Returns multiplication of two numbers."""</p>
+            <p style="margin-left:25px;">return a * b</p>
+            <p>print(multiply.__doc__)</p>
+        </code>
+
+        <div class="output-box">
+            <pre>Returns multiplication of two numbers.</pre>
+        </div>
+
+
+        <h2 id="Lambda">Lambda Functions</h2>
+        <p>
+            Lambda functions are mini anonymous functions used for short operations.
+        </p>
+
+        <code>
+            <p>square = lambda x: x * x</p>
+            <p>print(square(4))</p>
+        </code>
+
+        <div class="output-box">
+            <pre>16</pre>
+        </div>
+
+
+        <h2 id="Best Practices">Best Practices</h2>
+        <ul>
+            <li>Use meaningful names like <code>calculate_salary()</code> not <code>doStuff()</code>.</li>
+            <li>Functions should do one task only.</li>
+            <li>Return values instead of printing when possible.</li>
+            <li>Keep functions short and organized.</li>
+        </ul>
+
+
+        <h2 id="Mini Challenge">Mini Challenge</h2>
+        <p>Create a function that takes a number and returns whether it is even or odd.</p>
+
+        <code>
+            <p>def check(num):</p>
+            <p style="margin-left:25px;">if num % 2 == 0:</p>
+            <p style="margin-left:50px;">return "Even"</p>
+            <p style="margin-left:25px;">else:</p>
+            <p style="margin-left:50px;">return "Odd"</p>
+            <p>print(check(7))</p>
+        </code>
+
+
+
+
+        <div class="lesson-nav">
+            <a href="../bigener/loops.html" class="prev-btn">◀ Previous Lesson</a>
+            <a class="prev-btn">
+                <img src="../../img/correct%20icon.png" height="25px" width="25px">
+                Complete
+            </a>
+            <a href="../bigener/lists.html" class="next-btn">Next Lesson ▶</a>
+        </div>
+
+    </div>
+
+
+    <div class="navigate">
+        <h3>Lesson Content</h3>
+        <ul class="listNav">
+            <li><a href="#What is Function?">What is a Function</a></li>
+            <li><a href="#Why use functions">Why Use Functions</a></li>
+            <li><a href="#Parameters">Parameters</a></li>
+            <li><a href="#Return">Return Values</a></li>
+            <li><a href="#Default Parameters">Default Parameters</a></li>
+            <li><a href="#Multiple Return">Multiple Return Values</a></li>
+            <li><a href="#Docstrings">Docstrings</a></li>
+            <li><a href="#Lambda">Lambda Functions</a></li>
+            <li><a href="#Best Practices">Best Practices</a></li>
+            <li><a href="#Mini Challenge">Mini Challenge</a></li>
+        </ul>
+    </div>
+</div>
+
+
+</body>
+<footer style="text-align:center; margin-block:50px;">
+    © 2025 Python Basics — Learn, Build, and Have Fun
+</footer>
+<script src="../../lesson/chat-widget.js"></script>
+</html>

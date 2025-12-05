@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link href="../../lesson/style.css" rel="stylesheet">
+
+
+</head>
+<body>
+<div id="bar">
+
+    <ul class="barList">
+        <li><img src="../../img/logoWhite.png" width="50px" height="50px"></li>
+        <li>Courses</li>
+        <li>Problem solving</li>
+        <li>Rooms</li>
+        <li>Sandbox</li>
+    </ul>
+    <img id="profile" src="../../img/user.png" height="35" width="35" style=" margin: 8px 24px 8px 0px;">
+</div>
+<div class="block">
+    <!-- <div class="left">
+
+    </div> -->
+    <div class="content">
+        <h1 style="text-align: center;"> input </h1>
+        <h2 id="Getting User Input">Getting User Input</h2>
+        <p style="width: 90%">
+            So far, we’ve been telling Python what to say. Now it’s time to let the user say something back.
+
+            We use the input() function for that.
+
+
+        </p>
+
+        <p>how input() works ? it pause the program and wait for your finger to type a value
+        </p>
+        <p>            then stores what they typed as a <strong>string</strong>
+        </p>
+        <code>
+            <p>name = input("Enter your name: ")</p>
+            <p>print("Hello", name)</p>
+        </code>
+
+        <h2 id="type cast">Types casting </h2>
+
+        <p>
+            we said that input() function returns a string, but what if we want to use it as a number?
+
+        </p>
+        <p>
+            we can use type cast to convert the string to a number
+
+        </p>
+        <p>
+            int() for integer
+            float() for float
+            str() for string
+        </p>
+        <code>
+            <p>name = input("Enter your name: ")</p>
+            <p>age = int(input("Enter your age: "))</p>
+            <p>print("Hello", name, "your age is", age)</p>
+        </code>
+        <div class="output-box">
+
+            <pre>Hello brain loop your age is 22</pre>
+        </div>
+
+        <h2 id="Input Cleaning">Input Cleaning</h2>
+        <p>
+            we can use strip() to remove the whitespace
+        </p>
+        <code>
+            <p>name = input("Enter your name: ").strip()</p>
+            <p>print("Hello", name)</p>
+        </code>
+        <p>here we will input be </p>
+        <div class="output-box">
+
+            <pre>Hello brain loop your age is 22</pre>
+        </div>
+
+        <h2 id="Multiple Inputs at Once">Multiple Inputs at Once</h2>
+        <p>
+            we can use split() to split the input into a list
+
+        </p>
+        <code>
+            <p>name, age = input("Enter your name and age: ").split(" ")</p>
+            <p>print("Hello", name, "your age is", age)</p>
+        </code>
+        <p>
+            here we will input be brain 22
+        </p>
+        <div class="output-box">
+
+            <pre>Hello brain loop your age is 22</pre>
+        </div>
+        <p>
+            You can also cast them
+
+        </p>
+        <code>
+           <p> x, y = map(int, input("Enter two numbers: ").split())</p>
+            <p>print x + y </p>
+
+        </code>
+
+
+
+
+        <div class="lesson-nav">
+            <a href="variable.html" class="prev-btn">◀ Previous Lesson</a>
+            <a class="prev-btn">
+                <img src="../../img/correct%20icon.png" height="25px" width="25px">
+                Complete
+            </a>
+            <a href="if_statment.html" class="next-btn">Next Lesson ▶</a>
+        </div>
+    </div>
+
+
+
+
+    <div class="navigate">
+        <h3>Lesson Content</h3>
+        <ul class="listNav">
+            <li><a href="#Getting User Input">Getting User Input</a></li>
+            <li><a href="#type cast">type cast</a></li>
+            <li><a href="#Input Cleaning ">Input Cleaning </a></li>
+            <li><a href="#Multiple Inputs at Once">Multiple Inputs at Once</a></li>
+
+
+        </ul>
+    </div>
+</div>
+
+
+
+
+</body>
+<footer style="text-align: center; margin-block: 50px;">
+    © 2025 Python Basics — Learn, Build, and Have Fun
+</footer>
+<script src="../../lesson/chat-widget.js"></script>
+</html>

@@ -1,0 +1,462 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link href="../../lesson/style.css" rel="stylesheet">
+
+    <style>
+
+
+        .tooltip {
+            position: relative;
+            display: inline-block;
+            cursor: help;
+            color: #e6e6e6;
+        }
+
+        .tooltip .tip {
+            visibility: hidden;
+            opacity: 0;
+            width: max-content;
+            max-width: 200px;
+            background-color: #111;
+            color: #00e098;
+            text-align: center;
+            padding: 8px 12px;
+            border-radius: 8px;
+            font-size: 13px;
+            font-weight: 500;
+            border: 1px solid #00e098;
+            position: absolute;
+            bottom: 135%;
+            left: 50%;
+            transform: translateX(-50%);
+            transition: 0.25s ease;
+            z-index: 9999;
+            pointer-events: none;
+        }
+
+        .tooltip:hover .tip {
+            visibility: visible;
+            opacity: 1;
+        }
+
+        .tooltip .tip::after {
+            content: "";
+            position: absolute;
+            top: 100%;
+            left: 50%;
+            margin-left: -6px;
+            border-width: 6px;
+            border-style: solid;
+            border-color: #00e098 transparent transparent transparent;
+        }
+        .keyword-table {
+            width: 90%;
+            border-collapse: separate;
+            border-spacing: 0;
+            margin: 50px 0 0 0; /* <- THIS fixes the spacing */
+            background: #1a1a1a;
+            border-radius: 12px;
+            overflow: hidden;
+            box-shadow: 0 0 15px rgba(0, 224, 152, 0.12);
+            transition: 0.3s ease;
+        }
+
+        /* Header */
+        .keyword-table thead {
+            background: linear-gradient(90deg, #00E098, #0bbf82);
+            color: #000;
+            font-weight: 700;
+            text-transform: uppercase;
+            height: 55px;
+        }
+
+        .keyword-table th {
+            padding: 18px;
+            letter-spacing: .8px;
+            font-size: 16px;
+            text-align: center;
+        }
+
+        /* Cells */
+        .keyword-table td {
+            padding: 16px 20px;
+            font-size: 15px;
+            color: #e6e6e6;
+            border-bottom: 1px solid #2c2c2c;
+            text-align: center;
+        }
+
+        /* Hover row */
+        .keyword-table tbody tr:hover td {
+            background: #242424;
+            color: #00E098;
+            cursor: pointer;
+            transition: 0.2s ease;
+        }
+
+        /* Alternate row shading */
+        .keyword-table tbody tr:nth-child(even) {
+            background-color: #202020;
+        }
+
+        /* Remove last row divider */
+        .keyword-table tbody tr:last-child td {
+            border-bottom: none;
+        }
+    </style>
+</head>
+<body>
+<div id="bar">
+
+    <ul class="barList">
+        <li><img src="../../img/logoWhite.png" width="50px" height="50px"></li>
+        <li>Courses</li>
+        <li>Problem solving</li>
+        <li>Rooms</li>
+        <li>Sandbox</li>
+    </ul>
+    <img id="profile" src="../../img/user.png" height="35" width="35" style=" margin: 8px 24px 8px 0px;">
+</div>
+<div class="block">
+    <!-- <div class="left">
+
+    </div> -->
+    <div class="content">
+        <h1 style="text-align: center;">variable </h1>
+        <h2 id="What is a variable?">What is a variable?</h2>
+        <p>
+
+            A variable is a name that refers to a value stored in memory.
+            Think of it as a labeled jar: you put a value in, label the jar,
+            and later you can read or replace what’s inside.
+
+        </p>
+        <h2 id="Types of Variables">Types of Variables </h2>
+
+        <div class="table-container">
+            <table>
+                <thead>
+                <tr>
+                    <th>Name</th>
+                    <th>What is Stored</th>
+                    <th>Example</th>
+                </tr>
+                </thead>
+                <tbody>
+                <tr>
+                    <td>Int</td>
+                    <td>Stores whole numbers</td>
+                    <td><code>X = 500</code></td>
+                </tr>
+                <tr>
+                    <td>Float</td>
+                    <td>Stores fractional (decimal) numbers</td>
+                    <td><code>X = 25.21</code></td>
+                </tr>
+                <tr>
+                    <td>Char</td>
+                    <td>Stores a single character</td>
+                    <td><code>X = 'a'</code></td>
+                </tr>
+                <tr>
+                    <td>Str</td>
+                    <td>Stores multiple characters (a string)</td>
+                    <td><code>X = "Python 3"</code></td>
+                </tr>
+                </tbody>
+            </table>
+        </div>
+
+        <h2 id="how to name ">How to name </h2>
+        <p>
+
+            A variable name in Python must follow specific rules so the interpreter can correctly understand and process it.
+            Good naming practice also makes programs easier to read and maintain.
+
+
+        </p>
+        <ol style="padding:5%; line-height: 2; background-color: #1a1a1a; border-radius: 12px; width: 80%">
+            <li>Variable name cannot start with a number</li>
+            <li>Variable name can only contain letters, numbers, and underscores</li>
+            <li>Variable name cannot contain spaces</li>
+            <li>Variable name cannot contain special characters (%, $, @, -, etc.)</li>
+            <li>Variable name is case-sensitive</li>
+            <li>Variable name cannot be a reserved Python keyword</li>
+            <li>Variable name should be meaningful (good practice)</li>
+            <li>Constants are written in UPPERCASE by convention</li>
+            <li>Variable name should be meaningful and descriptive</li>
+            <li>Use lowercase letters with underscores for multi-word names (snake_case)</li>
+            <li>Constants should be written in UPPERCASE</li>
+            <li>Avoid single-letter variable names except for temporary values (i, j, x)</li>
+
+
+
+            </ol>
+
+
+        <h2 id="print_variable">print variable </h2>
+        <p>
+            Now what if we want to print the value of a variable?
+        </p>
+        <code>
+           <p>  name = brain loop </p>
+           <p> print(name)</p>
+
+        </code>
+
+        <div class="output-box">
+
+            <pre>brain loop</pre>
+        </div>
+
+        <p>Note: It’s good practice to name your variables based on their actual purpose or functionality.</p>
+        <h2 id="print using Operator">print using Operator</h2>
+        <p>
+           1) we can use + operator to print
+
+
+        </p>
+        <code>
+            <p>name = brain loop</p>
+            <p>age = 22</p>
+            <p>print("hello" + name ,"your age is " + age)</p>
+
+
+        </code>
+        <div class="output-box">
+
+            <pre>hello brain loop your age is 22</pre>
+        </div>
+        <p> 2)str.format()</p>
+        <code>
+            <p>name = brain loop</p>
+            <p>age = 22</p>
+            <p>print("hello {} your age is {}".format(name, age))</p>
+
+
+        </code>
+
+        <div class="output-box">
+
+            <pre>hello brain loop your age is 22</pre>
+        </div>
+
+
+        <p>3) Using f-strings</p>
+        <code>
+            <p>name = brain loop</p>
+            <p>age = 22</p>
+            <p>print(f"hello {name} your age is {age}")</p>
+
+
+        </code>
+        <div class="output-box">
+
+            <pre>hello brain loop your age is 22</pre>
+        </div>
+
+
+        <p>
+            4) Percent % Formatting (ancient Python fossil)
+        </p>
+        <code>
+            <p>name = brain loop</p>
+            <p>age = 22</p>
+            <p>print("hello %s your age is %d" % (name, age))</p>
+
+
+        </code>
+        <div class="output-box">
+
+            <pre>hello brain loop your age is 22</pre>
+        </div>
+
+        <p> 5) Comma-separated</p>
+        <code>
+            <p>name = brain loop</p>
+            <p>age = 22</p>
+            <p>print("hello", name, "your age is", age)</p>
+
+
+        </code>
+        <div class="output-box">
+
+            <pre>hello brain loop your age is 22</pre>
+        </div>
+        <h2 id="Reassigning Variables">Reassigning Variables</h2>
+        <p>
+            Variables aren’t tattoos. You can change them.
+            some of them are store to the memory
+
+        </p>
+
+
+
+
+        <table class="keyword-table">
+            <thead>
+            <tr>
+                <th>Keyword</th>
+                <th>Keyword</th>
+                <th>Keyword</th>
+            </tr>
+            </thead>
+            <tbody>
+            <tr>
+                <td><span class="tooltip">False<span class="tip">Boolean value representing false</span></span></td>
+                <td><span class="tooltip">None<span class="tip">Represents no value (null)</span></span></td>
+                <td><span class="tooltip">True<span class="tip">Boolean value representing true</span></span></td>
+            </tr>
+
+            <tr>
+                <td><span class="tooltip">and<span class="tip">Logical AND operator</span></span></td>
+                <td><span class="tooltip">as<span class="tip">Used for aliasing imports</span></span></td>
+                <td><span class="tooltip">assert<span class="tip">Debugging check for expected conditions</span></span></td>
+            </tr>
+
+            <tr>
+                <td><span class="tooltip">async<span class="tip">Define asynchronous function</span></span></td>
+                <td><span class="tooltip">await<span class="tip">Pause execution until async task finished</span></span></td>
+                <td><span class="tooltip">break<span class="tip">Exit a loop immediately</span></span></td>
+            </tr>
+            <tr>
+                <td><span class="tooltip">class<span class="tip">Define a class</span></span></td>
+                <td><span class="tooltip">continue<span class="tip">Skip to next iteration in loop</span></span></td>
+                <td><span class="tooltip">def<span class="tip">Define a function</span></span></td>
+            </tr>
+            <tr>
+                <td><span class="tooltip">del<span class="tip">Delete a variable or object</span></span></td>
+                <td><span class="tooltip">elif<span class="tip">Else if condition</span></span></td>
+                <td><span class="tooltip">else<span class="tip">Else block of condition</span></span></td>
+            </tr>
+            <tr>
+                <td><span class="tooltip">except<span class="tip">Exception handling block</span></span></td>
+                <td><span class="tooltip">finally<span class="tip">Always executed block</span></span></td>
+                <td><span class="tooltip">for<span class="tip">Loop construct</span></span></td>
+            </tr>
+            <tr>
+                <td><span class="tooltip">from<span class="tip">Import specific module</span></span></td>
+                <td><span class="tooltip">global<span class="tip">Declare global variable</span></span></td>
+                <td><span class="tooltip">if<span class="tip">Conditional statement</span></span></td>
+            </tr>
+            <tr>
+                <td><span class="tooltip">import<span class="tip">Import module</span></span></td>
+                <td><span class="tooltip">in<span class="tip">Membership test</span></span></td>
+                <td><span class="tooltip">is<span class="tip">Identity comparison</span></span></td>
+            </tr>
+            <tr>
+                <td><span class="tooltip">lambda<span class="tip">Anonymous function</span></span></td>
+                <td><span class="tooltip">nonlocal<span class="tip">Access nonlocal variable</span></span></td>
+                <td><span class="tooltip">not<span class="tip">Logical NOT</span></span></td>
+            </tr>
+            <tr>
+                <td><span class="tooltip">or<span class="tip">Logical OR</span></span></td>
+                <td><span class="tooltip">pass<span class="tip">Do nothing placeholder</span></span></td>
+                <td><span class="tooltip">raise<span class="tip">Raise exception</span></span></td>
+            </tr>
+            <tr>
+                <td><span class="tooltip">return<span class="tip">Return value</span></span></td>
+                <td><span class="tooltip">try<span class="tip">Try block for exceptions</span></span></td>
+                <td><span class="tooltip">while<span class="tip">Loop construct</span></span></td>
+            </tr>
+            <tr>
+                <td><span class="tooltip">with<span class="tip">Context manager</span></span></td>
+                <td><span class="tooltip">yield<span class="tip">Yield value</span></span></td>
+                <td></td>
+            </tr>
+
+            </tbody>
+        </table>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+        <h2 id="Multiple Assignment">Multiple Assignment</h2>
+        <p>
+            Because typing the same line twice feels illegal:
+        </p>
+        <code>
+            <p>enter = out = 22</p>
+            <p>print(name, age)</p>
+        </code>
+        <div class="output-box">
+
+            <pre> 22  22</pre>
+        </div>
+
+        <p>
+            we can also use single line to set
+        </p>
+        <code>
+            name , age = "brain loop" , 22
+            print(name , age)
+
+        </code>
+        <div class="output-box">
+
+            <pre> brain loop 22</pre>
+        </div>
+
+        <h2 id="Constantst">Constants</h2>
+        <p>
+            Python does not have true constants, but we use uppercase naming to indicate a value should not change:
+
+        </p>
+        <code>
+            <p>PI = 3.14159</p>
+            <p>GRAVITY = 9.81</p>
+            <p> BEST_WEB_IS = brain loop</p>
+        </code>
+
+
+        <div class="lesson-nav">
+            <a href="intro.html" class="prev-btn">◀ Previous Lesson</a>
+            <a class="prev-btn">
+                <img src="../../img/correct%20icon.png" height="25px" width="25px">
+                Complete
+            </a>
+            <a href="input.html" class="next-btn">Next Lesson ▶</a>
+        </div>
+    </div>
+
+
+
+
+    <div class="navigate">
+        <h3>Lesson Content</h3>
+        <ul class="listNav">
+            <li><a href="#What is a variable?">What is a variable?</a></li>
+            <li><a href="#Types of Variables">Types of Variables</a></li>
+            <li><a href="#how to name ">how to name </a></li>
+            <li><a href="#Reassigning Variables">Reassigning Variables</a></li>
+            <li><a href="#Multiple Assignment">Multiple Assignment</a></li>
+            <li><a href="#Constantst">Constants</a></li>
+
+        </ul>
+    </div>
+</div>
+
+
+
+
+</body>
+<footer style="text-align: center; margin-block: 50px;">
+    © 2025 Python Basics — Learn, Build, and Have Fun
+</footer>
+<script src="../../lesson/chat-widget.js"></script>
+</html>
