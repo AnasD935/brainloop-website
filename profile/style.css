@@ -55,6 +55,7 @@ ul {
     height: 480px;
     border-radius: 15px;
    box-shadow: 0 10px 10px rgba(0,0,0,0.22);
+    animation: dropDown 0.65s ease-out forwards
 }
 
 .up{
@@ -116,4 +117,83 @@ ul {
     width: 100%;
     border-radius: 0px 0px 15px 15px;
     box-shadow: 0px -10px 20px rgba(0, 0, 0, 0.25);
+}
+
+.next-btn, .prev-btn {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    text-align: center;
+    background-color: white;
+    color: #00E098;
+    padding: 12px 28px;
+    border-radius: 30px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: background 0.2s ease;
+    width: 120px;
+
+}
+
+.next-btn:hover, .prev-btn:hover {
+    background-color: #1f46c2;
+}
+
+.footer{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* Initial state: moved up */
+.badges, .footer {
+    transform: translateY(-250px); /* start above */
+    opacity: 0;
+    animation: dropDown 1s ease-out forwards;
+    animation-delay: 1s; /* small delay after page loads */
+}
+
+@keyframes dropDown {
+    0% {
+        transform: translateY(-250px);
+        opacity: 0;
+    }
+
+    50% {
+        transform: translateY(-125);
+        opacity: 0;
+    }
+
+    100% {
+        transform: translateY(0);
+        opacity: 1;
+    }
+}
+
+@keyframes swing {
+    0% { transform: rotate(0deg); }
+    25% { transform: rotate(3deg); }
+    50% { transform: rotate(-1deg); }
+    75% { transform: rotate(3deg); }
+    100% { transform: rotate(0deg); }
+}
+
+.badges img {
+    transition: transform 0.3s ease; /* smooth initial transform */
+}
+
+.badges img:hover {
+    animation: swing 1s ease-in-out infinite;
+    transform-origin: top center; /* swing from bottom */
+}
+
+@keyframes dropDown {
+    0% {
+        transform: translateY(-40px);
+        opacity: 0;
+    }
+    100% {
+        transform: translateY(0);
+        opacity: 1;
+    }
 }
