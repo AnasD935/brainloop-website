@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tuples in Python</title>
+    <link href="../../lesson/style.css" rel="stylesheet">
+</head>
+<body>
+
+<div id="bar">
+    <ul class="barList">
+        <li><img src="../../img/logoWhite.png" width="50px" height="50px"></li>
+        <li>Courses</li>
+        <li>Problem solving</li>
+        <li>Rooms</li>
+        <li>Sandbox</li>
+    </ul>
+    <img id="profile" src="../../img/user.png" height="35px" width="35px" style="margin: 8px 24px 8px 0px;">
+</div>
+
+<div class="block">
+    <div class="content">
+
+        <h1 style="text-align:center;">Tuples</h1>
+
+        <h2 id="intro">Why Tuples?</h2>
+        <p>
+            Lists are flexible. You can add, remove, and edit items. But sometimes,
+            you need data that should never change.
+        </p>
+
+        <p>Examples:</p>
+        <ul>
+            <li>Days of the week</li>
+            <li>Months</li>
+            <li>Coordinates</li>
+            <li>Fixed settings</li>
+        </ul>
+
+        <p>For that, we use a <strong>Tuple</strong>.</p>
+
+
+        <h2 id="What is tuple?">What Is a Tuple?</h2>
+        <p>
+            A tuple is similar to a list, but with one important difference:
+            <strong>You cannot change it after creation.</strong>
+        </p>
+
+        <code>
+            <p>days = ("Monday", "Tuesday", "Wednesday")</p>
+            <p>print(days)</p>
+        </code>
+
+        <div class="output-box">
+            <pre>('Monday', 'Tuesday', 'Wednesday')</pre>
+        </div>
+
+
+        <h2 id="Duplicates">Tuples Allow Duplicates</h2>
+        <code>
+            <p>numbers = (1, 2, 2, 3, 3, 3)</p>
+            <p>print(numbers)</p>
+        </code>
+
+        <div class="output-box">
+            <pre>(1, 2, 2, 3, 3, 3)</pre>
+        </div>
+
+
+        <h2 id="Length">Tuple Length</h2>
+        <code>
+            <p>animals = ("cat", "dog", "rabbit")</p>
+            <p>print(len(animals))</p>
+        </code>
+
+        <div class="output-box">
+            <pre>3</pre>
+        </div>
+
+
+        <h2 id="Mixed">Mixed Data Types</h2>
+        <code>
+            <p>random_data = ("apple", 10, True, 3.5)</p>
+        </code>
+
+        <p>Possible. But for now, let’s keep things simple.</p>
+
+
+        <h2 id="Indexing">Accessing Tuple Items</h2>
+        <p>Tuples use indexes just like lists (starting from zero).</p>
+
+        <code>
+            <p>colors = ("red", "green", "blue")</p>
+            <p>print(colors[1])</p>
+        </code>
+
+        <div class="output-box">
+            <pre>green</pre>
+        </div>
+
+
+        <h3>Negative Indexing</h3>
+        <code>
+            <p>print(colors[-1])</p>
+        </code>
+
+        <div class="output-box">
+            <pre>blue</pre>
+        </div>
+
+
+        <h2 id="Slicing">Slicing Tuples</h2>
+        <code>
+            <p>numbers = (10, 20, 30, 40, 50)</p>
+            <p>print(numbers[1:4])</p>
+        </code>
+
+        <div class="output-box">
+            <pre>(20, 30, 40)</pre>
+        </div>
+
+
+        <h2 id="Immutable">Tuples Are Immutable</h2>
+        <p>You cannot modify a tuple. These will cause errors:</p>
+
+        <code>
+            <p>colors = ("red", "green", "blue")</p>
+            <p>colors[1] = "yellow"   # ❌ Error</p>
+        </code>
+
+
+        <h2 id="Hack">But... There’s a Trick</h2>
+        <p>You can temporarily convert it to a list:</p>
+
+        <code>
+            <p>colors = ("red", "green", "blue")</p>
+            <p>temp = list(colors)</p>
+            <p>temp[1] = "yellow"</p>
+            <p>colors = tuple(temp)</p>
+            <p>print(colors)</p>
+        </code>
+
+        <div class="output-box">
+            <pre>('red', 'yellow', 'blue')</pre>
+        </div>
+
+
+        <h2 id="Looping">Looping Through a Tuple</h2>
+
+        <code>
+<pre>fruits = ("apple", "banana", "cherry")
+for item in fruits:
+    print(item)</pre>
+        </code>
+
+        <div class="output-box">
+            <pre>apple
+banana
+cherry</pre>
+        </div>
+
+
+        <h2 id="Join">Joining Tuples</h2>
+        <code>
+            <p>tuple1 = (1, 2, 3)</p>
+            <p>tuple2 = (4, 5)</p>
+            <p>result = tuple1 + tuple2</p>
+            <p>print(result)</p>
+        </code>
+
+        <div class="output-box">
+            <pre>(1, 2, 3, 4, 5)</pre>
+        </div>
+
+
+        <h2 id="Methods">Tuple Methods</h2>
+
+        <div class="table-container">
+            <table>
+                <thead>
+                <tr>
+                    <th>Method</th>
+                    <th>Meaning</th>
+                </tr>
+                </thead>
+                <tbody>
+                <tr>
+                    <td>.count(item)</td>
+                    <td>Counts how many times an item appears</td>
+                </tr>
+                <tr>
+                    <td>.index(item)</td>
+                    <td>Returns the index of the first occurrence</td>
+                </tr>
+                </tbody>
+            </table>
+        </div>
+
+        <code>
+<pre>numbers = (2, 4, 4, 6, 4)
+
+print(numbers.count(4))
+print(numbers.index(6))</pre>
+        </code>
+
+        <div class="output-box">
+            <pre>3
+3</pre>
+        </div>
+
+
+        <h2 id="Challenge">Mini Challenge</h2>
+        <p>Create a tuple with 5 numbers and print the smallest and largest number.</p>
+
+        <code>
+<pre>nums = (4, 8, 1, 9, 3)
+print(min(nums))
+print(max(nums))</pre>
+        </code>
+
+        <div class="output-box">
+            <pre>1
+9</pre>
+        </div>
+
+
+        <div class="lesson-nav">
+            <a href="lists.html" class="prev-btn">◀ Previous Lesson</a>
+            <a class="prev-btn">
+                <img src="../../img/correct%20icon.png" height="25px" width="25px">
+                Complete
+            </a>
+            <a href="sets.html" class="next-btn">Next Lesson ▶</a>
+        </div>
+
+    </div>
+
+
+    <div class="navigate">
+        <h3>Lesson Content</h3>
+        <ul class="listNav">
+            <li><a href="#intro">Intro</a></li>
+            <li><a href="#What is tuple?">What is a Tuple?</a></li>
+            <li><a href="#Duplicates">Duplicates</a></li>
+            <li><a href="#Length">Length</a></li>
+            <li><a href="#Mixed">Data Types</a></li>
+            <li><a href="#Indexing">Indexing</a></li>
+            <li><a href="#Slicing">Slicing</a></li>
+            <li><a href="#Immutable">Immutability</a></li>
+            <li><a href="#Hack">Modifying Trick</a></li>
+            <li><a href="#Looping">Looping</a></li>
+            <li><a href="#Join">Joining Tuples</a></li>
+            <li><a href="#Methods">Methods</a></li>
+            <li><a href="#Challenge">Challenge</a></li>
+        </ul>
+    </div>
+</div>
+
+
+</body>
+<footer style="text-align:center; margin-block:50px;">
+    © 2025 Python Basics — Learn, Build, and Have Fun
+</footer>
+<script src="../../lesson/chat-widget.js"></script>
+</html>

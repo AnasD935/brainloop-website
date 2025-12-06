@@ -5,12 +5,12 @@ body {
     background-color: #1E1E1E;
     font-family: 'Montserrat', sans-serif;
     color: white;
-    
+
 }
 
 a {
     text-decoration: none;
-    color: white; 
+    color: white;
 }
 
 .barList{
@@ -99,4 +99,93 @@ a {
 
 .next-btn:hover, .prev-btn:hover {
     background-color: #1f46c2;
+}
+
+.content code {
+    background: #252525;
+    padding: 10px 15px;
+    border-left: 4px solid #00E098;
+    display: block;
+    font-size: 14px;
+    color: #dcdcdc;
+    border-radius: 5px;
+    margin-top: 20px;
+    width:fit-content;
+}
+.output-box {
+    background: #111;
+    border: 1px solid #444;
+    padding: 12px 15px;
+    border-radius: 5px;
+    margin-top: 15px;
+    width: fit-content;
+    max-width: 100%;
+}
+
+.output-box pre {
+    margin: 0;
+    font-family: Consolas, "Courier New", monospace;
+    font-size: 15px;
+    color: #e5e5e5;
+    white-space: pre-wrap;
+}
+
+.table-container {
+    margin-top: 25px;
+    overflow-x: auto;
+}
+
+table {
+    width: 80%;
+    border-collapse: collapse;
+    margin-top: 10px;
+    background-color: #1A1A1A;
+    border: 1px solid #333;
+    border-radius: 6px;
+    overflow: hidden;
+}
+
+thead {
+    background-color: #00E098;
+    color: #000;
+    font-weight: bold;
+}
+
+table th, table td {
+    padding: 14px 18px;
+    text-align: left;
+    font-size: 15px;
+}
+
+tbody tr {
+    border-bottom: 1px solid #333;
+}
+
+tbody tr:nth-child(even) {
+    background-color: #222;
+}
+
+tbody tr:hover {
+    background-color: #2d2d2d;
+    transition: 0.2s ease;
+}
+
+table code {
+    background: #252525;
+    border-left: 3px solid #00E098;
+    padding: 4px 6px;
+    display: inline-block;
+    border-radius: 4px;
+    font-size: 14px;
+}
+table td code {
+    border-left: none !important;
+    background: #2b2b2b !important;
+    padding: 6px 10px !important;
+    color: #d4d4d4 !important;
+    border-radius: 4px;
+    display: inline-block;
+    font-size: 14px;
+
+
 }

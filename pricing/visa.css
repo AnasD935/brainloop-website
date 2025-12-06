@@ -1,0 +1,152 @@
+body {
+    font-family: system-ui, sans-serif;
+    background: #0f172a;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+/* layout: card left, form right */
+.layout {
+    display: flex;
+    gap: 60px;
+    align-items: center;
+    justify-content: center;
+}
+
+/* ============ Card ============ */
+.credit-card {
+    width: 420px;
+    height: 230px;
+    position: relative;
+    perspective: 1000px;
+    flex-shrink: 0;
+}
+
+.card-face {
+    width: 100%;
+    height: 100%;
+    border-radius: 15px;
+    padding: 20px;
+    position: absolute;
+    backface-visibility: hidden;
+    color: white;
+    box-shadow: 0 0 15px rgba(0,0,0,.35);
+    transition: transform .6s ease;
+}
+
+/* front theme */
+.front {
+    background: linear-gradient(120deg,#1e3a8a,#0ea5e9);
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+/* back theme */
+.back {
+    background: linear-gradient(120deg,#0ea5e9,#1e3a8a);
+    transform: rotateY(180deg);
+}
+
+.credit-card.active .front {
+    transform: rotateY(180deg);
+}
+.credit-card.active .back {
+    transform: rotateY(360deg);
+}
+
+/* chip */
+.chip {
+    width: 55px;
+    height: 40px;
+    background: gold;
+    border-radius: 6px;
+}
+
+/* text layout */
+.card-number-display {
+    font-size: 22px;
+    letter-spacing: 2px;
+    margin-top: 10px;
+}
+
+.card-holder label,
+.card-exp label {
+    font-size: 12px;
+    opacity: .7;
+    text-transform: uppercase;
+}
+
+.card-holder-name {
+    font-size: 17px;
+}
+
+.exp-date {
+    font-size: 17px;
+}
+
+/* back elements */
+.stripe {
+    width: 100%;
+    height: 45px;
+    background: black;
+    margin-top: 15px;
+}
+
+.cvv-box {
+    margin-top: 35px;
+    background: white;
+    color: #111;
+    width: 90px;
+    padding: 10px 15px;
+    border-radius: 6px;
+    font-size: 18px;
+}
+
+/* ============ FORM ============ */
+form {
+    width: 320px;
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+}
+
+label {
+    color: white;
+    font-size: 14px;
+}
+
+input {
+    padding: 12px;
+    border: none;
+    border-radius: 8px;
+    font-size: 15px;
+    outline: none;
+    background: #e5e7eb;
+}
+
+button {
+    padding: 12px;
+    font-size: 15px;
+    border-radius: 8px;
+    border: none;
+    background: #2563eb;
+    color: white;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #1d4ed8;
+}
+
+#error {
+    color: rgb(255, 80, 80);
+    margin-top: -5px;
+}
+
+#success {
+    color: rgb(90, 255, 120);
+    margin-top: -5px;
+}

@@ -1,0 +1,481 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta viewport="width=device-width, initial-scale=1.0">
+    <title>Linked List</title>
+    <link href="../../lesson/style.css" rel="stylesheet">
+
+    <style>
+        /* Visual Linked List Styles */
+        .list-container {
+            display: flex;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 12px;
+            margin: 25px 0;
+            font-family: monospace;
+        }
+
+        .node {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            min-width: 48px;
+            padding: 10px 14px;
+            border-radius: 10px;
+            background: #1a1a1a;
+            color: #00e098;
+            border: 2px solid #00e098;
+            box-shadow: 0 0 8px rgba(0, 224, 152, 0.25);
+            transition: 0.25s ease;
+        }
+
+        .node.highlight {
+            background: #00e098;
+            color: #000;
+            border-color: #0bbf82;
+            box-shadow: 0 0 15px rgba(0, 224, 152, 0.6);
+            transform: translateY(-3px);
+        }
+
+        .arrow {
+            font-size: 20px;
+            color: #e6e6e6;
+        }
+
+        .ll-controls {
+            margin-top: 10px;
+            line-height: 2;
+        }
+
+        .ll-controls button {
+            padding: 6px 10px;
+            border-radius: 6px;
+            border: none;
+            cursor: pointer;
+            font-size: 13px;
+            font-weight: 600;
+            background: #00e098;
+            color: #000;
+            margin: 2px 3px;
+        }
+
+        .ll-controls button:hover {
+            background: #0bbf82;
+        }
+
+        .ll-controls input {
+            padding: 6px 8px;
+            margin: 2px 3px;
+            border-radius: 6px;
+            border: 1px solid #444;
+            background: #111;
+            color: #e6e6e6;
+            font-size: 13px;
+        }
+    </style>
+</head>
+<body>
+<div id="bar">
+    <ul class="barList">
+        <li><img src="../../img/logoWhite.png" width="50px" height="50px"></li>
+        <li>Courses</li>
+        <li>Problem solving</li>
+        <li>Rooms</li>
+        <li>Sandbox</li>
+    </ul>
+    <img id="profile" src="../../img/user.png" height="35" width="35" style=" margin: 8px 24px 8px 0px;">
+</div>
+
+<div class="block">
+    <div class="content">
+        <h1 style="text-align: center;">Linked List</h1>
+
+        <h2 id="What is linked list?">What is a Linked List?</h2>
+        <img  style="width: 50%;border-radius: 12px;" src="../../img/linkedlist.png">
+        <p>
+            A linked list is a linear data structure made of <strong>nodes</strong>.
+            Each node stores two things:
+        </p>
+        <ul style="padding-left: 5%;">
+            <li>The value (data)</li>
+            <li>A link (pointer) to the next node</li>
+        </ul>
+        <p>
+            You can think of it like students walking in a line: each one only knows who comes next.
+        </p>
+
+        <h2 id="Visual idea">Visual Idea</h2>
+        <p>Here’s how a simple linked list looks in a diagram:</p>
+
+        <div class="output-box">
+<pre>
+head
+ ↓
+[10] → [20] → [30] → None
+</pre>
+        </div>
+
+        <p>
+            The <strong>head</strong> points to the first node.
+            Each node points to the next one.
+            The last node points to <code>None</code> (nothing), which means “end of the list”.
+        </p>
+
+        <h2 id="Why use?">Why Use a Linked List?</h2>
+        <p>Lists/arrays are great, but they have some problems:</p>
+        <ul style="padding-left:5%;">
+            <li>Inserting in the middle may require shifting many elements</li>
+            <li>They often need a fixed or resized memory block</li>
+        </ul>
+        <p>A linked list fixes these by:</p>
+        <ul style="padding-left:5%;">
+            <li>Allowing fast insert/delete when you know where to change</li>
+            <li>Growing node by node, no need for one big memory block</li>
+        </ul>
+
+        <h2 id="Operations">Linked List Operations</h2>
+        <p>Here are the main things we can do with a linked list:</p>
+
+        <h3>1) Insert at the Beginning</h3>
+        <p><strong>Meaning:</strong> Add a new node at the start of the list.</p>
+        <img  style="width: 50%;border-radius: 12px;" src="../../img/linkedlistinsertbegin.png">
+        <div class="output-box">
+<pre>
+Before: head → 10 → 20 → 30 → None
+Insert: 5
+After:  head → 5 → 10 → 20 → 30 → None
+</pre>
+        </div>
+        <p><strong>Note:</strong> Fast, because we don’t need to move through the list.</p>
+
+        <h3>2) Insert at the End</h3>
+        <img style="width: 50%;border-radius: 12px;" src="../../img/linkedlistinsertend.png">
+        <p><strong>Meaning:</strong> Add a new node after the last element.</p>
+        <div class="output-box">
+<pre>
+Before: head → 10 → 20 → 30 → None
+Insert: 50
+After:  head → 10 → 20 → 30 → 50 → None
+</pre>
+        </div>
+        <p><strong>Note:</strong> We must walk to the last node first.</p>
+
+        <h3>3) Insert at a Specific Position</h3>
+        <img style="width: 50%;border-radius: 12px;" src="../../img/linkedlistinsert.png">
+        <p><strong>Meaning:</strong> Add a new node somewhere in the middle.</p>
+        <div class="output-box">
+<pre>
+Before: head → 10 → 20 → 30 → None
+Insert: 15 at index 1
+After:  head → 10 → 15 → 20 → 30 → None
+</pre>
+        </div>
+        <p><strong>Note:</strong> We stop at the node <strong>before</strong> the insert position.</p>
+
+        <h3>4) Delete a Node</h3>
+        <img style="width: 50%;border-radius: 12px;"src="../../img/linkedlistdelete.png">
+
+        <p><strong>Meaning:</strong> Remove a node and reconnect the list around it.</p>
+
+        <div class="output-box">
+
+
+            <pre>
+Before: head → 10 → 20 → 30 → None
+Delete: 20
+After:  head → 10 → 30 → None
+</pre>
+        </div>
+        <p><strong>Note:</strong> We need to find the node before the one we want to delete.</p>
+
+        <h3>5) Search for a Value</h3>
+        <p><strong>Meaning:</strong> Check if a value exists in the list.</p>
+        <div class="output-box">
+<pre>
+List:   10 → 20 → 30 → None
+Search: 30
+Result: found
+</pre>
+        </div>
+        <p><strong>Note:</strong> No shortcuts. We move node by node.</p>
+
+        <h3>6) Traverse (Print the List)</h3>
+        <p><strong>Meaning:</strong> Visit each node and show its value.</p>
+        <div class="output-box">
+<pre>
+Output: 10 → 20 → 30 → None
+</pre>
+        </div>
+        <p><strong>Use case:</strong> Great for debugging and seeing what’s actually stored.</p>
+
+        <h2 id="Python Example">Python Example</h2>
+
+        <p>Here’s a tiny linked list implementation in Python:</p>
+
+        <code>
+            <p>class Node:</p>
+            <p>&nbsp;&nbsp;def __init__(self, data):</p>
+            <p>&nbsp;&nbsp;&nbsp;&nbsp;self.data = data</p>
+            <p>&nbsp;&nbsp;&nbsp;&nbsp;self.next = None</p>
+            <br>
+            <p>class LinkedList:</p>
+            <p>&nbsp;&nbsp;def __init__(self):</p>
+            <p>&nbsp;&nbsp;&nbsp;&nbsp;self.head = None</p>
+            <br>
+            <p>&nbsp;&nbsp;def insert_at_end(self, data):</p>
+            <p>&nbsp;&nbsp;&nbsp;&nbsp;new_node = Node(data)</p>
+            <p>&nbsp;&nbsp;&nbsp;&nbsp;if not self.head:</p>
+            <p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;self.head = new_node</p>
+            <p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;return</p>
+            <p>&nbsp;&nbsp;&nbsp;&nbsp;temp = self.head</p>
+            <p>&nbsp;&nbsp;&nbsp;&nbsp;while temp.next:</p>
+            <p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;temp = temp.next</p>
+            <p>&nbsp;&nbsp;&nbsp;&nbsp;temp.next = new_node</p>
+            <br>
+            <p>&nbsp;&nbsp;def display(self):</p>
+            <p>&nbsp;&nbsp;&nbsp;&nbsp;temp = self.head</p>
+            <p>&nbsp;&nbsp;&nbsp;&nbsp;while temp:</p>
+            <p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;print(temp.data, end=" → ")</p>
+            <p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;temp = temp.next</p>
+            <p>&nbsp;&nbsp;print("None")</p>
+        </code>
+
+        <div class="output-box">
+<pre>
+10 → 20 → 30 → None
+</pre>
+        </div>
+
+        <h2 id="Interactive">Visual Linked List Playground</h2>
+        <p>
+            Now let’s play with a visual linked list.
+            You can insert, delete, and search values and watch the nodes update.
+        </p>
+
+        <div class="list-container" id="list"></div>
+
+        <div class="ll-controls">
+            <p><strong>Insert</strong></p>
+            <button onclick="insertBegin()">Insert Beginning</button>
+            <button onclick="insertEnd()">Insert End</button>
+            <button onclick="insertAtPosition()">Insert at Position</button>
+            <input type="number" id="posInput" placeholder="Index">
+
+            <p><strong>Delete</strong></p>
+            <button onclick="deleteFirst()">Delete First</button>
+            <button onclick="deleteLast()">Delete Last</button>
+            <button onclick="deleteValue()">Delete by Value</button>
+            <input type="number" id="deleteInput" placeholder="Value">
+
+            <p><strong>Search</strong></p>
+            <button onclick="search()">Search Value</button>
+            <input type="number" id="searchInput" placeholder="Value">
+        </div>
+
+        <div class="output-box" style="margin-top: 15px;">
+            <pre id="llMessage">Waiting for action...</pre>
+        </div>
+
+        <h2 id="Summary">Summary Table</h2>
+        <table class="keyword-table">
+            <thead>
+            <tr>
+                <th>Operation</th>
+                <th>Speed</th>
+                <th>Description</th>
+            </tr>
+            </thead>
+            <tbody>
+            <tr>
+                <td>Insert at beginning</td>
+                <td>Fast</td>
+                <td>Only head link changes</td>
+            </tr>
+            <tr>
+                <td>Insert at end</td>
+                <td>Slower</td>
+                <td>Need to reach last node</td>
+            </tr>
+            <tr>
+                <td>Insert at position</td>
+                <td>Medium</td>
+                <td>Stop at previous node</td>
+            </tr>
+            <tr>
+                <td>Delete</td>
+                <td>Medium</td>
+                <td>Need previous node link</td>
+            </tr>
+            <tr>
+                <td>Search</td>
+                <td>Slow</td>
+                <td>Visit nodes one by one</td>
+            </tr>
+            </tbody>
+        </table>
+
+        <div class="lesson-nav">
+            <a href="queue.html" class="prev-btn">◀ Previous Lesson</a>
+            <a class="prev-btn">
+                <img src="../../img/correct%20icon.png" height="25px" width="25px">
+                Complete
+            </a>
+            <a href="doubly.html" class="next-btn">Next Lesson ▶</a>
+        </div>
+    </div>
+
+    <div class="navigate">
+        <h3>Lesson Content</h3>
+        <ul class="listNav">
+            <li><a href="#What is linked list?">What is Linked List?</a></li>
+            <li><a href="#Visual idea">Visual Idea</a></li>
+            <li><a href="#Why use?">Why Use Linked List?</a></li>
+            <li><a href="#Operations">Operations</a></li>
+            <li><a href="#Python Example">Python Example</a></li>
+            <li><a href="#Interactive">Visual Playground</a></li>
+            <li><a href="#Summary">Summary</a></li>
+        </ul>
+    </div>
+</div>
+
+<footer style="text-align: center; margin-block: 50px;">
+    © 2025 Python Basics — Learn, Build, and Have Fun
+</footer>
+
+<script>
+    let linkedList = [10, 20, 30];
+
+    function renderList(highlightValue = null) {
+        const container = document.getElementById("list");
+        container.innerHTML = "";
+
+        // head label
+        const headTag = document.createElement("span");
+        headTag.textContent = "head →";
+        headTag.style.color = "#e6e6e6";
+        headTag.style.marginRight = "4px";
+        container.appendChild(headTag);
+
+        linkedList.forEach((value) => {
+            const node = document.createElement("div");
+            node.classList.add("node");
+            if (highlightValue !== null && value === highlightValue) {
+                node.classList.add("highlight");
+            }
+            node.textContent = value;
+            container.appendChild(node);
+
+            const arrow = document.createElement("div");
+            arrow.classList.add("arrow");
+            arrow.textContent = "→";
+            container.appendChild(arrow);
+        });
+
+        const noneTag = document.createElement("span");
+        noneTag.textContent = "None";
+        noneTag.style.color = "gray";
+        container.appendChild(noneTag);
+    }
+
+    function setMessage(msg) {
+        document.getElementById("llMessage").innerText = msg;
+    }
+
+    function randomValue() {
+        return Math.floor(Math.random() * 100);
+    }
+
+    function insertBegin() {
+        const value = randomValue();
+        linkedList.unshift(value);
+        renderList(value);
+        setMessage("Inserted at beginning: " + value);
+    }
+
+    function insertEnd() {
+        const value = randomValue();
+        linkedList.push(value);
+        renderList(value);
+        setMessage("Inserted at end: " + value);
+    }
+
+    function insertAtPosition() {
+        let pos = document.getElementById("posInput").value;
+        if (pos === "") {
+            setMessage("Enter a position first.");
+            return;
+        }
+        pos = parseInt(pos);
+        if (isNaN(pos) || pos < 0 || pos > linkedList.length) {
+            setMessage("Invalid position.");
+            return;
+        }
+        const value = randomValue();
+        linkedList.splice(pos, 0, value);
+        renderList(value);
+        setMessage("Inserted " + value + " at position " + pos);
+    }
+
+    function deleteFirst() {
+        if (linkedList.length === 0) {
+            setMessage("List is already empty.");
+            return;
+        }
+        const removed = linkedList.shift();
+        renderList();
+        setMessage("Deleted first node: " + removed);
+    }
+
+    function deleteLast() {
+        if (linkedList.length === 0) {
+            setMessage("List is already empty.");
+            return;
+        }
+        const removed = linkedList.pop();
+        renderList();
+        setMessage("Deleted last node: " + removed);
+    }
+
+    function deleteValue() {
+        let val = document.getElementById("deleteInput").value;
+        if (val === "") {
+            setMessage("Enter a value to delete.");
+            return;
+        }
+        val = parseInt(val);
+        const index = linkedList.indexOf(val);
+        if (index === -1) {
+            setMessage("Value not found in list.");
+            renderList();
+            return;
+        }
+        linkedList.splice(index, 1);
+        renderList();
+        setMessage("Deleted value: " + val);
+    }
+
+    function search() {
+        let val = document.getElementById("searchInput").value;
+        if (val === "") {
+            setMessage("Enter a value to search.");
+            return;
+        }
+        val = parseInt(val);
+        if (linkedList.includes(val)) {
+            renderList(val);
+            setMessage("Value found: " + val);
+        } else {
+            renderList();
+            setMessage("Value " + val + " not found.");
+        }
+    }
+
+    // initial render
+    renderList();
+</script>
+
+<script src="../../lesson/chat-widget.js"></script>
+</body>
+</html>

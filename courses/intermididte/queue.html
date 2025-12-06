@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Queue Data Structure</title>
+    <link href="../../lesson/style.css" rel="stylesheet">
+</head>
+<body>
+
+<div id="bar">
+    <ul class="barList">
+        <li><img src="../../img/logoWhite.png" width="50px" height="50px"></li>
+        <li>Courses</li>
+        <li>Problem Solving</li>
+        <li>Rooms</li>
+        <li>Sandbox</li>
+    </ul>
+    <img id="profile" src="../../img/user.png" height="35" width="35" style="margin: 8px 24px 8px 0px;">
+</div>
+
+<div class="block">
+
+    <div class="content">
+
+        <h1 style="text-align:center;">Queue Data Structure</h1>
+
+        <h2 id="What is queue?">What is a Queue?</h2>
+        <p>
+            A queue is a linear data structure that follows the
+            <strong>FIFO</strong> principle: <strong>First-In, First-Out</strong>.
+            That means the first element added is the first one removed.
+        </p>
+        <p>
+            Imagine people waiting in line at a store — the first person in the line gets served first.
+        </p>
+        <img style="background-color: #1a1a1a;" src="../../img/queue.png" width="50%" height="50%">
+
+        <h2 id="Why queue?">Where do Queues appear?</h2>
+        <p>Queues are everywhere in computer science:</p>
+
+        <ul style="padding-left:5%;">
+            <li>Printer task scheduling</li>
+            <li>CPU job processing</li>
+            <li>Handling requests in servers</li>
+            <li>Keyboard input processing</li>
+            <li>Breadth-First Search (BFS) in algorithms</li>
+        </ul>
+
+        <h2 id="Operations">Basic Queue Operations</h2>
+
+        <ol style="padding:5%; line-height:2; background:#1a1a1a; width:80%; border-radius:12px;">
+            <li><strong>Enqueue</strong> → Add to the back</li>
+            <li><strong>Dequeue</strong> → Remove from the front</li>
+            <li><strong>Peek</strong> → Check the first element without removing it</li>
+            <li><strong>IsEmpty</strong> → Check if queue has no items</li>
+            <li><strong>IsFull</strong> → Check if there is memory/size limit</li>
+        </ol>
+
+        <h2 id="How it works">How Does a Queue Work?</h2>
+
+        <ol style="padding-left:5%; line-height:1.8;">
+            <li>A pointer tracks the <strong>front</strong> (first element).</li>
+            <li>Another pointer tracks the <strong>rear</strong> (last element).</li>
+            <li>Enqueue adds at the rear.</li>
+            <li>Dequeue removes from the front.</li>
+            <li>If front > rear → the queue is empty.</li>
+        </ol>
+
+        <h2 id="Python Example">Queue Example in Python</h2>
+
+        <code>
+            <p>queue = [1, 4, 6, 9, 11]</p>
+        </code>
+
+        <h2 id="Interactive">Try It Yourself</h2>
+        <p>This demo behaves like a real queue:</p>
+
+        <div class="output-box" style="margin-top:15px;">
+            <pre id="queueDisplay">queue = [1, 4, 6, 9, 11]</pre>
+        </div>
+
+        <p style="margin-top:20px;">
+            Add:
+            <button onclick="enqueue()">Enqueue</button>
+            &nbsp;&nbsp;&nbsp;&nbsp;
+            Remove:
+            <button onclick="dequeue()">Dequeue</button>
+        </p>
+
+        <div class="output-box" style="margin-top:10px;">
+            <pre id="queueMessage">Waiting for action...</pre>
+        </div>
+
+        <h2 id="Peek Example">Peek Example</h2>
+        <p>
+            Peek shows the first item in the queue without removing it.
+        </p>
+
+        <code>
+            <p>queue = [7, 10, 22]</p>
+            <p>print(queue[0])     # Output → 7</p>
+        </code>
+
+        <div class="output-box">
+            <pre>7</pre>
+        </div>
+
+        <h2 id="Summary">Stack vs Queue Summary</h2>
+
+        <table class="keyword-table" style="margin-top:20px;">
+            <thead>
+            <tr>
+                <th>Feature</th>
+                <th>Stack</th>
+                <th>Queue</th>
+            </tr>
+            </thead>
+            <tbody>
+            <tr>
+                <td>Method</td>
+                <td>LIFO</td>
+                <td>FIFO</td>
+            </tr>
+            <tr>
+                <td>Add Operation</td>
+                <td>Push (Top)</td>
+                <td>Enqueue (Rear)</td>
+            </tr>
+            <tr>
+                <td>Remove Operation</td>
+                <td>Pop (Top)</td>
+                <td>Dequeue (Front)</td>
+            </tr>
+            <tr>
+                <td>Real-Life Example</td>
+                <td>Stack of plates</td>
+                <td>People waiting in line</td>
+            </tr>
+            </tbody>
+        </table>
+
+
+        <div class="lesson-nav">
+            <a href="stack.html" class="prev-btn">◀ Previous Lesson</a>
+            <a class="prev-btn">
+                <img src="../../img/correct%20icon.png" height="25px" width="25px">
+                Complete
+            </a>
+            <a href="practice.html" class="next-btn">Next Lesson ▶</a>
+        </div>
+
+    </div>
+
+    <div class="navigate">
+        <h3>Lesson Content</h3>
+        <ul class="listNav">
+            <li><a href="#What is queue?">What is a Queue?</a></li>
+            <li><a href="#Why queue?">Why Use Queues?</a></li>
+            <li><a href="#Operations">Queue Operations</a></li>
+            <li><a href="#How it works">How It Works</a></li>
+            <li><a href="#Python Example">Python Example</a></li>
+            <li><a href="#Interactive">Interactive Demo</a></li>
+            <li><a href="#Peek Example">Peek Example</a></li>
+            <li><a href="#Summary">Stack vs Queue</a></li>
+        </ul>
+    </div>
+
+</div>
+
+<footer style="text-align:center; margin-block:50px;">
+    © 2025 Python Basics — Learn, Build, and Have Fun
+</footer>
+
+<script>
+    let queue = [1, 4, 6, 9, 11];
+
+    function updateQueueDisplay() {
+        document.getElementById("queueDisplay").innerText = `queue = ${JSON.stringify(queue)}`;
+    }
+
+    function enqueue() {
+        const value = Math.floor(Math.random() * 100);
+        queue.push(value);
+        updateQueueDisplay();
+        document.getElementById("queueMessage").innerText = `✔️ Enqueued: ${value}`;
+    }
+
+    function dequeue() {
+        if (queue.length === 0) {
+            document.getElementById("queueMessage").innerText = "❌ Queue is empty!";
+            return;
+        }
+        const removed = queue.shift();
+        updateQueueDisplay();
+        document.getElementById("queueMessage").innerText = `🗑️ Removed: ${removed}`;
+    }
+
+    updateQueueDisplay();
+</script>
+
+<script src="../../lesson/chat-widget.js"></script>
+</body>
+</html>
