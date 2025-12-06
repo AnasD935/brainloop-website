@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Encapsulation – Python OOP</title>
+    <link href="../../lesson/style.css" rel="stylesheet">
+
+    <style>
+        .output-box {
+            background: #111;
+            color: #00e098;
+            border: 1px solid #00e098;
+            padding: 14px;
+            margin-top: 12px;
+            border-radius: 8px;
+            overflow-x: auto;
+        }
+
+        table {
+            width: 100%;
+            margin-top: 20px;
+            border-collapse: collapse;
+            background: #1a1a1a;
+            border-radius: 10px;
+            overflow: hidden;
+        }
+
+        th, td {
+            padding: 10px 14px;
+            border-bottom: 1px solid #333;
+            color: #eee;
+        }
+
+        thead {
+            background: linear-gradient(90deg, #00E098, #0bbf82);
+            color: #000;
+        }
+    </style>
+</head>
+
+<body>
+
+<div id="bar">
+    <ul class="barList">
+        <li><img src="../../img/logoWhite.png" width="50px"></li>
+        <li>Courses</li>
+        <li>OOP</li>
+        <li>Sandbox</li>
+    </ul>
+    <img id="profile" src="../../img/user.png" height="35" style="margin:8px 24px;">
+</div>
+
+<div class="block">
+    <div class="content">
+
+        <h1 style="text-align:center;">Encapsulation in Python OOP 🔒</h1>
+
+        <p>
+            Encapsulation is one of the most important principles of Object-Oriented Programming.
+            The idea is simple:
+        </p>
+
+        <div class="output-box"><pre>
+Keep the data safe, controlled, and accessed only in the correct way.
+</pre></div>
+
+        <p>
+            Instead of letting anyone access or change internal variables directly, we hide them and expose only safe methods (like getters/setters).
+        </p>
+
+        <hr><br>
+
+        <h2>Why Do We Need Encapsulation?</h2>
+
+        <ul style="padding-left:5%;">
+            <li>To protect data from accidental or dangerous modification</li>
+            <li>To control how values are changed or accessed</li>
+            <li>To prevent bugs caused by direct manipulation</li>
+            <li>To make code easier to maintain and update later</li>
+        </ul>
+
+        <hr><br>
+
+        <h2>Access Levels in Python</h2>
+
+        <p>Python doesn't have strict private keywords like Java or C++, but it follows naming rules:</p>
+
+        <table>
+            <thead><tr><th>Type</th><th>Syntax</th><th>Meaning</th></tr></thead>
+            <tbody>
+            <tr><td>Public</td><td><code>name</code></td><td>Everyone can access</td></tr>
+            <tr><td>Protected</td><td><code>_name</code></td><td>Internal use (convention)</td></tr>
+            <tr><td>Private</td><td><code>__name</code></td><td>Python hides it (name mangling)</td></tr>
+            </tbody>
+        </table>
+
+        <hr><br>
+
+        <h2>Example: Without Encapsulation (Bad Way 😬)</h2>
+
+        <div class="output-box"><pre>
+class BankAccount:
+    def __init__(self, balance):
+        self.balance = balance
+
+acc = BankAccount(500)
+acc.balance = -99999  # chaos.
+print(acc.balance)
+</pre></div>
+
+        <p><strong>Output:</strong></p>
+
+        <div class="output-box"><pre>-99999</pre></div>
+
+        <p>Yeah... not great. A bank allowing negative infinity balance is how worlds collapse.</p>
+
+        <hr><br>
+
+        <h2>Encapsulation Done Right ✔</h2>
+
+        <div class="output-box"><pre>
+class BankAccount:
+    def __init__(self, balance):
+        self.__balance = balance  # private variable
+
+    def deposit(self, amount):
+        if amount > 0:
+            self.__balance += amount
+
+    def withdraw(self, amount):
+        if 0 < amount <= self.__balance:
+            self.__balance -= amount
+
+    def get_balance(self):
+        return self.__balance
+
+
+acc = BankAccount(500)
+acc.withdraw(200)
+print(acc.get_balance())
+</pre></div>
+
+        <p><strong>Output:</strong></p>
+
+        <div class="output-box"><pre>300</pre></div>
+
+        <p>
+            Now we have control — no accidental destruction of financial systems.
+        </p>
+
+        <hr><br>
+
+        <h2>But Can We Still Access Private Data?</h2>
+
+        <p>
+            Technically yes (Python doesn't have true private), but it's not recommended:
+        </p>
+
+        <div class="output-box"><pre>
+print(acc._BankAccount__balance)  # python: do you REALLY want to?
+</pre></div>
+
+        <p>
+            This is called <strong>name mangling</strong>. Python hides private variables by renaming them internally.
+        </p>
+
+        <hr><br>
+
+        <h2>When to Use Encapsulation?</h2>
+
+        <ul style="padding-left:5%;">
+            <li>When working with sensitive information (passwords, banking, grades, etc.)</li>
+            <li>When the value must follow rules (age ≥ 0, salary ≥ minimum wage, etc.)</li>
+            <li>When you want clean safe access using methods instead of chaos</li>
+        </ul>
+
+        <hr><br>
+
+        <h2>Quick Summary 🧠</h2>
+
+        <ul style="padding-left:5%;">
+            <li>Encapsulation protects variables and controls access.</li>
+            <li><code>_variable</code> → meant to be internal (convention).</li>
+            <li><code>__variable</code> → private (name mangling).</li>
+            <li>Use getter/setter methods to safely control changes.</li>
+        </ul>
+
+        <div class="lesson-nav">
+            <a href="static_method.html" class="prev-btn">◀ Previous</a>
+            <a class="prev-btn"><img src="../../img/correct%20icon.png" height="25"> Complete</a>
+            <a href="Inheritance.html" class="next-btn">Next ▶</a>
+        </div>
+
+    </div>
+
+    <div class="navigate">
+        <h3>Lesson Content</h3>
+        <ul class="listNav">
+            <li>Why Encapsulation?</li>
+            <li>Access Levels</li>
+            <li>Good vs Bad Code</li>
+            <li>Summary</li>
+        </ul>
+    </div>
+</div>
+
+<footer style="text-align:center;margin-block:40px;">
+    © 2025 Python OOP — Learn, Build, and Apply
+</footer>
+
+<script src="../../lesson/chat-widget.js"></script>
+
+</body>
+</html>
