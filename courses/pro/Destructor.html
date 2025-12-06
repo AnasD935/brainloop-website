@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Destructor in OOP</title>
+    <link rel="stylesheet" href="../../lesson/style.css">
+
+    <style>
+        .example-box {
+            background: #111;
+            border: 1px solid #00e098;
+            border-radius: 10px;
+            padding: 14px;
+            margin-top: 12px;
+            color: #cfcfcf;
+        }
+
+        .diagram {
+            background: #1a1a1a;
+            padding: 18px;
+            border-radius: 10px;
+            border: 2px dashed #00e098;
+            margin: 18px 0;
+            text-align: center;
+        }
+    </style>
+</head>
+<body>
+
+<div id="bar">
+    <ul class="barList">
+        <li><img src="../../img/logoWhite.png" width="50px"></li>
+        <li>Courses</li>
+        <li>OOP</li>
+        <li>Sandbox</li>
+    </ul>
+    <img id="profile" src="../../img/user.png" height="35" style="margin:8px 24px;">
+</div>
+
+<div class="block">
+    <div class="content">
+
+        <h1 style="text-align:center;">Destructor in OOP 💀</h1>
+
+        <p>
+            A <strong>destructor</strong> is a special method that is called automatically when an object is about to be destroyed from memory.
+        </p>
+
+        <p>
+            If the constructor is the <strong>"birth certificate"</strong>,
+            the destructor is the <strong>"goodbye message"</strong>.
+        </p>
+
+        <div class="diagram">
+            🔥 Object created → works → no longer needed → memory cleanup
+            <br><br>
+            Destructor: <em>"My job here is done."</em>
+        </div>
+
+        <hr><br>
+
+        <h2>Why Do We Need a Destructor?</h2>
+
+        <p>
+            In Python, memory cleanup happens automatically (thanks to garbage collection), so destructors are not always required.
+        </p>
+
+        <p>
+            But they are useful when you want to:
+        </p>
+
+        <ul style="padding-left:5%;">
+            <li>Close files</li>
+            <li>Close database connections</li>
+            <li>Release system resources</li>
+            <li>Print a final message for debugging</li>
+        </ul>
+
+        <hr><br>
+
+        <h2>Destructor Syntax</h2>
+
+        <p>
+            Python uses <strong>__del__()</strong> as the destructor method.
+        </p>
+
+        <div class="example-box">
+            class Car:<br>
+            &nbsp;&nbsp;&nbsp;&nbsp;def __init__(self, brand):<br>
+            &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;self.brand = brand<br>
+            &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;print(f"{brand} created 🚗")<br><br>
+
+            &nbsp;&nbsp;&nbsp;&nbsp;def __del__(self):<br>
+            &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;print(f"{self.brand} destroyed 💀")<br><br>
+
+            car1 = Car("BMW")<br>
+            del car1     # manually deleting object
+        </div>
+
+        <div class="diagram">
+            ⚠️ When <code>del</code> is called → Python triggers <strong>__del__()</strong>.
+        </div>
+
+        <hr><br>
+
+        <h2>Destructor Without Manual Delete</h2>
+
+        <p>
+            Sometimes you don't call <code>del</code>.
+            Python will destroy the object automatically when it goes out of scope.
+        </p>
+
+        <div class="example-box">
+            def make_object():<br>
+            &nbsp;&nbsp;&nbsp;&nbsp;temp = Car("Toyota")<br><br>
+            make_object()  # function ends → object gone
+        </div>
+
+        <p>
+            When the function ends, <code>temp</code> disappears → destructor runs.
+        </p>
+
+        <hr><br>
+
+        <h2>Important Notes 🧠</h2>
+
+        <table class="keyword-table">
+            <thead>
+            <tr><th>Behavior</th><th>Description</th></tr>
+            </thead>
+            <tbody>
+            <tr><td>Automatic</td><td>Python calls destructor when object is removed</td></tr>
+            <tr><td>Not guaranteed timing</td><td>It may not run immediately (GC timing)</td></tr>
+            <tr><td>Good for cleanup</td><td>Use it to free resources</td></tr>
+            <tr><td>Not required always</td><td>Python handles memory automatically</td></tr>
+            </tbody>
+        </table>
+
+        <hr><br>
+
+        <h2>Summary 📝</h2>
+
+        <p>
+            | Constructor = setup | Destructor = cleanup |
+        </p>
+
+        <div class="diagram">
+            🌱 Birth → 🧠 Life → 💀 Destructor → 🗑 Memory Freed
+        </div>
+
+        <hr><br>
+
+        <div class="lesson-nav">
+            <a href="getters.html" class="prev-btn">◀ Back</a>
+            <a class="prev-btn"><img src="../../img/correct%20icon.png" height="25"> Complete</a>
+            <a href="inheritance.html" class="next-btn">Next ▶</a>
+        </div>
+
+    </div>
+
+    <div class="navigate">
+        <h3>Lesson Content</h3>
+        <ul class="listNav">
+            <li>What is destructor?</li>
+            <li>When it runs</li>
+            <li>How to use</li>
+            <li>Cleanup use cases</li>
+        </ul>
+    </div>
+</div>
+
+<footer style="text-align:center;margin-block:40px;">
+    © 2025 Python Basics — Learn, Build, and Have Fun
+</footer>
+
+<script src="../../lesson/chat-widget.js"></script>
+</body>
+</html>

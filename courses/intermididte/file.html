@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta viewport="content-width=device-width, initial-scale=1.0">
+    <title>File Handling & JSON</title>
+    <link href="../../lesson/style.css" rel="stylesheet">
+</head>
+<body>
+
+<div id="bar">
+    <ul class="barList">
+        <li><img src="../../img/logoWhite.png" width="50px"></li>
+        <li>Courses</li>
+        <li>Problem Solving</li>
+        <li>Rooms</li>
+        <li>Sandbox</li>
+    </ul>
+    <img id="profile" src="../../img/user.png" width="35">
+</div>
+
+<div class="block">
+    <div class="content">
+
+        <h1 style="text-align:center;">File Handling & JSON</h1>
+
+        <h2 id="what">Why Work With Files?</h2>
+        <p>
+            Until now, everything your programs did disappeared when you closed them.
+            Files allow your program to <strong>save data permanently</strong> so it can be used later.
+            Like saving user progress, notes, game scores, login info, etc.
+        </p>
+
+        <h2 id="open">Opening a File</h2>
+        <p>
+            Python uses the <code>open()</code> function to work with files.
+        </p>
+
+        <code>
+            <p>file = open("data.txt", "w")</p>
+            <p>file.write("Hello BrainLoop!")</p>
+            <p>file.close()</p>
+        </code>
+
+        <div class="output-box"><pre>Creates a file named data.txt and writes inside it.</pre></div>
+
+        <p>
+            Modes you can use:
+        </p>
+
+        <table class="keyword-table">
+            <thead><tr><th>Mode</th><th>Meaning</th></tr></thead>
+            <tbody>
+            <tr><td>"w"</td><td>Write (overwrites file)</td></tr>
+            <tr><td>"a"</td><td>Append (add at end)</td></tr>
+            <tr><td>"r"</td><td>Read</td></tr>
+            <tr><td>"x"</td><td>Create file (error if exists)</td></tr>
+            </tbody>
+        </table>
+
+        <h2 id="write">Writing to a File</h2>
+
+        <code>
+            <p>file = open("notes.txt", "w")</p>
+            <p>file.write("Python is fun!")</p>
+            <p>file.close()</p>
+        </code>
+
+        <h2 id="read">Reading From a File</h2>
+
+        <code>
+            <p>file = open("notes.txt", "r")</p>
+            <p>print(file.read())</p>
+            <p>file.close()</p>
+        </code>
+
+        <div class="output-box"><pre>Python is fun!</pre></div>
+
+        <h2 id="better-way">A Better Way: with</h2>
+        <p>
+            Using <code>with</code> automatically closes the file for you.
+        </p>
+
+        <code>
+            <p>with open("notes.txt", "r") as file:</p>
+            <p>&nbsp;&nbsp;&nbsp;&nbsp;print(file.read())</p>
+        </code>
+
+        <h2 id="lines">Reading Line by Line</h2>
+
+        <code>
+            <p>with open("notes.txt", "r") as file:</p>
+            <p>&nbsp;&nbsp;&nbsp;&nbsp;for line in file:</p>
+            <p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;print(line)</p>
+        </code>
+
+
+        <h2 id="append">Appending to a File</h2>
+
+        <code>
+            <p>with open("notes.txt", "a") as file:</p>
+            <p>&nbsp;&nbsp;&nbsp;&nbsp;file.write("\nThis line was added later.")</p>
+        </code>
+
+        <div class="output-box"><pre>Appends text without removing old content.</pre></div>
+
+
+        <br><hr><br>
+
+        <h1 style="text-align:center;">JSON</h1>
+
+        <h2 id="json-what">What is JSON?</h2>
+        <p>
+            JSON stands for <strong>JavaScript Object Notation</strong>.
+            It’s a format used everywhere to store and transfer data.
+            Think of it as a dictionary stored in a file.
+        </p>
+
+        <div class="output-box"><pre>{
+  "name": "BrainLoop",
+  "age": 22,
+  "skills": ["Python", "Java", "Security"]
+}</pre></div>
+
+        <h2 id="json-write">Writing JSON in Python</h2>
+        <p>We need the <code>json</code> module:</p>
+
+        <code>
+            <p>import json</p>
+            <p>data = {"name": "BrainLoop", "age": 22}</p>
+            <p>with open("user.json", "w") as file:</p>
+            <p>&nbsp;&nbsp;&nbsp;&nbsp;json.dump(data, file)</p>
+        </code>
+
+        <h2 id="json-read">Reading JSON</h2>
+
+        <code>
+            <p>import json</p>
+            <p>with open("user.json", "r") as file:</p>
+            <p>&nbsp;&nbsp;&nbsp;&nbsp;user = json.load(file)</p>
+            <p>print(user["name"])</p>
+        </code>
+
+        <div class="output-box"><pre>BrainLoop</pre></div>
+
+        <h2 id="update-json">Updating JSON</h2>
+
+        <code>
+            <p>import json</p>
+            <p>with open("user.json", "r") as file:</p>
+            <p>&nbsp;&nbsp;&nbsp;&nbsp;data = json.load(file)</p>
+
+            <p>data["country"] = "Palestine"</p>
+
+            <p>with open("user.json", "w") as file:</p>
+            <p>&nbsp;&nbsp;&nbsp;&nbsp;json.dump(data, file)</p>
+        </code>
+
+        <div class="output-box"><pre>JSON file updated successfully.</pre></div>
+
+
+        <h2 id="when">When Do We Use Files & JSON?</h2>
+
+        <ul style="padding-left:5%;">
+            <li>Saving settings (theme, preferences)</li>
+            <li>Storing user data</li>
+            <li>Game progress</li>
+            <li>Saving to-do lists, notes</li>
+            <li>Communication between programs</li>
+        </ul>
+
+
+        <div class="lesson-nav">
+            <a href="recursion.html" class="prev-btn">◀ Previous Lesson</a>
+            <a class="prev-btn"><img src="../../img/correct%20icon.png" width="20"> Complete</a>
+            <a href="linkedlist.html" class="next-btn">Next Lesson ▶</a>
+        </div>
+
+    </div>
+
+    <div class="navigate">
+        <h3>Lesson Content</h3>
+        <ul class="listNav">
+            <li><a href="#what">Why Files?</a></li>
+            <li><a href="#open">Opening Files</a></li>
+            <li><a href="#write">Writing</a></li>
+            <li><a href="#read">Reading</a></li>
+            <li><a href="#better-way">with Statement</a></li>
+            <li><a href="#append">Append</a></li>
+            <li><a href="#json-what">JSON</a></li>
+            <li><a href="#json-write">Write JSON</a></li>
+            <li><a href="#json-read">Read JSON</a></li>
+            <li><a href="#update-json">Update JSON</a></li>
+            <li><a href="#when">Use Cases</a></li>
+        </ul>
+    </div>
+</div>
+
+<footer style="text-align:center;margin-block:50px;">
+    © 2025 Python Basics — Learn, Build, and Have Fun
+</footer>
+
+<script src="../../lesson/chat-widget.js"></script>
+
+</body>
+</html>

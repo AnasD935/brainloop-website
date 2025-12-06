@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Polymorphism in OOP</title>
+    <link href="../../lesson/style.css" rel="stylesheet">
+
+    <style>
+        .example-box {
+            background: #111;
+            border: 1px solid #00e098;
+            border-radius: 10px;
+            padding: 14px;
+            margin-top: 12px;
+            color: #cfcfcf;
+            font-family: monospace;
+        }
+
+        .diagram {
+            background: #1a1a1a;
+            padding: 18px;
+            border-radius: 10px;
+            border: 2px dashed #00e098;
+            margin: 18px 0;
+            text-align: center;
+            color: #00e098;
+            font-weight: bold;
+        }
+
+        .keyword-table {
+            width: 100%;
+            border-collapse: separate;
+            border-spacing: 0;
+            background: #1a1a1a;
+            border-radius: 12px;
+            margin-top: 20px;
+            overflow: hidden;
+            box-shadow: 0 0 15px rgba(0,224,152,0.12);
+        }
+
+        .keyword-table th, .keyword-table td {
+            padding: 10px 12px;
+            border-bottom: 1px solid #333;
+            font-size: 14px;
+        }
+
+        .keyword-table thead {
+            background: linear-gradient(90deg, #00E098, #0bbf82);
+            color: #000;
+            font-weight: 700;
+        }
+    </style>
+
+</head>
+
+<body>
+
+<div id="bar">
+    <ul class="barList">
+        <li><img src="../../img/logoWhite.png" width="50px"></li>
+        <li>Courses</li>
+        <li>OOP</li>
+        <li>Sandbox</li>
+    </ul>
+    <img id="profile" src="../../img/user.png" height="35" style="margin:8px 24px;">
+</div>
+
+<div class="block">
+    <div class="content">
+
+        <h1 style="text-align:center;">Polymorphism in OOP 🎭</h1>
+
+        <p>
+            Polymorphism allows objects to respond to the same method name in different ways.
+            The word comes from Greek:
+        </p>
+
+        <ul style="padding-left:5%;">
+            <li><strong>Poly</strong> → many</li>
+            <li><strong>Morph</strong> → forms</li>
+        </ul>
+
+        <p>
+            In simple words:
+            <br><strong>One function name → different behavior depending on the object calling it.</strong>
+        </p>
+
+        <div class="diagram">
+            Same Command → Different Output
+            (Depends on the object)
+        </div>
+
+        <hr><br>
+
+        <h2>Why do we need polymorphism?</h2>
+
+        <p>
+            Without polymorphism, code becomes repetitive and tied to specific classes.
+            Polymorphism allows:
+        </p>
+
+        <ul style="padding-left:5%;">
+            <li>Cleaner and scalable code</li>
+            <li>Flexible system design</li>
+            <li>Reuse of structure and naming</li>
+            <li>True object-oriented behavior</li>
+        </ul>
+
+        <hr><br>
+
+        <h2>Runtime Polymorphism (Method Overriding)</h2>
+
+        <p>
+            The most common form of polymorphism in Python. The child class replaces a method from the parent class.
+        </p>
+
+        <div class="example-box">
+            class Animal:<br>
+            &nbsp;&nbsp;def speak(self):<br>
+            &nbsp;&nbsp;&nbsp;&nbsp;return "Some sound"<br><br>
+
+            class Dog(Animal):<br>
+            &nbsp;&nbsp;def speak(self):<br>
+            &nbsp;&nbsp;&nbsp;&nbsp;return "Woof!"<br><br>
+
+            class Cat(Animal):<br>
+            &nbsp;&nbsp;def speak(self):<br>
+            &nbsp;&nbsp;&nbsp;&nbsp;return "Meow!"<br><br>
+
+            animals = [Dog(), Cat(), Animal()]<br><br>
+
+            for a in animals:<br>
+            &nbsp;&nbsp;print(a.speak())
+        </div>
+
+        <p><strong>Same method name → different result.</strong></p>
+
+        <hr><br>
+
+        <h2>Duck Typing (Python-Style Polymorphism)</h2>
+
+        <p>
+            Python doesn’t check the type.
+            If an object has the required method, Python just uses it.
+        </p>
+
+        <div class="diagram">
+            "If it walks like a duck and quacks like a duck, Python calls it a duck."
+        </div>
+
+        <div class="example-box">
+            class Dog:<br>
+            &nbsp;&nbsp;def speak(self):<br>
+            &nbsp;&nbsp;&nbsp;&nbsp;return "Woof"<br><br>
+
+            class RobotDog:<br>
+            &nbsp;&nbsp;def speak(self):<br>
+            &nbsp;&nbsp;&nbsp;&nbsp;return "🔊 Digital Woof"<br><br>
+
+            def make_sound(obj):<br>
+            &nbsp;&nbsp;return obj.speak()<br><br>
+
+            print(make_sound(Dog()))<br>
+            print(make_sound(RobotDog()))
+        </div>
+
+        <p>
+            Works even without inheritance → because Python focuses on behavior, not type.
+        </p>
+
+        <hr><br>
+
+        <h2>Operator Polymorphism</h2>
+
+        <p>
+            Operators behave differently based on data type.
+        </p>
+
+        <div class="example-box">
+            print(5 + 7)              # numbers → addition<br>
+            print("Hello " + "You")   # strings → concatenation<br>
+            print([1,2] + [3,4])      # lists → merge
+        </div>
+
+        <hr><br>
+
+        <h2>Function Polymorphism</h2>
+
+        <p>
+            Some built-in functions adapt automatically depending on the object.
+        </p>
+
+        <div class="example-box">
+            print(len("Python"))<br>
+            print(len([1,2,3,4]))<br>
+            print(len({10,20,30}))
+        </div>
+
+        <hr><br>
+
+        <h2>Comparison of Polymorphism Types</h2>
+
+        <table class="keyword-table">
+            <thead>
+            <tr>
+                <th>Type</th>
+                <th>Requires Inheritance?</th>
+                <th>When Does It Happen?</th>
+                <th>Python Support</th>
+            </tr>
+            </thead>
+            <tbody>
+            <tr>
+                <td>Method Overriding</td>
+                <td>✔ Yes</td>
+                <td>Runtime</td>
+                <td>✔ Fully supported</td>
+            </tr>
+            <tr>
+                <td>Duck Typing</td>
+                <td>❌ No</td>
+                <td>Runtime</td>
+                <td>✔ Very common</td>
+            </tr>
+            <tr>
+                <td>Operator Polymorphism</td>
+                <td>❌ No</td>
+                <td>Runtime</td>
+                <td>✔ Built-in</td>
+            </tr>
+            </tbody>
+        </table>
+
+        <hr><br>
+
+        <h2>Why Polymorphism Matters</h2>
+
+        <ul style="padding-left:5%;">
+            <li>Supports abstraction</li>
+            <li>Improves software design</li>
+            <li>Makes code independent from specific classes</li>
+            <li>Follows OOP principles like Open-Closed principle</li>
+        </ul>
+
+        <div class="diagram">
+            Polymorphism = Reusable + Flexible + Professional Code
+        </div>
+
+        <hr><br>
+
+        <div class="lesson-nav">
+            <a href="inheritance.html" class="prev-btn">◀ Previous Lesson</a>
+            <a class="prev-btn"><img src="../../img/correct%20icon.png" height="25"> Complete</a>
+            <a href="abstract.html" class="next-btn">Next Lesson ▶</a>
+        </div>
+
+    </div>
+
+    <div class="navigate">
+        <h3>Lesson Content</h3>
+        <ul class="listNav">
+            <li>What is polymorphism?</li>
+            <li>Why we use it</li>
+            <li>Method overriding</li>
+            <li>Duck typing</li>
+            <li>Operator polymorphism</li>
+            <li>Summary</li>
+        </ul>
+    </div>
+</div>
+
+<footer style="text-align:center;margin-block:40px;">
+    © 2025 Python Basics — Learn, Build, and Have Fun
+</footer>
+
+<script src="../../lesson/chat-widget.js"></script>
+</body>
+</html>

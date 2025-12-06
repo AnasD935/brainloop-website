@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Getters & Setters in OOP</title>
+    <link rel="stylesheet" href="../../lesson/style.css">
+
+    <style>
+        .example-box {
+            background: #111;
+            border: 1px solid #00e098;
+            border-radius: 10px;
+            padding: 14px;
+            margin-top: 12px;
+            color: #cfcfcf;
+        }
+
+        .diagram {
+            background: #1a1a1a;
+            padding: 20px;
+            border-radius: 10px;
+            border: 2px dashed #00e098;
+            text-align: center;
+            margin: 15px 0;
+        }
+
+        .highlight { color: #00e098; font-weight: bold; }
+    </style>
+</head>
+
+<body>
+
+<div id="bar">
+    <ul class="barList">
+        <li><img src="../../img/logoWhite.png" width="50px"></li>
+        <li>Courses</li>
+        <li>OOP</li>
+        <li>Sandbox</li>
+    </ul>
+    <img id="profile" src="../../img/user.png" height="35" style="margin:8px 24px;">
+</div>
+
+<div class="block">
+    <div class="content">
+
+        <h1 style="text-align:center;">Getters & Setters 🔐</h1>
+
+        <p>
+            Sometimes we don't want variables to be changed directly.
+            Why? Because if the wrong value enters the object, the entire program becomes chaos.
+        </p>
+
+        <div class="diagram">
+            👤 Human: <em>"I'll set age = -200"</em><br><br>
+            💻 Program: <strong>"NO."</strong>
+        </div>
+
+        <hr><br>
+
+        <h2>What are Getters and Setters?</h2>
+
+        <p>
+            - A <strong>Getter</strong> lets us <span class="highlight">read</span> a private variable.<br>
+            - A <strong>Setter</strong> lets us <span class="highlight">change</span> a private variable <em>but with rules</em>.
+        </p>
+
+        <p>
+            They protect the data. Like a security guard for your variables.
+        </p>
+
+        <hr><br>
+
+        <h2>Without Getters & Setters (Bad Idea)</h2>
+
+        <div class="example-box">
+            class Student:<br>
+            &nbsp;&nbsp;&nbsp;&nbsp;def __init__(self, name, age):<br>
+            &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;self.name = name<br>
+            &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;self.age = age<br><br>
+
+            s1 = Student("Lina", 20)<br>
+            s1.age = -50  # 💀 allowed!
+        </div>
+
+        <p>
+            This is why we need protection.
+        </p>
+
+        <hr><br>
+
+        <h2>Using Getters and Setters (Better)</h2>
+
+        <div class="example-box">
+            class Student:<br>
+            &nbsp;&nbsp;&nbsp;&nbsp;def __init__(self, name, age):<br>
+            &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;self.__age = age  # private<br>
+            &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;self.name = name<br><br>
+
+            &nbsp;&nbsp;&nbsp;&nbsp;def get_age(self):<br>
+            &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;return self.__age<br><br>
+
+            &nbsp;&nbsp;&nbsp;&nbsp;def set_age(self, value):<br>
+            &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;if value > 0:<br>
+            &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;self.__age = value<br>
+            &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;else:<br>
+            &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;print("Age must be positive")<br><br>
+
+            s1 = Student("Lina", 20)<br>
+            print(s1.get_age())<br>
+            s1.set_age(-10)  # rejected
+        </div>
+
+        <div class="diagram">
+            🔒 Private variable stored safely.<br>
+            🛑 Wrong values blocked at the gate.
+        </div>
+
+        <hr><br>
+
+        <h2>Python Shortcut: @property</h2>
+
+        <p>
+            Python has a cleaner way (no need to call <code>get_age()</code> manually).
+        </p>
+
+        <div class="example-box">
+            class Student:<br>
+            &nbsp;&nbsp;&nbsp;&nbsp;def __init__(self, name, age):<br>
+            &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;self.name = name<br>
+            &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;self.__age = age<br><br>
+
+            &nbsp;&nbsp;&nbsp;&nbsp;@property<br>
+            &nbsp;&nbsp;&nbsp;&nbsp;def age(self):<br>
+            &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;return self.__age<br><br>
+
+            &nbsp;&nbsp;&nbsp;&nbsp;@age.setter<br>
+            &nbsp;&nbsp;&nbsp;&nbsp;def age(self, value):<br>
+            &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;if value > 0:<br>
+            &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;self.__age = value<br>
+            &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;else:<br>
+            &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;print("Invalid age")<br><br>
+
+            s1 = Student("Omar", 18)<br>
+            print(s1.age)<br>
+            s1.age = -3  # error message
+        </div>
+
+        <div class="diagram">
+            👑 Cleaner syntax. Same protection.
+        </div>
+
+        <hr><br>
+
+        <h2>Why Use Them?</h2>
+
+        <table class="keyword-table">
+            <thead><tr><th>Reason</th><th>Why it matters</th></tr></thead>
+            <tbody>
+            <tr><td>Validation</td><td>Stops invalid values</td></tr>
+            <tr><td>Security</td><td>Prevents direct access</td></tr>
+            <tr><td>Flexibility</td><td>Change behavior later without breaking code</td></tr>
+            <tr><td>Encapsulation</td><td>Core OOP principle</td></tr>
+            </tbody>
+        </table>
+
+        <hr><br>
+
+        <div class="lesson-nav">
+            <a href="constructor.html" class="prev-btn">◀ Back</a>
+            <a class="prev-btn"><img src="../../img/correct%20icon.png" height="25"> Complete</a>
+            <a href="inheritance.html" class="next-btn">Next ▶</a>
+        </div>
+
+    </div>
+
+    <div class="navigate">
+        <h3>Lesson Content</h3>
+        <ul class="listNav">
+            <li>Why</li>
+            <li>Getter</li>
+            <li>Setter</li>
+            <li>Property decorator</li>
+        </ul>
+    </div>
+</div>
+
+<footer style="text-align:center;margin-block:40px;">
+    © 2025 Python Basics — Learn, Build, and Have Fun
+</footer>
+
+<script src="../../lesson/chat-widget.js"></script>
+</body>
+</html>

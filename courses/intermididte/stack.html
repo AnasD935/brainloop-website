@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Stack Data Structure</title>
+    <link href="../../lesson/style.css" rel="stylesheet">
+</head>
+<body>
+
+<div id="bar">
+    <ul class="barList">
+        <li><img src="../../img/logoWhite.png" width="50px" height="50px"></li>
+        <li>Courses</li>
+        <li>Problem Solving</li>
+        <li>Rooms</li>
+        <li>Sandbox</li>
+    </ul>
+    <img id="profile" src="../../img/user.png" height="35" width="35" style="margin: 8px 24px 8px 0px;">
+</div>
+
+<div class="block">
+
+    <div class="content">
+
+        <h1 style="text-align:center;">Stack Data Structure</h1>
+
+        <h2 id="What is stack?">What is a Stack?</h2>
+        <p>
+            A stack is a linear data structure that follows the
+            <strong>Last-In-First-Out (LIFO)</strong> principle.
+            That means the last item added is the first one removed.
+            Like stacking plates or pancakes: you always deal with the <strong>top</strong>.
+        </p>
+
+        <h2 id="Why use stack?">Why do we use Stacks?</h2>
+        <p>
+            Stacks are used everywhere in computing:
+        </p>
+
+        <ul style="padding-left:5%;">
+            <li>Function call handling (call stack)</li>
+            <li>Undo/Redo systems</li>
+            <li>Back/Forward browser navigation</li>
+            <li>Expression evaluation (compilers)</li>
+            <li>Memory management</li>
+        </ul>
+        <p>
+            Stacks are also used in algorithms and data structures like <strong>recursion</strong> and <strong>binary search trees</strong>.
+        </p>
+        <img style="background-color: #1a1a1a;" src="../../img/stack.png" width="50%" height="50%">
+
+        <h2 id="Operations">Basic Stack Operations</h2>
+        <p>Most stack implementations support the following operations:</p>
+
+        <ol style="padding:5%; line-height:2; background:#1a1a1a; width:80%; border-radius:12px;">
+            <li><strong>Push</strong> → Add an element to the top</li>
+            <li><strong>Pop</strong> → Remove the top element</li>
+            <li><strong>Peek</strong> → View the top element without removing it</li>
+            <li><strong>IsEmpty</strong> → Check if the stack has no elements</li>
+            <li><strong>IsFull</strong> → Check if no more elements can be added (mainly in fixed-size stacks)</li>
+        </ol>
+
+        <h2 id="How it works">How Does a Stack Work?</h2>
+        <p>
+            Internally, a pointer/index called <strong>TOP</strong> tracks the last stored value.
+        </p>
+
+        <ol style="padding-left:5%; line-height:1.8;">
+            <li>When the stack is empty → <code>TOP = -1</code></li>
+            <li>Push increases <code>TOP</code> and stores a new value</li>
+            <li>Pop removes element at <code>TOP</code> and decreases it</li>
+            <li>Peek returns the value at <code>TOP</code> without removing it</li>
+            <li>Always ensure the stack isn't full before push or empty before pop</li>
+        </ol>
+
+        <h2 id="Python Example">Stack Example in Python</h2>
+
+        <code>
+            <p>x = [0, 9, 3, 2, 4, 5]</p>
+        </code>
+
+        <h2 id="Interactive">Try It Yourself</h2>
+        <p>Below is a small simulation of a Python stack:</p>
+
+        <div class="output-box" style="margin-top:15px;">
+            <pre id="stackDisplay">x = [0, 9, 3, 2, 4, 5]</pre>
+        </div>
+
+        <p style="margin-top:20px;">
+            Add:
+            <button onclick="pushStack()">Push</button>
+            &nbsp;&nbsp;&nbsp;&nbsp;
+            Remove:
+            <button onclick="popStack()">Pop</button>
+        </p>
+
+        <div class="output-box" style="margin-top:10px;">
+            <pre id="stackMessage">Waiting for action...</pre>
+        </div>
+
+
+        <h2 id="Peek Explanation">Peek Example</h2>
+        <p>
+            Peek lets us check the top element without modifying the stack:
+        </p>
+
+        <code>
+            <p>x = [1, 5, 7, 9]</p>
+            <p>print(x[-1])   # Output → 9</p>
+        </code>
+
+        <div class="output-box">
+            <pre>9</pre>
+        </div>
+
+
+        <h2 id="Comparison">Stack vs Queue</h2>
+        <p>
+            Stacks follow <strong>LIFO</strong>.
+            Queues follow <strong>FIFO</strong> (First-In-First-Out). You will learn queues next.
+        </p>
+
+
+        <div class="lesson-nav">
+            <a href="doubly_linked_list.html" class="prev-btn">◀ Previous Lesson</a>
+            <a class="prev-btn">
+                <img src="../../img/correct%20icon.png" height="25px" width="25px">
+                Complete
+            </a>
+            <a href="queue.html" class="next-btn">Next Lesson ▶</a>
+        </div>
+
+    </div>
+
+
+    <div class="navigate">
+        <h3>Lesson Content</h3>
+        <ul class="listNav">
+            <li><a href="#What is stack?">What is a Stack?</a></li>
+            <li><a href="#Why use stack?">Why Use Stacks?</a></li>
+            <li><a href="#Operations">Stack Operations</a></li>
+            <li><a href="#How it works">How It Works</a></li>
+            <li><a href="#Python Example">Python Example</a></li>
+            <li><a href="#Interactive">Interactive Demo</a></li>
+            <li><a href="#Peek Explanation">Peek Example</a></li>
+            <li><a href="#Comparison">Stack vs Queue</a></li>
+        </ul>
+    </div>
+
+</div>
+
+<footer style="text-align:center; margin-block:50px;">
+    © 2025 Python Basics — Learn, Build, and Have Fun
+</footer>
+
+<script>
+    let stack = [0, 9, 3, 2, 4, 5];
+
+    function updateDisplay() {
+        document.getElementById("stackDisplay").innerText = `x = ${JSON.stringify(stack)}`;
+    }
+
+    function pushStack() {
+        const value = Math.floor(Math.random() * 100);
+        stack.push(value);
+        updateDisplay();
+        document.getElementById("stackMessage").innerText = `✔️ Pushed: ${value}`;
+    }
+
+    function popStack() {
+        if (stack.length === 0) {
+            document.getElementById("stackMessage").innerText = "❌ Stack is empty!";
+            return;
+        }
+        const popped = stack.pop();
+        updateDisplay();
+        document.getElementById("stackMessage").innerText = `🗑️ Removed: ${popped}`;
+    }
+
+    // initialize display
+    updateDisplay();
+</script>
+
+<script src="../../lesson/chat-widget.js"></script>
+</body>
+</html>

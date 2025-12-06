@@ -1,0 +1,765 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Unit Testing & Mocking – Final Advanced Lesson</title>
+    <link href="../../lesson/style.css" rel="stylesheet">
+
+    <style>
+        .card {
+            background: #111;
+            border: 1px solid #00e098;
+            border-radius: 10px;
+            padding: 16px 18px;
+            margin-top: 22px;
+        }
+
+        .card h2 {
+            margin-top: 0;
+            color: #00e098;
+        }
+
+        .tag {
+            display: inline-block;
+            font-size: 12px;
+            padding: 2px 8px;
+            border-radius: 999px;
+            border: 1px solid #00e098;
+            color: #00e098;
+            margin-left: 8px;
+        }
+
+        .output-box {
+            background: #111;
+            border-radius: 6px;
+            border: 1px solid #00e098;
+            padding: 12px;
+            overflow-x: auto;
+            color:#e6e6e6;
+            margin-top:10px;
+            font-family: Consolas, monospace;
+            font-size: 13px;
+        }
+
+        .diagram {
+            background:#1a1a1a;
+            border-radius:8px;
+            padding: 12px 14px;
+            border: 1px solid #444;
+            color:#fff;
+            overflow-x:auto;
+            font-family: monospace;
+            font-size: 13px;
+            white-space: pre;
+            margin-top: 10px;
+        }
+
+        table {
+            width:100%;
+            border-collapse: collapse;
+            background:#1a1a1a;
+            margin-top:20px;
+            border-radius:10px;
+            overflow:hidden;
+        }
+
+        th,td {
+            padding:10px 14px;
+            border-bottom:1px solid #333;
+            color:#eee;
+            text-align:left;
+            font-size: 14px;
+        }
+
+        thead {
+            background: linear-gradient(90deg,#00E098,#0bbf82);
+            color:#000;
+        }
+
+        /* Flow / animation blocks */
+
+        .flow {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+            align-items: center;
+            margin-top: 12px;
+        }
+
+        .flow-box {
+            background:#151515;
+            border:1px solid #444;
+            border-radius:8px;
+            padding:8px 12px;
+            min-width:120px;
+            text-align:center;
+            font-size:13px;
+            color:#e6e6e6;
+            position:relative;
+            animation: floatPulse 4s ease-in-out infinite;
+        }
+
+        .flow-box.core {
+            border-color:#00e098;
+            box-shadow:0 0 10px rgba(0,224,152,0.3);
+        }
+
+        .flow-arrow {
+            font-size:18px;
+            color:#888;
+            animation: arrowBlink 1.4s linear infinite;
+        }
+
+        @keyframes floatPulse {
+            0% { transform: translateY(0); }
+            50% { transform: translateY(-4px); }
+            100% { transform: translateY(0); }
+        }
+
+        @keyframes arrowBlink {
+            0% { opacity:0.2; }
+            50% { opacity:1; }
+            100% { opacity:0.2; }
+        }
+
+        /* Test flow timeline */
+
+        .timeline {
+            display:flex;
+            flex-wrap:wrap;
+            gap:10px;
+            margin-top:10px;
+        }
+
+        .timeline-step {
+            background:#151515;
+            border-radius:8px;
+            border:1px solid #333;
+            padding:8px 10px;
+            font-size:12px;
+            min-width:120px;
+            text-align:center;
+            position:relative;
+        }
+
+        .timeline-step span {
+            display:block;
+            font-size:11px;
+            color:#aaa;
+        }
+
+        .timeline-step::after {
+            content:"▶";
+            position:absolute;
+            right:-14px;
+            top:50%;
+            transform:translateY(-50%);
+            color:#555;
+        }
+
+        .timeline-step:last-child::after {
+            content:"";
+        }
+
+        /* Challenge blocks */
+
+        .challenge {
+            background:#111;
+            border-radius:10px;
+            border:1px solid #555;
+            padding:12px 14px;
+            margin-top:12px;
+        }
+
+        .challenge h3 {
+            margin-top:0;
+            font-size:16px;
+            color:#00e098;
+        }
+
+        .challenge small {
+            color:#bbb;
+            font-size:12px;
+        }
+
+        .answer-toggle {
+            margin-top:8px;
+            padding:4px 8px;
+            font-size:12px;
+            border-radius:6px;
+            border:1px solid #00e098;
+            background:#111;
+            color:#00e098;
+            cursor:pointer;
+        }
+
+        .answer-box {
+            margin-top:8px;
+            display:none;
+            background:#151515;
+            border-radius:6px;
+            border:1px solid #333;
+            padding:8px 10px;
+            font-size:13px;
+            color:#e6e6e6;
+        }
+
+        .badge {
+            display:inline-block;
+            padding:2px 6px;
+            margin-left:6px;
+            border-radius:999px;
+            font-size:11px;
+            border:1px solid #555;
+            color:#bbb;
+        }
+    </style>
+</head>
+<body>
+
+<div id="bar">
+    <ul class="barList">
+        <li><img src="../../img/logoWhite.png" width="50px"></li>
+        <li>Courses</li>
+        <li>Advanced Python</li>
+        <li>Testing</li>
+    </ul>
+    <img id="profile" src="../../img/user.png" height="35" style="margin:8px 24px;">
+</div>
+
+<div class="block">
+    <div class="content">
+
+        <h1 style="text-align:center;">Unit Testing & Mocking – From “It Works” to “It’s Reliable”</h1>
+
+        <p>
+            This is the final stop of the advanced Python path.
+            You already know how to build classes, use OOP, SOLID, and design clean architecture.
+            Now we answer one last question:
+            <strong>How do we know our code keeps working over time?</strong>
+        </p>
+
+        <p>
+            That’s where <strong>unit testing</strong> and <strong>mocking</strong> come in.
+            Instead of “I ran it once and it worked”, you let automated tests verify your code
+            every time you change something.
+        </p>
+
+        <hr><br>
+
+        <!-- ============ INTRO ============ -->
+
+        <div class="card" id="intro">
+            <h2>1) What is Unit Testing? <span class="tag">Small, focused tests</span></h2>
+
+            <p>
+                A <strong>unit test</strong> checks a small piece of code in isolation
+                (usually a single function or method) to make sure it behaves as expected.
+            </p>
+
+            <table>
+                <thead>
+                <tr>
+                    <th>Concept</th>
+                    <th>Explanation</th>
+                </tr>
+                </thead>
+                <tbody>
+                <tr>
+                    <td>Unit</td>
+                    <td>The smallest testable part of your code (function, method, small class)</td>
+                </tr>
+                <tr>
+                    <td>Unit Test</td>
+                    <td>Code that automatically checks that unit’s behavior</td>
+                </tr>
+                <tr>
+                    <td>Test Suite</td>
+                    <td>Group of tests that are run together</td>
+                </tr>
+                <tr>
+                    <td>Test Runner</td>
+                    <td>Tool that discovers and runs tests (e.g. <code>python -m unittest</code>)</td>
+                </tr>
+                </tbody>
+            </table>
+
+            <p><strong>Why bother?</strong></p>
+            <ul style="padding-left:5%;">
+                <li>Catches bugs early while code is still small</li>
+                <li>Gives you confidence when refactoring</li>
+                <li>Makes it safer to add new features</li>
+                <li>Acts as living documentation: tests show how the code is supposed to be used</li>
+            </ul>
+
+            <h3>Animated Test Flow</h3>
+            <div class="flow">
+                <div class="flow-box core">
+                    Write Code
+                    <div style="font-size:11px;color:#aaa;">feature / function</div>
+                </div>
+                <div class="flow-arrow">➜</div>
+                <div class="flow-box">
+                    Write Tests
+                    <div style="font-size:11px;color:#aaa;">expected behavior</div>
+                </div>
+                <div class="flow-arrow">➜</div>
+                <div class="flow-box">
+                    Run Tests
+                    <div style="font-size:11px;color:#aaa;">automated check</div>
+                </div>
+                <div class="flow-arrow">➜</div>
+                <div class="flow-box">
+                    Refactor Safely
+                    <div style="font-size:11px;color:#aaa;">tests guard you</div>
+                </div>
+            </div>
+        </div>
+
+        <!-- ============ BASIC UNITTEST ============ -->
+
+        <div class="card" id="unittest">
+            <h2>2) Testing with <code>unittest</code> <span class="tag">Built-in test framework</span></h2>
+
+            <p>
+                Python comes with the <code>unittest</code> module.
+                It uses classes that inherit from <code>unittest.TestCase</code>, and methods that start with
+                <code>test_</code> are automatically picked up as test cases.
+            </p>
+
+            <h3>Code Under Test</h3>
+            <p>Imagine a small calculator module:</p>
+
+            <div class="output-box"><pre>
+# calculator.py
+
+class Calculator:
+    def add(self, a, b):
+        return a + b
+
+    def divide(self, a, b):
+        if b == 0:
+            raise ValueError("Cannot divide by zero.")
+        return a / b
+</pre></div>
+
+            <h3>Test File</h3>
+            <p>By convention, tests live in a separate file (e.g. <code>test_calculator.py</code>):</p>
+
+            <div class="output-box"><pre>
+# test_calculator.py
+import unittest
+from calculator import Calculator
+
+class TestCalculator(unittest.TestCase):
+
+    def setUp(self):
+        # Runs before every test method
+        self.calc = Calculator()
+
+    def test_add_two_positive_numbers(self):
+        self.assertEqual(self.calc.add(2, 3), 5)
+
+    def test_divide_normal_case(self):
+        self.assertEqual(self.calc.divide(10, 2), 5)
+
+    def test_divide_by_zero_raises_error(self):
+        with self.assertRaises(ValueError):
+            self.calc.divide(10, 0)
+
+if __name__ == "__main__":
+    unittest.main()
+</pre></div>
+
+            <p><strong>Key points:</strong></p>
+            <ul style="padding-left:5%;">
+                <li><code>setUp()</code> is run before each test: useful for shared objects.</li>
+                <li><code>assertEqual</code>, <code>assertTrue</code>, <code>assertRaises</code> are assertion helpers.</li>
+                <li>Each method starting with <code>test_</code> is treated as an independent test case.</li>
+            </ul>
+
+            <h3>Running Tests</h3>
+            <div class="diagram">
+                project/
+                ├─ calculator.py
+                └─ test_calculator.py
+
+                Run from terminal:
+
+                python -m unittest
+
+                or
+
+                python -m unittest test_calculator
+            </div>
+
+            <div class="timeline">
+                <div class="timeline-step">
+                    discover tests
+                    <span>finds test_*.py</span>
+                </div>
+                <div class="timeline-step">
+                    run each test
+                    <span>setUp → test → tearDown</span>
+                </div>
+                <div class="timeline-step">
+                    collect results
+                    <span>OK / FAIL / ERROR</span>
+                </div>
+            </div>
+        </div>
+
+        <!-- ============ MOCKING ============ -->
+
+        <div class="card" id="mocking">
+            <h2>3) Mocking – Testing Without Real Dependencies <span class="tag">Fake objects, real tests</span></h2>
+
+            <p>
+                A lot of real-world code talks to the outside world:
+            </p>
+            <ul style="padding-left:5%;">
+                <li>Databases</li>
+                <li>HTTP APIs</li>
+                <li>Email / SMS servers</li>
+                <li>Message queues</li>
+            </ul>
+
+            <p>
+                You don’t want your tests to actually hit those systems every time.
+                That’s slow, flaky, and sometimes impossible (no internet, no real credentials).
+            </p>
+
+            <p>
+                <strong>Mocks</strong> are fake objects that behave like the dependency,
+                but run entirely in memory.
+            </p>
+
+            <h3>Example: Notification Service</h3>
+
+            <div class="output-box"><pre>
+# notification.py
+
+class NotificationService:
+    def __init__(self, sender):
+        self.sender = sender  # dependency (email, sms, ...)
+
+    def notify(self, user, message):
+        # some business logic could be here
+        self.sender.send_message(user, message)
+</pre></div>
+
+            <p><strong>Test with <code>unittest.mock</code>:</strong></p>
+
+            <div class="output-box"><pre>
+# test_notification.py
+import unittest
+from unittest.mock import MagicMock
+from notification import NotificationService
+
+class TestNotificationService(unittest.TestCase):
+
+    def test_notify_uses_sender_dependency(self):
+        mock_sender = MagicMock()
+        service = NotificationService(mock_sender)
+
+        service.notify("brainloop", "Welcome!")
+
+        mock_sender.send_message.assert_called_once_with("brainloop", "Welcome!")
+
+if __name__ == "__main__":
+    unittest.main()
+</pre></div>
+
+            <p><strong>What happened here?</strong></p>
+            <ul style="padding-left:5%;">
+                <li><code>MagicMock</code> creates a fake object that records how it is used.</li>
+                <li>We inject it into <code>NotificationService</code> instead of a real sender.</li>
+                <li>We assert that <code>send_message</code> was called exactly once with specific arguments.</li>
+            </ul>
+
+            <h3>Mocking Flow (Animated)</h3>
+            <div class="flow">
+                <div class="flow-box core">Test Code</div>
+                <div class="flow-arrow">➜</div>
+                <div class="flow-box">Mock Object<br><small>fake dependency</small></div>
+                <div class="flow-arrow">➜</div>
+                <div class="flow-box">System Under Test<br><small>e.g. NotificationService</small></div>
+                <div class="flow-arrow">➜</div>
+                <div class="flow-box">Assertions<br><small>“Was it called?”</small></div>
+            </div>
+        </div>
+
+        <!-- ============ TDD ============ -->
+
+        <div class="card" id="tdd">
+            <h2>4) TDD – Test-Driven Development <span class="tag">Red → Green → Refactor</span></h2>
+
+            <p>
+                Test-Driven Development (TDD) is a way of working where you
+                write tests <em>before</em> writing the real implementation.
+            </p>
+
+            <div class="diagram">
+                Cycle:
+
+                1) RED    – write a failing test
+                2) GREEN  – write minimum code so the test passes
+                3) REFACTOR – clean up code while tests stay green
+            </div>
+
+            <h3>Mini Example</h3>
+
+            <p>Goal: implement a function <code>is_palindrome(text)</code>.</p>
+
+            <div class="output-box"><pre>
+# test_palindrome.py
+
+import unittest
+from palindrome import is_palindrome
+
+class TestPalindrome(unittest.TestCase):
+
+    def test_simple_palindrome(self):
+        self.assertTrue(is_palindrome("level"))
+
+    def test_not_palindrome(self):
+        self.assertFalse(is_palindrome("python"))
+</pre></div>
+
+            <p>Initial minimal implementation just to satisfy tests:</p>
+
+            <div class="output-box"><pre>
+# palindrome.py
+
+def is_palindrome(text: str) -> bool:
+    return text == text[::-1]
+</pre></div>
+
+            <p>
+                Later, you might extend tests to handle spaces, case-insensitivity, etc.
+                The important part is the cycle: tests guide the design.
+            </p>
+
+            <div class="timeline">
+                <div class="timeline-step">
+                    RED
+                    <span>write failing test</span>
+                </div>
+                <div class="timeline-step">
+                    GREEN
+                    <span>write simple code</span>
+                </div>
+                <div class="timeline-step">
+                    REFACTOR
+                    <span>clean structure</span>
+                </div>
+            </div>
+        </div>
+
+        <!-- ============ GOOD TESTS ============ -->
+
+        <div class="card" id="good-tests">
+            <h2>5) What Makes a Good Test?</h2>
+
+            <table>
+                <thead>
+                <tr>
+                    <th>Property</th>
+                    <th>Description</th>
+                    <th>Example Idea</th>
+                </tr>
+                </thead>
+                <tbody>
+                <tr>
+                    <td>Fast</td>
+                    <td>Runs in milliseconds; can be executed frequently</td>
+                    <td>No network calls in unit tests</td>
+                </tr>
+                <tr>
+                    <td>Isolated</td>
+                    <td>Does not depend on other tests</td>
+                    <td>Each test recreates its own data</td>
+                </tr>
+                <tr>
+                    <td>Deterministic</td>
+                    <td>Same input → same output every run</td>
+                    <td>Avoid randomness or external time dependencies</td>
+                </tr>
+                <tr>
+                    <td>Focused</td>
+                    <td>Tests one behavior, not an entire system</td>
+                    <td>“add() adds two numbers” instead of “test_everything”</td>
+                </tr>
+                <tr>
+                    <td>Readable</td>
+                    <td>Another developer can understand the intention</td>
+                    <td>Clear method names and assertions</td>
+                </tr>
+                </tbody>
+            </table>
+        </div>
+
+        <!-- ============ PRACTICE CHALLENGES ============ -->
+
+        <div class="card" id="challenges">
+            <h2>6) Practice Challenges <span class="tag">Apply it like a real project</span></h2>
+
+            <p>
+                These exercises are designed for advanced level.
+                They are closer to real work than school-style questions.
+                Try to think in terms of: <strong>behavior → test → implementation</strong>.
+            </p>
+
+            <!-- Challenge 1 -->
+            <div class="challenge">
+                <h3>Challenge 1 – Bank Account Tests <span class="badge">unit tests</span></h3>
+                <p>
+                    You have a class <code>BankAccount</code> with methods:
+                    <code>deposit(amount)</code>, <code>withdraw(amount)</code>, <code>get_balance()</code>.
+                </p>
+                <ul style="padding-left:5%;">
+                    <li>Write a test class using <code>unittest.TestCase</code>.</li>
+                    <li>Test that deposit increases balance correctly.</li>
+                    <li>Test that withdrawing more than the balance raises an exception.</li>
+                    <li>Test that starting balance is 0 by default.</li>
+                </ul>
+
+                <button class="answer-toggle">Show sample structure</button>
+                <div class="answer-box">
+<pre>
+class TestBankAccount(unittest.TestCase):
+    def setUp(self):
+        self.acc = BankAccount()
+
+    def test_initial_balance_zero(self):
+        ...
+
+    def test_deposit_increases_balance(self):
+        ...
+
+    def test_withdraw_too_much_raises(self):
+        ...
+</pre>
+                </div>
+            </div>
+
+            <!-- Challenge 2 -->
+            <div class="challenge">
+                <h3>Challenge 2 – Mocking an Email Sender <span class="badge">mocking</span></h3>
+                <p>
+                    There is a <code>RegistrationService</code> that:
+                </p>
+                <ul style="padding-left:5%;">
+                    <li>Saves a new user using <code>UserRepository</code></li>
+                    <li>Sends a welcome email using <code>EmailSender</code></li>
+                </ul>
+                <p>Write tests that:</p>
+                <ul style="padding-left:5%;">
+                    <li>Ensure <code>UserRepository.save()</code> is called once.</li>
+                    <li>Ensure <code>EmailSender.send()</code> is called with the correct address.</li>
+                    <li>Use mocks instead of real implementations.</li>
+                </ul>
+
+                <button class="answer-toggle">Show hint</button>
+                <div class="answer-box">
+<pre>
+repo_mock = MagicMock()
+email_mock = MagicMock()
+
+service = RegistrationService(repo_mock, email_mock)
+service.register(user)
+
+repo_mock.save.assert_called_once_with(user)
+email_mock.send.assert_called_once()
+</pre>
+                </div>
+            </div>
+
+            <!-- Challenge 3 -->
+            <div class="challenge">
+                <h3>Challenge 3 – Design for Testability <span class="badge">architecture</span></h3>
+                <p>
+                    Imagine you wrote a function that directly calls:
+                </p>
+                <ul style="padding-left:5%;">
+                    <li><code>requests.get()</code> to call an API</li>
+                    <li>and prints the response</li>
+                </ul>
+                <p>Questions:</p>
+                <ol style="padding-left:5%;">
+                    <li>Why is this hard to unit test?</li>
+                    <li>How can you redesign the code so that logic and I/O are separated?</li>
+                    <li>Where would you use mocking here?</li>
+                </ol>
+
+                <button class="answer-toggle">Show discussion points</button>
+                <div class="answer-box">
+                    <ul>
+                        <li>Direct network calls make tests slow and flaky.</li>
+                        <li>Refactor into: <code>ApiClient</code> class + pure function that processes data.</li>
+                        <li>Mock the client in tests so no real HTTP is performed.</li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- Challenge 4 -->
+            <div class="challenge">
+                <h3>Challenge 4 – TDD Small Feature <span class="badge">TDD</span></h3>
+                <p>
+                    Using TDD, design and implement a function <code>format_score(name, score)</code> that returns
+                    a string like <code>"Ali: 95 pts"</code>.
+                </p>
+                <p>Steps:</p>
+                <ul style="padding-left:5%;">
+                    <li>Write tests for at least 3 different inputs.</li>
+                    <li>Run tests → see them fail.</li>
+                    <li>Implement the function with minimum code.</li>
+                    <li>Refactor if needed (e.g. input validation).</li>
+                </ul>
+            </div>
+        </div>
+
+        <!-- NAVIGATION -->
+        <div class="lesson-nav">
+            <a href="solid.html" class="prev-btn">◀ Previous Lesson</a>
+            <a class="prev-btn">
+                <img src="../../img/correct%20icon.png" height="25">
+                Course Complete
+            </a>
+            <a href="final_project.html" class="next-btn">Next: Final Project ▶</a>
+        </div>
+
+    </div>
+
+    <div class="navigate">
+        <h3>Lesson Content</h3>
+        <ul class="listNav">
+            <li><a href="#intro">What is Unit Testing?</a></li>
+            <li><a href="#unittest">unittest Basics</a></li>
+            <li><a href="#mocking">Mocking</a></li>
+            <li><a href="#tdd">TDD</a></li>
+            <li><a href="#good-tests">Good Tests</a></li>
+            <li><a href="#challenges">Practice Challenges</a></li>
+        </ul>
+    </div>
+</div>
+
+<footer style="text-align:center;margin-block:40px;">
+    © 2025 Python Advanced — Test, Refactor, Repeat
+</footer>
+
+<script>
+    // Toggle challenge answers
+    document.querySelectorAll('.answer-toggle').forEach(function(btn) {
+        btn.addEventListener('click', function() {
+            const box = this.nextElementSibling;
+            const visible = box.style.display === 'block';
+            box.style.display = visible ? 'none' : 'block';
+            this.textContent = visible ? 'Show hint' : 'Hide hint';
+        });
+    });
+</script>
+
+<script src="../../lesson/chat-widget.js"></script>
+</body>
+</html>
