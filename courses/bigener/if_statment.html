@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>If Statement in Python</title>
+    <link href="../../lesson/style.css" rel="stylesheet">
+</head>
+<body>
+
+<div id="bar">
+    <ul class="barList">
+        <li><img src="../../img/logoWhite.png" alt="logo" width="50px" height="50px"></li>
+        <li>Courses</li>
+        <li>Problem solving</li>
+        <li>Rooms</li>
+        <li>Sandbox</li>
+    </ul>
+    <img id="profile" alt="profile" src="../../img/user.png" height="35" width="35" style="margin: 8px 24px 8px 0px;">
+</div>
+
+<div class="block">
+    <div class="content">
+
+        <h1 style="text-align:center;">If Statement</h1>
+
+        <h2 id="What is If Statement?">What is an If Statement?</h2>
+        <p>
+            Until now, your code was just following instructions like a robot. But sometimes,
+            you need your program to <strong>think</strong> and make decisions. That’s where
+            <code>if</code> comes in.
+        </p>
+
+        <p>
+            The <code>if</code> statement allows Python to run code only when a condition is true.
+        </p>
+
+        <h2 id="Basic if">Basic <code>if</code></h2>
+        <p>A simple example:</p>
+
+        <code>
+            <p>num = 10</p>
+            <p>if num > 5:</p>
+            <p style="margin-left:25px;">print("Number is greater than 5")</p>
+        </code>
+
+        <div class="output-box">
+            <pre>Number is greater than 5</pre>
+        </div>
+
+        <p>
+            Python checks the condition. Since <code>10 > 5</code> is true, it runs the print statement.
+        </p>
+
+
+        <h2 id="If Else">If...Else</h2>
+        <p>
+            What if the condition is false? Use <code>else</code>.
+        </p>
+
+        <code>
+            <p>num = 3</p>
+            <p>if num > 5:</p>
+            <p style="margin-left:25px;">print("Number is greater than 5")</p>
+            <p>else:</p>
+            <p style="margin-left:25px;">print("Number is smaller or equal to 5")</p>
+        </code>
+
+        <div class="output-box">
+            <pre>Number is smaller or equal to 5</pre>
+        </div>
+
+
+        <h2 id="Elif">if, elif, else</h2>
+        <p>
+            If you have multiple conditions, use <code>elif</code> (short for "else if").
+        </p>
+
+        <code>
+            <p>drink = "tea"</p>
+            <p>if drink == "coffee":</p>
+            <p style="margin-left:25px;">print("You chose coffee ☕")</p>
+            <p>elif drink == "tea":</p>
+            <p style="margin-left:25px;">print("You chose tea 🍵")</p>
+            <p>else:</p>
+            <p style="margin-left:25px;">print("You chose something else!")</p>
+        </code>
+
+        <div class="output-box">
+            <pre>You chose tea 🍵</pre>
+        </div>
+
+
+        <h2 id="Indentation">Indentation (Important!)</h2>
+        <p>
+            Python doesn’t use braces <code>{}</code>. Instead, it uses indentation to know what belongs
+            to the <code>if</code> or <code>else</code> block.
+        </p>
+
+        <p style="color: #ff6b6b;">If you forget indentation, Python will throw an <strong>IndentationError</strong>.</p>
+
+        <div class="table-container">
+            <table>
+                <thead>
+                <tr>
+                    <th>Correct</th>
+                    <th>Wrong</th>
+                </tr>
+                </thead>
+                <tbody>
+                <tr>
+                    <td><code>if x > 5:<br>&nbsp;&nbsp;&nbsp;&nbsp;print("OK")</code></td>
+                    <td><code>if x > 5:<br>print("OK")</code></td>
+                </tr>
+                </tbody>
+            </table>
+        </div>
+
+
+        <h2 id="Comparison Operators">Comparison Operators</h2>
+        <p>We use conditions with comparison operators:</p>
+
+        <div class="table-container">
+            <table class="keyword-table">
+                <thead>
+                <tr>
+                    <th>Operator</th>
+                    <th>Meaning</th>
+                    <th>Example</th>
+                </tr>
+                </thead>
+                <tbody>
+                <tr><td>==</td><td>Equal to</td><td>x == 5</td></tr>
+                <tr><td>!=</td><td>Not equal to</td><td>x != 3</td></tr>
+                <tr><td>></td><td>Greater than</td><td>x > 10</td></tr>
+                <tr><td><</td><td>Less than</td><td>x < 20</td></tr>
+                <tr><td>>=</td><td>Greater or equal</td><td>x >= 15</td></tr>
+                <tr><td><=</td><td>Less or equal</td><td>x <= 99</td></tr>
+                </tbody>
+            </table>
+        </div>
+
+
+        <h2 id="Logical Operators">Logical Operators</h2>
+        <p>You can combine multiple conditions:</p>
+
+        <code>
+            <p>age = 20</p>
+            <p>if age >= 18 and age < 65:</p>
+            <p style="margin-left:25px;">print("Adult")</p>
+        </code>
+
+        <div class="output-box">
+            <pre>Adult</pre>
+        </div>
+
+
+        <div class="lesson-nav">
+            <a href="input.html" class="prev-btn">◀ Previous Lesson</a>
+            <a class="prev-btn">
+                <img alt="icon" src="../../img/correct%20icon.png" height="25px" width="25px">
+                Complete
+            </a>
+            <a href="loops.html" class="next-btn">Next Lesson ▶</a>
+        </div>
+    </div>
+
+    <div class="navigate">
+        <h3>Lesson Content</h3>
+        <ul class="listNav">
+            <li><a href="#What is If Statement?">What is If Statement?</a></li>
+            <li><a href="#Basic if">Basic If</a></li>
+            <li><a href="#If Else">If...Else</a></li>
+            <li><a href="#Elif">If / Elif / Else</a></li>
+            <li><a href="#Indentation">Indentation</a></li>
+            <li><a href="#Comparison Operators">Comparison Operators</a></li>
+            <li><a href="#Logical Operators">Logical Operators</a></li>
+        </ul>
+    </div>
+</div>
+
+</body>
+<footer style="text-align:center; margin-block:50px;">
+    © 2025 Python Basics — Learn, Build, and Have Fun
+</footer>
+<script src="../../lesson/chat-widget.js"></script>
+</html>

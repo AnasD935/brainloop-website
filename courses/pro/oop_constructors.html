@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Constructors in OOP</title>
+    <link rel="stylesheet" href="../../lesson/style.css">
+
+    <style>
+        .example-box {
+            background: #111;
+            border: 1px solid #00e098;
+            border-radius: 10px;
+            padding: 14px;
+            margin-top: 10px;
+            color: #cfcfcf;
+            font-size: 14px;
+            width: fit-content;
+            margin: 20px;
+        }
+
+        .diagram {
+            background: #1a1a1a;
+            padding: 20px;
+            border-radius: 10px;
+            border: 2px dashed #00e098;
+            text-align: center;
+            margin: 15px 0;
+            font-size: 15px;
+            width: fit-content;
+        }
+
+        .highlight {
+            color: #00e098;
+            font-weight: bold;
+        }
+    </style>
+</head>
+
+<body>
+
+<div id="bar">
+    <ul class="barList">
+        <li><img src="../../img/logoWhite.png" width="50px"></li>
+        <li>Courses</li>
+        <li>OOP</li>
+        <li>Sandbox</li>
+    </ul>
+    <img id="profile" src="../../img/user.png" height="35" style="margin:8px 24px;">
+</div>
+
+<div class="block">
+    <div class="content">
+
+        <h1 style="text-align:center;">Constructors in OOP 🛠️</h1>
+
+        <p>
+            A <strong>constructor</strong> is a special method inside a class that runs automatically when an object is created.
+        </p>
+
+        <p>
+            Think of it like setting up a new phone: before using it, you choose language, Wi-Fi, wallpaper…
+            That's what a constructor does for an object.
+        </p>
+
+        <div class="diagram">
+            📦 When you write: <br><br>
+            <code>cat = Animal()</code> <br><br>
+            Python secretly says: <br>
+            🔥 <strong>Call constructor</strong> → “Prepare this object before anyone uses it.”
+        </div>
+
+        <hr><br>
+
+        <h2>🔹 Default Constructor</h2>
+
+        <p>
+            If your class has <strong>no constructor</strong>, Python creates one automatically.
+        </p>
+
+        <p>It doesn't set values — it's like saying:</p>
+
+        <div class="diagram">
+            🤷 “Ok object created... good luck.”
+        </div>
+
+        <div class="example-box" >
+            class Dog:<br>
+            &nbsp;&nbsp;&nbsp;&nbsp;def bark(self):<br>
+            &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;print("Woof!")<br><br>
+
+            dog1 = Dog()  # Python gives a default constructor<br>
+            dog1.bark()
+        </div>
+
+        <p>
+            Here, we created a dog object, but we didn’t set name, age, or anything.
+            So the object exists — but it's empty.
+        </p>
+
+        <hr><br>
+
+        <h2>🔹 Custom Constructor (__init__)</h2>
+
+        <p>
+            If you want the object to start with stored data, you define your own constructor using <strong>__init__()</strong>.
+        </p>
+
+        <div class="example-box">
+            class Dog:<br>
+            &nbsp;&nbsp;&nbsp;&nbsp;def __init__(self, name, age):<br>
+            &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;self.name = name<br>
+            &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;self.age = age<br><br>
+            dog1 = Dog("Rocky", 3)<br>
+            print(dog1.name, dog1.age)
+        </div>
+
+        <div class="diagram">
+            📌 Now the object is born with life data.<br>
+            No confusion. No empty brain.
+        </div>
+
+        <hr><br>
+
+        <h2>🔹 Default Values Constructor</h2>
+
+        <p>
+            Sometimes you want the constructor to have <strong>optional</strong> values.
+        </p>
+
+        <p>Meaning: the object can be created with or without arguments.</p>
+
+        <div class="example-box">
+            class Dog:<br>
+            &nbsp;&nbsp;&nbsp;&nbsp;def __init__(self, name="Unknown", age=0):<br>
+            &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;self.name = name<br>
+            &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;self.age = age<br><br>
+
+            dog1 = Dog()<br>
+            dog2 = Dog("Bella", 5)<br><br>
+
+            print(dog1.name, dog1.age)  # Unknown, 0<br>
+            print(dog2.name, dog2.age)  # Bella, 5
+        </div>
+
+        <div class="diagram">
+            🧠 Rule:
+            If Python finds your own <strong>__init__()</strong>, it replaces the automatic one.
+        </div>
+
+        <hr><br>
+
+        <h2>Quick Summary 📝</h2>
+
+        <table class="keyword-table">
+            <thead>
+            <tr><th>Type</th><th>Description</th><th>Example</th></tr>
+            </thead>
+            <tbody>
+            <tr><td>Default Constructor</td><td>Created automatically if no constructor exists</td><td><code>Dog()</code></td></tr>
+            <tr><td>Custom Constructor</td><td>You define __init__ to set attributes</td><td><code>Dog("Rex", 2)</code></td></tr>
+            <tr><td>Constructor with Default Values</td><td>Arguments optional, fallback values exist</td><td><code>Dog()</code> or <code>Dog("Lucky")</code></td></tr>
+            </tbody>
+        </table>
+
+        <hr><br>
+
+        <div class="lesson-nav">
+            <a href="oop.html" class="prev-btn">◀ Back</a>
+            <a class="prev-btn"><img src="../../img/correct%20icon.png" height="25"> Complete</a>
+            <a href="encapsulation.html" class="next-btn">Next ▶</a>
+        </div>
+
+    </div>
+
+    <div class="navigate">
+        <h3>Lesson Content</h3>
+        <ul class="listNav">
+            <li>Default Constructor</li>
+            <li>Custom Constructor</li>
+            <li>Constructor with Defaults</li>
+        </ul>
+    </div>
+
+</div>
+
+<footer style="text-align:center;margin-block:40px;">
+    © 2025 Python Basics — Learn, Build, and Have Fun
+</footer>
+
+<script src="../../lesson/chat-widget.js"></script>
+</body>
+</html>

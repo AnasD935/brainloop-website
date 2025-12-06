@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Object-Oriented Programming (OOP)</title>
+    <link rel="stylesheet" href="../../lesson/style.css">
+
+    <style>
+        .example-box {
+            background: #111;
+            border: 1px solid #00e098;
+            border-radius: 10px;
+            padding: 14px;
+            margin-top: 10px;
+            color: #cfcfcf;
+            font-size: 14px;
+        }
+
+        .diagram {
+            background: #1a1a1a;
+            padding: 20px;
+            border-radius: 10px;
+            border: 2px dashed #00e098;
+            text-align: center;
+            margin: 15px 0;
+        }
+
+        .keyword-table {
+            width: 100%;
+            background: #1a1a1a;
+            border-collapse: collapse;
+            margin-top: 20px;
+            border-radius: 10px;
+            overflow: hidden;
+        }
+
+        .keyword-table th, .keyword-table td {
+            padding: 10px;
+            border-bottom: 1px solid #333;
+        }
+
+        .keyword-table thead {
+            background: linear-gradient(90deg,#00e098,#0bbf82);
+            color:black;
+            font-weight:700;
+        }
+    </style>
+</head>
+
+<body>
+
+<div id="bar">
+    <ul class="barList">
+        <li><img src="../../img/logoWhite.png" width="50px"></li>
+        <li>Courses</li>
+        <li>OOP</li>
+        <li>Sandbox</li>
+    </ul>
+    <img id="profile" src="../../img/user.png" height="35" style="margin:8px 24px;">
+</div>
+
+<div class="block">
+    <div class="content">
+
+        <h1 style="text-align:center;">Object-Oriented Programming 💡</h1>
+
+        <p>
+            OOP is a way of writing code that treats everything like an object: something that has
+            <strong>data</strong> (properties) and can <strong>do things</strong> (methods).
+        </p>
+
+        <p>
+            Instead of writing scattered code everywhere, OOP helps us structure programs like we structure real-world things.
+        </p>
+
+        <div class="diagram">
+            📦 Object = Data + Actions
+            <br><br>
+            <strong>Example:</strong>
+            🐶 Dog → (name, age, breed) + (bark(), sit(), eat())
+        </div>
+
+        <hr><br>
+
+        <h2>Why OOP?</h2>
+        <ul style="padding-left:5%;">
+            <li>Your program becomes easier to understand</li>
+            <li>Less repeated code (reuse behavior)</li>
+            <li>Better organization for large projects</li>
+            <li>Matches how humans think: objects and actions</li>
+        </ul>
+
+        <hr><br>
+
+        <h2>Core OOP Concepts</h2>
+
+        ---
+
+        <h3>1️⃣ Class</h3>
+        <p>A <strong>class</strong> is the blueprint. Nothing exists yet, it’s just a template.</p>
+
+        <div class="example-box">
+            class Dog:<br>
+            &nbsp;&nbsp;&nbsp;&nbsp;name = "Unknown"<br>
+            &nbsp;&nbsp;&nbsp;&nbsp;def bark(self):<br>
+            &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;print("Woof!")
+        </div>
+
+        ---
+
+        <h3>2️⃣ Object (Instance)</h3>
+        <p>An <strong>object</strong> is created from a class. Think: class = recipe, object = the actual cake.</p>
+
+        <div class="example-box">
+            my_dog = Dog()<br>
+            my_dog.name = "Bingo"<br>
+            my_dog.bark()
+        </div>
+
+        ---
+
+        <h3>3️⃣ Attributes</h3>
+        <p>These are variables stored inside an object. They describe the object.</p>
+
+        <div class="diagram">
+            📌 Dog.name = "Bingo"<br>
+            📌 Dog.age = 2
+        </div>
+
+        ---
+
+        <h3>4️⃣ Methods</h3>
+        <p>Functions inside the class. They define what the object can do.</p>
+
+        <div class="diagram">
+            🐶 Dog.bark() → "Woof!"
+        </div>
+
+        ---
+
+        <h3>5️⃣ Constructor (__init__)</h3>
+        <p>This method runs automatically when you create an object.</p>
+
+        <div class="example-box">
+            class Dog:<br>
+            &nbsp;&nbsp;&nbsp;&nbsp;def __init__(self, name, age):<br>
+            &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;self.name = name<br>
+            &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;self.age = age<br><br>
+            dog1 = Dog("Rocky", 3)
+        </div>
+
+        ---
+
+        <h3>6️⃣ Encapsulation</h3>
+        <p>Hide data and protect it using getters/setters.</p>
+
+        <div class="diagram">
+            🔒 Private data → not changed by accident
+        </div>
+
+        ---
+
+        <h3>7️⃣ Inheritance</h3>
+        <p>A class can extend another class and reuse its code.</p>
+
+        <div class="example-box">
+            class Animal:<br>
+            &nbsp;&nbsp;&nbsp;&nbsp;def eat(self): print("Nom nom")<br><br>
+            class Dog(Animal):<br>
+            &nbsp;&nbsp;&nbsp;&nbsp;pass
+        </div>
+
+        Dog now has <code>eat()</code> even without writing it again.
+
+        ---
+
+        <h3>8️⃣ Polymorphism</h3>
+        <p>Same method name, but different behavior depending on the object.</p>
+
+        <div class="example-box">
+            class Cat: def sound(self): print("Meow")<br>
+            class Dog: def sound(self): print("Woof")<br><br>
+            for animal in [Cat(), Dog()]: animal.sound()
+        </div>
+
+        ---
+
+        <h3>9️⃣ Abstraction</h3>
+        <p>Show only what matters, hide the complexity.</p>
+
+        <div class="diagram">
+            🚗 "Start Engine" button
+            No one cares how spark plugs and fuel injection work.
+        </div>
+
+        <hr><br>
+
+        <h2>Summary Table</h2>
+
+        <table class="keyword-table">
+            <thead>
+            <tr><th>Concept</th><th>Meaning</th><th>Why It Matters</th></tr>
+            </thead>
+            <tbody>
+            <tr><td>Class</td><td>Blueprint</td><td>Defines structure</td></tr>
+            <tr><td>Object</td><td>Instance of a class</td><td>Real usable thing</td></tr>
+            <tr><td>Attributes</td><td>Variables inside object</td><td>Describe data</td></tr>
+            <tr><td>Methods</td><td>Actions inside object</td><td>Behavior</td></tr>
+            <tr><td>Constructor</td><td>Setup function</td><td>Initializes values</td></tr>
+            <tr><td>Inheritance</td><td>Reuse parent class</td><td>Avoid duplicate code</td></tr>
+            <tr><td>Polymorphism</td><td>Same method, different behavior</td><td>Flexible code</td></tr>
+            <tr><td>Encapsulation</td><td>Protect data</td><td>Safer code</td></tr>
+            <tr><td>Abstraction</td><td>Hide complexity</td><td>Simplifies usage</td></tr>
+            </tbody>
+        </table>
+
+        <br><hr>
+
+        <div class="lesson-nav">
+
+            <a class="prev-btn"><img src="../../img/correct%20icon.png" height="25"> Complete</a>
+            <a href="oop_constructors.html" class="next-btn">Next ▶</a>
+        </div>
+
+    </div>
+
+    <div class="navigate">
+        <h3>Lesson Content</h3>
+        <ul class="listNav">
+            <li><a href="#bubble">What is OOP?</a></li>
+            <li><a href="#class">Classes</a></li>
+            <li><a href="#object">Objects</a></li>
+        </ul>
+    </div>
+
+</div>
+
+<footer style="text-align:center;margin-block:40px;">
+    © 2025 Python Basics — Learn, Build, and Have Fun
+</footer>
+
+<script src="../../lesson/chat-widget.js"></script>
+</body>
+</html>
