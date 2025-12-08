@@ -46,26 +46,34 @@ a {
     flex: 1;
 }
 
-.content{
+.content {
     display: flex;
-    flex: 2;
-    margin-inline: 270px;
-    margin-block: 50px;
     flex-direction: column;
+    width: 100%;
+    max-width: 800px; 
+    margin: 50px auto;
+    
 }
 
+content > *:not(.lesson-nav) {
+    width: 100%;
+    box-sizing: border-box;
+}
+
+
 .navigate{
-    margin-top: 100px;
-    margin-right: 100px;
+    margin-top: 60px;
+    margin-right: 50px;
     position: fixed;
     flex: 1;
 }
 
-.listNav{
+.listNav {
+    width: 180px;
     border-left: 2px #00E098 solid;
     display: flex;
     flex-direction: column;
-    height: 200px;
+    height: fit-content;
     list-style-type: none;
     margin: 0px;
     padding: 15px 0px 15px 24px;
@@ -74,9 +82,10 @@ a {
     color: #FFFFFF;
 }
 
+
 .lesson-nav {
     display: flex;
-    justify-content: space-between; /* places Prev on left, Next on right */
+    justify-content: space-between; 
     margin-top: 50px;
     clear: both;
 }
@@ -110,7 +119,7 @@ a {
     color: #dcdcdc;
     border-radius: 5px;
     margin-top: 20px;
-    width:fit-content;
+    margin-bottom: 20px;
 }
 .output-box {
     background: #111;
@@ -119,7 +128,7 @@ a {
     border-radius: 5px;
     margin-top: 15px;
     width: fit-content;
-    max-width: 100%;
+    width: 768px;
 }
 
 .output-box pre {
@@ -131,61 +140,170 @@ a {
 }
 
 .table-container {
+    display: flex;
     margin-top: 25px;
     overflow-x: auto;
 }
 
-table {
-    width: 80%;
-    border-collapse: collapse;
-    margin-top: 10px;
-    background-color: #1A1A1A;
-    border: 1px solid #333;
-    border-radius: 6px;
-    overflow: hidden;
-}
+table { 
+    width: 100%; 
+    border-collapse: 
+    collapse; margin-top: 10px; 
+    background-color: #1A1A1A; 
+    border: 1px solid #333; 
+    border-radius: 6px; overflow: hidden;
+    box-shadow: 0 0 15px rgba(0, 224, 152, 0.12);
+ }
 
-thead {
-    background-color: #00E098;
-    color: #000;
+  thead { background-color: #00E098; 
+    color: #000; 
     font-weight: bold;
-}
+ } 
 
-table th, table td {
-    padding: 14px 18px;
-    text-align: left;
-    font-size: 15px;
-}
+ table th, table td { 
+    color: white;
+    padding: 14px 18px; 
+    text-align: left; font-size: 15px;
+ } 
+ tbody tr {
+     border-bottom: 1px solid #333; 
+} 
 
-tbody tr {
-    border-bottom: 1px solid #333;
-}
-
-tbody tr:nth-child(even) {
-    background-color: #222;
-}
-
-tbody tr:hover {
-    background-color: #2d2d2d;
-    transition: 0.2s ease;
-}
+tbody tr:nth-child(even) { 
+     background-color: #222; 
+} 
+    
+ tbody tr:hover { 
+    background-color: #2d2d2d; 
+    transition: 0.2s ease; 
+} 
 
 table code {
     background: #252525;
     border-left: 3px solid #00E098;
-    padding: 4px 6px;
-    display: inline-block;
-    border-radius: 4px;
-    font-size: 14px;
-}
+    padding: 4px 6px; display: inline-block;
+    border-radius: 4px; font-size: 14px; 
+} 
+        
 table td code {
     border-left: none !important;
     background: #2b2b2b !important;
     padding: 6px 10px !important;
     color: #d4d4d4 !important;
-    border-radius: 4px;
-    display: inline-block;
+    border-radius: 4px; 
+    display: inline-block; 
     font-size: 14px;
+ }
 
+ .tooltip {
+            position: relative;
+            display: inline-block;
+            cursor: help;
+            color: #e6e6e6;
+        }
 
+        .tooltip .tip {
+            visibility: hidden;
+            opacity: 0;
+            width: max-content;
+            max-width: 200px;
+            background-color: #111;
+            color: #00e098;
+            text-align: center;
+            padding: 8px 12px;
+            border-radius: 8px;
+            font-size: 13px;
+            font-weight: 500;
+            border: 1px solid #00e098;
+            position: absolute;
+            bottom: 135%;
+            left: 50%;
+            transform: translateX(-50%);
+            transition: 0.25s ease;
+            z-index: 9999;
+            pointer-events: none;
+        }
+
+        .tooltip:hover .tip {
+            visibility: visible;
+            opacity: 1;
+        }
+
+        .tooltip .tip::after {
+            content: "";
+            position: absolute;
+            top: 100%;
+            left: 50%;
+            margin-left: -6px;
+            border-width: 6px;
+            border-style: solid;
+            border-color: #00e098 transparent transparent transparent;
+        }
+        .keyword-table {
+            width: 100%;
+            border-collapse: separate;
+            border-spacing: 0;
+            margin: 0; 
+            background: #1a1a1a;
+            border-radius: 12px;
+            overflow: hidden;
+            box-shadow: 0 0 15px rgba(0, 224, 152, 0.12);
+            transition: 0.3s ease;
+        }
+
+        .keyword-table thead {
+            background: linear-gradient(90deg, #00E098, #0bbf82);
+            color: #000;
+            font-weight: 700;
+            text-transform: uppercase;
+            height: 55px;
+        }
+
+        .keyword-table th {
+            color: white;
+            padding: 0px;
+            letter-spacing: .8px;
+            font-size: 16px;
+            text-align: center;
+        }
+
+        /* Cells */
+        .keyword-table td {
+            padding: 18px 20px;
+            font-size: 15px;
+            color: #e6e6e6;
+            border-bottom: 1px solid #2c2c2c;
+            text-align: center;
+        }
+
+        /* Hover row */
+        .keyword-table tbody tr:hover td {
+            background: #242424;
+            color: #00E098;
+            cursor: pointer;
+            transition: 0.2s ease;
+        }
+
+        /* Alternate row shading */
+        .keyword-table tbody tr:nth-child(even) {
+            background-color: #202020;
+        }
+
+        /* Remove last row divider */
+        .keyword-table tbody tr:last-child td {
+            border-bottom: none;
+        }
+.btn {
+    padding: 8px 14px;
+    background: #00e098;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: 0.25s ease;
+    color: white;
+}
+
+.btn:hover {
+    background: #0bbf82;
 }

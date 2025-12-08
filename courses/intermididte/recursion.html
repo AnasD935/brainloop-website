@@ -87,9 +87,9 @@
         <ul style="padding-left:5%;">
             <li>Repeated but smaller (factorial, sum, power)</li>
             <li>Tree-shaped (file systems, game trees, Fibonacci)</li>
-            <li>Defined in terms of itself (like <code>fib(n) = fib(n-1) + fib(n-2)</code>)</li>
+           
         </ul>
-
+         Defined in terms of itself (like <code>fib(n) = fib(n-1) + fib(n-2)</code>
         <h2 id="factorial">Example 1 — Factorial (Simple Recursion)</h2>
         <p>
             The factorial of a number <code>n</code> is:
@@ -200,7 +200,7 @@ fib(4)
         </div>
 
         <h2 id="common mistakes">Common Recursion Mistakes</h2>
-        <ol style="padding:5%; line-height:2; background-color:#1a1a1a; border-radius:12px; width:80%;">
+        <ol style="padding:5%; line-height:2; background-color:#1a1a1a; border-radius:12px; width:715px;">
             <li>
                 <strong>No base case</strong>
                 The function never stops calling itself → infinite recursion → crash.
@@ -211,7 +211,7 @@ fib(4)
             </li>
             <li>
                 <strong>Not moving toward the base case</strong>
-                Example: always calling <code>f(n + 1)</code> instead of <code>f(n - 1)</code>.
+                Example: always calling <code>f(n + 1)</code> instead of <code>f(n - 1)</code>
             </li>
             <li>
                 <strong>Using recursion where a simple loop is enough</strong>

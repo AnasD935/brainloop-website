@@ -19,240 +19,91 @@
     <img id="profile" src="../../img/user.png" height="35px" width="35px" style="margin: 8px 24px 8px 0px;">
 </div>
 
-
 <div class="block">
     <div class="content">
 
-        <h1 style="text-align:center;">Lists</h1>
+        <h1 style="text-align:center;">Lists in Python</h1>
 
         <h2 id="intro">Why Lists?</h2>
-        <p>
-            So far, everything we stored in Python was just a single value.
-            But real programs often need multiple values: shopping items, player scores, student grades, etc.
-            That’s where <strong>lists</strong> come in.
-        </p>
+        <p>Real programs often need multiple values: shopping items, scores, etc. Lists allow storing multiple values in one variable.</p>
 
-        <h2 id="What is List?">What Is a List?</h2>
-        <p>
-            A <strong>list</strong> can store multiple values inside one variable.
-            We create a list using <code>[]</code> and separate items with commas.
-        </p>
+        <h2 id="definition">What is a List?</h2>
+        <p>A list can store multiple values. Use <code>[]</code> to create a list:</p>
 
         <code>
             <p>fruits = ["apple", "banana", "cherry"]</p>
             <p>print(fruits)</p>
         </code>
+        <div class="output-box"><pre>['apple', 'banana', 'cherry']</pre></div>
 
-        <div class="output-box">
-            <pre>['apple', 'banana', 'cherry']</pre>
-        </div>
-
-
-        <h2 id="Duplicates">Lists Allow Duplicates</h2>
-        <p>Lists don’t care if items repeat — everything gets stored.</p>
-
+        <h2 id="features">List Features</h2>
+        
+            Allow duplicates: <code>["apple", "apple"]</code>
+            Store mixed types: <code>["apple", 10, True]</code>
+            Access items by index (0-based), negative indexing counts from end
+            Slicing: get sublists using <code>list[start:end]</code>
         <code>
-            <p>items = ["apple", "banana", "apple", "cherry"]</p>
-            <p>print(items)</p>
+<pre>items = ["apple", "banana", "apple", "cherry"]
+print(items)
+
+print(items[1])
+print(items[-1])
+
+numbers = [10, 20, 30, 40, 50, 60]
+print(numbers[2:5])</pre>
         </code>
+        <div class="output-box"><pre>['apple', 'banana', 'apple', 'cherry']
+banana
+cherry
+[30, 40, 50]</pre></div>
 
-        <div class="output-box">
-            <pre>['apple', 'banana', 'apple', 'cherry']</pre>
-        </div>
-
-
-        <h2 id="Length">Checking List Length</h2>
-        <p>Use <code>len()</code> to count how many items are inside a list.</p>
-
+        <h2 id="modify">Modifying Lists</h2>
+        <p>You can change, add, or remove items:</p>
         <code>
-            <p>items = ["apple", "banana", "cherry"]</p>
-            <p>print(len(items))</p>
+<pre>fruits = ["apple", "banana", "cherry"]
+fruits[1] = "orange"       # modify
+fruits.append("kiwi")      # add to end
+fruits.insert(1, "pear")   # add at index
+fruits.remove("apple")      # remove by value
+fruits.pop(0)               # remove by index
+fruits.clear()              # remove all</pre>
         </code>
+        <div class="output-box"><pre>[]</pre></div>
 
-        <div class="output-box">
-            <pre>3</pre>
-        </div>
-
-
-        <h2 id="Mixed Types">Lists Can Store Different Data Types</h2>
-        <code>
-            <p>example = ["apple", 10, True]</p>
-        </code>
-
-        <div class="output-box">
-            <pre>['apple', 10, True]</pre>
-        </div>
-
-        <p>For now, we’ll keep lists with similar types to avoid confusion.</p>
-
-
-        <h2 id="Indexing">Accessing List Items</h2>
-        <p>List items have positions called <strong>indexes</strong>, starting from <code>0</code>.</p>
-
-        <code>
-            <p>fruits = ["apple", "banana", "cherry"]</p>
-            <p>print(fruits[1])</p>
-        </code>
-
-        <div class="output-box">
-            <pre>banana</pre>
-        </div>
-
-
-        <h3>Negative Indexing</h3>
-        <p>Use negative numbers to count from the end:</p>
-
-        <code>
-            <p>print(fruits[-1])</p>
-        </code>
-
-        <div class="output-box">
-            <pre>cherry</pre>
-        </div>
-
-
-        <h2 id="Slicing">Slicing Lists</h2>
-        <p>You can get part of a list using a slice:</p>
-
-        <code>
-            <p>numbers = [10, 20, 30, 40, 50, 60]</p>
-            <p>print(numbers[2:5])</p>
-        </code>
-
-        <div class="output-box">
-            <pre>[30, 40, 50]</pre>
-        </div>
-
-        <ul>
-            <li>Leaving start empty means: start from the beginning</li>
-            <li>Leaving end empty means: go to the end</li>
-        </ul>
-
-
-        <h2 id="Modify">Changing List Items</h2>
-        <code>
-            <p>fruits = ["apple", "banana", "cherry"]</p>
-            <p>fruits[1] = "orange"</p>
-            <p>print(fruits)</p>
-        </code>
-
-        <div class="output-box">
-            <pre>['apple', 'orange', 'cherry']</pre>
-        </div>
-
-
-        <h2 id="Add">Adding Items</h2>
-
-        <h3>1) append() — add to the end</h3>
-        <code>
-            <p>fruits = ["apple", "banana"]</p>
-            <p>fruits.append("cherry")</p>
-            <p>print(fruits)</p>
-        </code>
-
-        <div class="output-box">
-            <pre>['apple', 'banana', 'cherry']</pre>
-        </div>
-
-        <h3>2) insert() — add at a specific position</h3>
-        <code>
-            <p>fruits.insert(1, "kiwi")</p>
-        </code>
-
-        <div class="output-box">
-            <pre>['apple', 'kiwi', 'banana']</pre>
-        </div>
-
-
-        <h2 id="Remove">Removing Items</h2>
-
-        <h3>remove() — remove by value</h3>
-        <code>
-            <p>fruits.remove("banana")</p>
-        </code>
-
-        <h3>pop() — remove by index</h3>
-        <code>
-            <p>fruits.pop(0)</p>
-        </code>
-
-        <h3>clear() — remove everything</h3>
-        <code>
-            <p>fruits.clear()</p>
-        </code>
-
-        <div class="output-box">
-            <pre>[]</pre>
-        </div>
-
-
-        <h2 id="Looping">Looping Through a List</h2>
+        <h2 id="loop">Looping Through Lists</h2>
         <code>
 <pre>fruits = ["apple", "banana", "cherry"]
 for f in fruits:
-    print(f)
-</pre>
+    print(f)</pre>
         </code>
-
-        <div class="output-box">
-            <pre>apple
+        <div class="output-box"><pre>apple
 banana
-cherry</pre>
-        </div>
+cherry</pre></div>
 
-
-        <h2 id="Sorting">Sorting a List</h2>
+        <h2 id="sorting">Sorting Lists</h2>
         <code>
-            <p>fruits = ["orange", "banana", "apple"]</p>
-            <p>fruits.sort()</p>
-            <p>print(fruits)</p>
+<pre>fruits = ["orange", "banana", "apple"]
+fruits.sort()          # ascending
+fruits.sort(reverse=True) # descending
+print(fruits)</pre>
         </code>
+        <div class="output-box"><pre>['apple', 'banana', 'orange']</pre></div>
 
-        <div class="output-box">
-            <pre>['apple', 'banana', 'orange']</pre>
-        </div>
-
-
-        <h3>Descending Sort</h3>
+        <h2 id="copy_join">Copying & Joining Lists</h2>
         <code>
-            <p>fruits.sort(reverse=True)</p>
+<pre>new_list = fruits.copy()
+combined = ["a", "b"] + [1, 2]
+print(combined)</pre>
         </code>
+        <div class="output-box"><pre>['a', 'b', 1, 2]</pre></div>
 
-
-        <h2 id="Copy">Copying Lists</h2>
-        <code>
-            <p>new_list = fruits.copy()</p>
-        </code>
-
-
-        <h2 id="Join">Joining Lists</h2>
-        <code>
-            <p>list1 = ["a", "b"]</p>
-            <p>list2 = [1, 2]</p>
-            <p>combined = list1 + list2</p>
-            <p>print(combined)</p>
-        </code>
-
-        <div class="output-box">
-            <pre>['a', 'b', 1, 2]</pre>
-        </div>
-
-
-        <h2 id="Mini Challenge">Mini Challenge</h2>
+        <h2 id="challenge">Mini Challenge</h2>
         <code>
 <pre>numbers = [1, 2, 3, 4, 5, 6]
-even = []
-for n in numbers:
-    if n % 2 == 0:
-        even.append(n)
-
+even = [n for n in numbers if n % 2 == 0]
 print(even)</pre>
         </code>
-
-        <div class="output-box">
-            <pre>[2, 4, 6]</pre>
-        </div>
-
+        <div class="output-box"><pre>[2, 4, 6]</pre></div>
 
         <div class="lesson-nav">
             <a href="loops.html" class="prev-btn">◀ Previous Lesson</a>
@@ -265,32 +116,25 @@ print(even)</pre>
 
     </div>
 
-
     <div class="navigate">
         <h3>Lesson Content</h3>
         <ul class="listNav">
-            <li><a href="#intro">Intro</a></li>
-            <li><a href="#What is List?">What is a List?</a></li>
-            <li><a href="#Duplicates">Duplicates</a></li>
-            <li><a href="#Length">Length</a></li>
-            <li><a href="#Indexing">Indexing</a></li>
-            <li><a href="#Slicing">Slicing</a></li>
-            <li><a href="#Modify">Modify Items</a></li>
-            <li><a href="#Add">Add Items</a></li>
-            <li><a href="#Remove">Remove Items</a></li>
-            <li><a href="#Looping">Loops</a></li>
-            <li><a href="#Sorting">Sorting</a></li>
-            <li><a href="#Copy">Copying</a></li>
-            <li><a href="#Join">Joining Lists</a></li>
-            <li><a href="#Mini Challenge">Challenge</a></li>
+            <li><a href="#intro">Why Lists?</a></li>
+            <li><a href="#definition">What is a List?</a></li>
+            <li><a href="#features">List Features</a></li>
+            <li><a href="#modify">Modifying Lists</a></li>
+            <li><a href="#loop">Looping</a></li>
+            <li><a href="#sorting">Sorting Lists</a></li>
+            <li><a href="#copy_join">Copying & Joining</a></li>
+            <li><a href="#challenge">Mini Challenge</a></li>
         </ul>
     </div>
+
 </div>
 
-
-</body>
 <footer style="text-align:center; margin-block:50px;">
     © 2025 Python Basics — Learn, Build, and Have Fun
 </footer>
 <script src="../../lesson/chat-widget.js"></script>
+</body>
 </html>

@@ -78,8 +78,7 @@
             margin-top: 12px;
             font-weight: 600;
             padding: 10px;
-            width: 100%;
-            max-width: 720px;
+            width: 778px;
             border: 1px solid #00e098;
             background: #111;
             border-radius: 6px;
@@ -87,11 +86,12 @@
         }
 
         .visual-layout {
-            display: grid;
+            display: flex;
+            justify-content: center;
+            width: 100%;
             grid-template-columns: minmax(0, 2fr) minmax(0, 1.4fr);
             gap: 20px;
             margin-top: 24px;
-            align-items: flex-start;
         }
 
         #stepText, #timeBox {
@@ -173,11 +173,11 @@
             <li><strong>Fun</strong> enough so you don't fall asleep</li>
         </ul>
 
-        <hr><br>
+        <br>
 
         <!-- Algorithms Explanation -->
 
-        <h2 id="bubble">Bubble Sort 🫧</h2>
+        <h2 id="bubble">Bubble Sort </h2>
         <p>Bubble Sort compares neighbors and swaps them if they’re in the wrong order. It keeps doing this until everything is sorted.</p>
 
         <div class="output-box">
@@ -247,7 +247,7 @@ Sort left and right separately.
 </pre>
         </div>
 
-        <hr><br>
+        <br>
 
         <!-- Visualizer Section -->
 
@@ -279,21 +279,22 @@ Sort left and right separately.
         </div>
 
         <div class="bar-container" id="bars"></div>
-
+        <div id="msg">
+                <div>Status: Idle.</div>
+        </div>
         <div class="visual-layout">
             <div>
                 <div id="stepText">
                     <strong>Explanation:</strong> Prepare an algorithm to begin.
                 </div>
+                <br>
                 <div id="timeBox">
                     <strong>Sort Time:</strong> Not measured yet.
                 </div>
             </div>
-            <div>
-                <div id="msg">Status: Idle.</div>
-            </div>
+            
         </div>
-
+        
         <!-- Summary Table -->
 
         <h2>Sorting Overview</h2>

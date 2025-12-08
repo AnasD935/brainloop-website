@@ -3,111 +3,8 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <title>Variables</title>
     <link href="../../lesson/style.css" rel="stylesheet">
-
-    <style>
-
-
-        .tooltip {
-            position: relative;
-            display: inline-block;
-            cursor: help;
-            color: #e6e6e6;
-        }
-
-        .tooltip .tip {
-            visibility: hidden;
-            opacity: 0;
-            width: max-content;
-            max-width: 200px;
-            background-color: #111;
-            color: #00e098;
-            text-align: center;
-            padding: 8px 12px;
-            border-radius: 8px;
-            font-size: 13px;
-            font-weight: 500;
-            border: 1px solid #00e098;
-            position: absolute;
-            bottom: 135%;
-            left: 50%;
-            transform: translateX(-50%);
-            transition: 0.25s ease;
-            z-index: 9999;
-            pointer-events: none;
-        }
-
-        .tooltip:hover .tip {
-            visibility: visible;
-            opacity: 1;
-        }
-
-        .tooltip .tip::after {
-            content: "";
-            position: absolute;
-            top: 100%;
-            left: 50%;
-            margin-left: -6px;
-            border-width: 6px;
-            border-style: solid;
-            border-color: #00e098 transparent transparent transparent;
-        }
-        .keyword-table {
-            width: 90%;
-            border-collapse: separate;
-            border-spacing: 0;
-            margin: 50px 0 0 0; /* <- THIS fixes the spacing */
-            background: #1a1a1a;
-            border-radius: 12px;
-            overflow: hidden;
-            box-shadow: 0 0 15px rgba(0, 224, 152, 0.12);
-            transition: 0.3s ease;
-        }
-
-        /* Header */
-        .keyword-table thead {
-            background: linear-gradient(90deg, #00E098, #0bbf82);
-            color: #000;
-            font-weight: 700;
-            text-transform: uppercase;
-            height: 55px;
-        }
-
-        .keyword-table th {
-            padding: 18px;
-            letter-spacing: .8px;
-            font-size: 16px;
-            text-align: center;
-        }
-
-        /* Cells */
-        .keyword-table td {
-            padding: 16px 20px;
-            font-size: 15px;
-            color: #e6e6e6;
-            border-bottom: 1px solid #2c2c2c;
-            text-align: center;
-        }
-
-        /* Hover row */
-        .keyword-table tbody tr:hover td {
-            background: #242424;
-            color: #00E098;
-            cursor: pointer;
-            transition: 0.2s ease;
-        }
-
-        /* Alternate row shading */
-        .keyword-table tbody tr:nth-child(even) {
-            background-color: #202020;
-        }
-
-        /* Remove last row divider */
-        .keyword-table tbody tr:last-child td {
-            border-bottom: none;
-        }
-    </style>
 </head>
 <body>
 <div id="bar">
@@ -137,7 +34,7 @@
         </p>
         <h2 id="Types of Variables">Types of Variables </h2>
 
-        <div class="table-container">
+        <div class="content-table">
             <table>
                 <thead>
                 <tr>
@@ -179,7 +76,7 @@
 
 
         </p>
-        <ol style="padding:5%; line-height: 2; background-color: #1a1a1a; border-radius: 12px; width: 80%">
+        <ol style="padding:5%; line-height: 2; background-color: #1a1a1a; border-radius: 12px; width: 715px;">
             <li>Variable name cannot start with a number</li>
             <li>Variable name can only contain letters, numbers, and underscores</li>
             <li>Variable name cannot contain spaces</li>
