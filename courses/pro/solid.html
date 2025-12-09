@@ -3,20 +3,28 @@
 <head>
     <meta charset="UTF-8">
     <title>SOLID Principles – Clean OOP Design</title>
-    <link href="../../lesson/style.css" rel="stylesheet">
+    <link rel="stylesheet" href="../../lesson/style.css">
 
     <style>
-        .card {
+        .example-box, .output-box {
             background: #111;
             border: 1px solid #00e098;
-            border-radius: 10px;
-            padding: 16px 18px;
-            margin-top: 22px;
+            border-radius: 8px;
+            padding: 12px;
+            color: #cfcfcf;
+            margin-top: 12px;
+            font-family: monospace;
+            overflow-x: auto;
         }
 
-        .card h2 {
-            margin-top: 0;
+        .diagram {
+            border: 2px dashed #00e098;
+            border-radius: 8px;
+            padding: 12px;
             color: #00e098;
+            font-weight: bold;
+            text-align: center;
+            margin: 15px 0;
         }
 
         .tag {
@@ -29,42 +37,16 @@
             margin-left: 6px;
         }
 
-        .diagram {
-            background:#1a1a1a;
-            border-radius:8px;
-            padding: 12px 14px;
-            border: 1px solid #444;
-            color:#fff;
-            overflow-x:auto;
-            font-family: monospace;
-            font-size: 13px;
-            white-space: pre;
-            margin-top: 10px;
-        }
-
-        .output-box {
-            background: #111;
-            border-radius: 6px;
-            border: 1px solid #00e098;
-            padding: 12px;
-            overflow-x: auto;
-            color:#00e098;
-            margin-top:10px;
-        }
-
         table {
-            width:100%;
+            width: 100%;
             border-collapse: collapse;
-            background:#1a1a1a;
-            margin-top:20px;
-            border-radius:10px;
-            overflow:hidden;
+            margin-top: 20px;
         }
 
-        th,td {
-            padding:10px 14px;
-            border-bottom:1px solid #333;
-            color:#eee;
+        th, td {
+            padding: 10px;
+            border-bottom: 1px solid #333;
+            color: #eee;
         }
 
         thead {
@@ -72,83 +54,16 @@
             color:#000;
         }
 
-        /* Animated diagrams */
-
-        .flow {
-            display: flex;
-            flex-wrap: wrap;
-            gap: 10px;
-            align-items: center;
-            margin-top: 10px;
+        .lesson-nav {
+            margin-top: 20px;
         }
 
-        .flow-box {
-            background:#151515;
-            border:1px solid #444;
-            border-radius:8px;
-            padding:8px 12px;
-            min-width:110px;
-            text-align:center;
-            font-size:13px;
-            color:#e6e6e6;
-            position:relative;
-            animation: floatPulse 4s ease-in-out infinite;
+        .lesson-nav a {
+            margin-right: 10px;
         }
 
-        .flow-box.core {
-            border-color:#00e098;
-            box-shadow:0 0 10px rgba(0,224,152,0.3);
-        }
-
-        .flow-arrow {
-            font-size:18px;
-            color:#888;
-            animation: arrowBlink 1.5s linear infinite;
-        }
-
-        @keyframes floatPulse {
-            0% { transform: translateY(0); }
-            50% { transform: translateY(-4px); }
-            100% { transform: translateY(0); }
-        }
-
-        @keyframes arrowBlink {
-            0% { opacity:0.2; }
-            50% { opacity:1; }
-            100% { opacity:0.2; }
-        }
-
-        /* Example switcher */
-
-        .example-toolbar {
-            margin-top: 14px;
-            display:flex;
-            flex-wrap:wrap;
-            gap:8px;
-        }
-
-        .example-btn {
-            padding:6px 10px;
-            border-radius:6px;
-            border:1px solid #00e098;
-            background:#111;
-            color:#00e098;
-            cursor:pointer;
-            font-size:12px;
-        }
-
-        .example-btn.active {
-            background:#00e098;
-            color:#000;
-        }
-
-        .example-panel {
-            display:none;
-            margin-top:10px;
-        }
-
-        .example-panel.active {
-            display:block;
+        .navigate ul {
+            padding-left: 5%;
         }
     </style>
 </head>
@@ -164,19 +79,14 @@
     <img id="profile" src="../../img/user.png" height="35" style="margin:8px 24px;">
 </div>
 
-
 <div class="block">
     <div class="content">
 
         <h1 style="text-align:center;">SOLID Principles – Design That Survives Real Projects</h1>
 
         <p>
-            As software grows, code quality either gets better or turns into a disaster.
-            The <strong>SOLID</strong> principles are design guidelines that help you write
-            <strong>maintainable, extensible, and testable</strong> object-oriented code.
+            SOLID principles help you write <strong>maintainable, extensible, and testable</strong> OOP code.
         </p>
-
-        <p>Each letter represents one principle:</p>
 
         <table>
             <thead>
@@ -195,68 +105,23 @@
             </tbody>
         </table>
 
-        <hr><br>
+        <br>
 
-        <!-- ================= SRP ================== -->
-        <div class="card" id="srp">
-            <h2>1) Single Responsibility Principle (SRP) <span class="tag">“One reason to change”</span></h2>
-
-            <p>
-                <strong>Formal definition:</strong>
-                A class should have only one reason to change, meaning it should have only one responsibility.
-            </p>
-
-            <p>
-                When a class handles multiple concerns (like validation, database access, and notifications),
-                it becomes tightly coupled. Changing one concern risks breaking others, and unit testing becomes harder.
-            </p>
-
-            <p><strong>Real-world analogy:</strong> In a company, HR, Accounting, and IT are separate departments.
-                If one department did everything, any small process change would break half the company.</p>
-
-            <div class="diagram">
-                Before (God class doing everything)
-
-                UserService
-                ├─ validate user input
-                ├─ save user to database
-                ├─ send welcome email
-                └─ write analytics log
-            </div>
-
-            <p><strong>Bad example (violates SRP):</strong></p>
-            <div class="output-box"><pre>
-class UserService:
-    def register(self, user):
-        # 1) validation
-        # 2) database save
-        # 3) send email
-        # 4) analytics log
-        pass
-</pre></div>
-
-            <p>
-                This class will change if <em>any</em> of these four responsibilities change:
-                validation rules, database structure, email templates, or analytics logic.
-            </p>
-
-            <p><strong>Refactored with SRP:</strong></p>
-            <div class="output-box"><pre>
+        <!-- SRP -->
+        <h2 id="srp">Single Responsibility Principle (SRP) <span class="tag">“One reason to change”</span></h2>
+        <p>Each class should have only one responsibility. Example:</p>
+        <div class="output-box"><pre>
 class UserValidator:
-    def validate(self, user):
-        ...
+    def validate(self, user): ...
 
 class UserRepository:
-    def save(self, user):
-        ...
+    def save(self, user): ...
 
 class EmailService:
-    def send_welcome(self, user):
-        ...
+    def send_welcome(self, user): ...
 
 class AnalyticsLogger:
-    def log_signup(self, user):
-        ...
+    def log_signup(self, user): ...
 
 class UserService:
     def __init__(self, validator, repo, mailer, logger):
@@ -272,121 +137,24 @@ class UserService:
         self.logger.log_signup(user)
 </pre></div>
 
-            <div class="flow">
-                <div class="flow-box core">UserService</div>
-                <div class="flow-arrow">➜</div>
-                <div class="flow-box">Validator</div>
-                <div class="flow-arrow">➜</div>
-                <div class="flow-box">Repository</div>
-                <div class="flow-arrow">➜</div>
-                <div class="flow-box">EmailService</div>
-                <div class="flow-arrow">➜</div>
-                <div class="flow-box">AnalyticsLogger</div>
-            </div>
-
-            <p style="margin-top:10px;">
-                Now each class has <strong>one reason to change</strong>.
-                SRP makes large systems easier to maintain, especially when teams work on different layers.
-            </p>
-        </div>
-
-        <!-- ================= OCP ================== -->
-        <div class="card" id="ocp">
-            <h2>2) Open / Closed Principle (OCP) <span class="tag">“Extend, don’t rewrite”</span></h2>
-
-            <p>
-                <strong>Formal definition:</strong>
-                Software entities should be open for extension, but closed for modification.
-            </p>
-
-            <p>
-                The idea is that you should be able to add new behavior or features
-                <strong>without modifying existing tested code</strong>.
-                Instead of editing old logic, you extend it by adding new classes or implementations.
-            </p>
-
-            <p><strong>Real-world analogy:</strong>
-                A gaming console doesn’t need its hardware changed for every new game.
-                You just plug in a new game disc/cartridge/download — the console’s core logic stays untouched.</p>
-
-            <p><strong>Bad example (if-else hell):</strong></p>
-            <div class="output-box"><pre>
-def calculate_discount(user_type, price):
-    if user_type == "Student":
-        return price * 0.9
-    elif user_type == "Premium":
-        return price * 0.8
-    elif user_type == "Employee":
-        return price * 0.7
-    # new type? add more elif...
-</pre></div>
-
-            <p>
-                Every time business adds a new user type, this function must be modified,
-                risking regressions and merge conflicts.
-            </p>
-
-            <p><strong>OCP-friendly version:</strong></p>
-            <div class="output-box"><pre>
+        <!-- OCP -->
+        <h2 id="ocp">Open / Closed Principle (OCP) <span class="tag">“Extend, don’t rewrite”</span></h2>
+        <p>Add new behavior by extending, not modifying old code.</p>
+        <div class="output-box"><pre>
 class DiscountPolicy:
-    def apply(self, price):
-        return price
+    def apply(self, price): return price
 
 class StudentDiscount(DiscountPolicy):
-    def apply(self, price):
-        return price * 0.9
+    def apply(self, price): return price * 0.9
 
 class PremiumDiscount(DiscountPolicy):
-    def apply(self, price):
-        return price * 0.8
+    def apply(self, price): return price * 0.8
 </pre></div>
 
-            <p>
-                The core checkout system just needs to call <code>policy.apply(price)</code>.
-                If a new discount appears, you create a new class instead of editing existing logic.
-            </p>
-
-            <div class="flow">
-                <div class="flow-box core">Checkout</div>
-                <div class="flow-arrow">➜</div>
-                <div class="flow-box">DiscountPolicy</div>
-                <div class="flow-arrow">➜</div>
-                <div class="flow-box">Student / Premium / Employee...</div>
-            </div>
-        </div>
-
-        <!-- ================= LSP ================== -->
-        <div class="card" id="lsp">
-            <h2>3) Liskov Substitution Principle (LSP) <span class="tag">“Subtypes must behave”</span></h2>
-
-            <p>
-                <strong>Formal definition:</strong>
-                Objects of a superclass should be replaceable with objects of its subclasses without breaking the system.
-            </p>
-
-            <p>
-                If a derived class violates expectations (throws errors, removes capabilities, or changes meaning),
-                then the inheritance hierarchy is wrong.
-            </p>
-
-            <p><strong>Bad example (LSP violation):</strong></p>
-            <div class="output-box"><pre>
-class FileStorage:
-    def write(self, data):
-        print("Writing to disk")
-
-class ReadOnlyStorage(FileStorage):
-    def write(self, data):
-        raise Exception("Cannot write in read-only mode!")
-</pre></div>
-
-            <p>
-                Anywhere the code expects a <code>FileStorage</code>, substituting <code>ReadOnlyStorage</code>
-                will cause runtime errors. That breaks LSP.
-            </p>
-
-            <p><strong>Fix the abstraction:</strong></p>
-            <div class="output-box"><pre>
+        <!-- LSP -->
+        <h2 id="lsp">Liskov Substitution Principle (LSP) <span class="tag">“Subtypes must behave”</span></h2>
+        <p>Subclasses must be substitutable for their base class:</p>
+        <div class="output-box"><pre>
 class Storage:
     def read(self): ...
     def can_write(self) -> bool: ...
@@ -402,103 +170,21 @@ class ReadOnlyStorage(Storage):
         raise PermissionError("Write not allowed")
 </pre></div>
 
-            <p>
-                Now clients can check <code>can_write()</code> and the hierarchy models reality better.
-                LSP forces us to design <strong>logical, consistent inheritance</strong>.
-            </p>
-        </div>
-
-        <!-- ================= ISP ================== -->
-        <div class="card" id="isp">
-            <h2>4) Interface Segregation Principle (ISP) <span class="tag">“No useless methods”</span></h2>
-
-            <p>
-                <strong>Formal definition:</strong>
-                Clients should not be forced to depend on methods they do not use.
-            </p>
-
-            <p>
-                Large “fat interfaces” make implementing classes awkward and confusing.
-                ISP suggests splitting them into smaller, role-specific interfaces.
-            </p>
-
-            <p><strong>Real-world analogy:</strong>
-                A small receipt printer shouldn’t be forced to support scan, copy, and fax functions
-                just because a big office printer does.
-            </p>
-
-            <p><strong>Bad design (fat interface):</strong></p>
-            <div class="output-box"><pre>
-class MultiFunctionDevice:
-    def print(self): ...
-    def scan(self): ...
-    def fax(self): ...
-
-class TicketPrinter(MultiFunctionDevice):
-    def print(self): ...
-    def scan(self): pass  # unused
-    def fax(self): pass   # unused
-</pre></div>
-
-            <p><strong>ISP refactor:</strong></p>
-            <div class="output-box"><pre>
+        <!-- ISP -->
+        <h2 id="isp">Interface Segregation Principle (ISP) <span class="tag">“No useless methods”</span></h2>
+        <p>Clients shouldn’t depend on methods they don’t use:</p>
+        <div class="output-box"><pre>
 class Printable:
     def print(self): ...
-
-class Scannable:
-    def scan(self): ...
-
-class Faxable:
-    def fax(self): ...
 
 class TicketPrinter(Printable):
     def print(self): ...
 </pre></div>
 
-            <p>
-                Now each class depends only on the capabilities it actually needs.
-                This reduces confusion and strengthens contracts.
-            </p>
-        </div>
-
-        <!-- ================= DIP ================== -->
-        <div class="card" id="dip">
-            <h2>5) Dependency Inversion Principle (DIP) <span class="tag">“Depend on abstractions”</span></h2>
-
-            <p>
-                <strong>Formal definition:</strong>
-                High-level modules should not depend on low-level modules.
-                Both should depend on abstractions.
-            </p>
-
-            <p>
-                DIP decouples high-level logic (business rules, application workflows)
-                from low-level technical details (databases, frameworks, APIs).
-            </p>
-
-            <p><strong>Real-world analogy:</strong>
-                Your phone charger doesn’t care about how electricity is generated.
-                It only cares about a standard voltage at the socket. The power plant can change;
-                the interface stays the same.
-            </p>
-
-            <p><strong>Tightly coupled (no DIP):</strong></p>
-            <div class="output-box"><pre>
-class ReportService:
-    def __init__(self):
-        self.db = MySQLDatabase()  # hard-wired dependency
-
-    def generate(self):
-        data = self.db.query("SELECT ...")
-</pre></div>
-
-            <p>
-                If you want to switch to PostgreSQL, an API, or a mock for testing,
-                you must modify <code>ReportService</code> directly.
-            </p>
-
-            <p><strong>With DIP:</strong></p>
-            <div class="output-box"><pre>
+        <!-- DIP -->
+        <h2 id="dip">Dependency Inversion Principle (DIP) <span class="tag">“Depend on abstractions”</span></h2>
+        <p>High-level modules depend on abstractions, not concrete implementations:</p>
+        <div class="output-box"><pre>
 class Database:
     def query(self, sql): ...
 
@@ -512,164 +198,6 @@ class ReportService:
     def generate(self):
         data = self.db.query("SELECT ...")
 </pre></div>
-
-            <div class="flow">
-                <div class="flow-box core">ReportService<br><small>(high-level)</small></div>
-                <div class="flow-arrow">⇆</div>
-                <div class="flow-box">Database<br><small>(abstraction)</small></div>
-                <div class="flow-arrow">⇆</div>
-                <div class="flow-box">MySQL / PostgreSQL / Mock</div>
-            </div>
-
-            <p style="margin-top:10px;">
-                Now <code>ReportService</code> depends on an abstraction, not a specific technology.
-                This makes testing, swapping implementations, and scaling much easier.
-            </p>
-        </div>
-
-        <!-- ================= EXAMPLES SECTION ================== -->
-        <div class="card" id="examples">
-            <h2>Applied Example – Notification System Using SOLID</h2>
-
-            <p>
-                Let’s take a practical system: sending notifications to users
-                (email, SMS, push notifications). We’ll first see the messy version, then the SOLID version.
-            </p>
-
-            <div class="example-toolbar">
-                <button class="example-btn active" data-target="ex-bad">Monolithic (Bad)</button>
-                <button class="example-btn" data-target="ex-solid">Refactored with SOLID</button>
-            </div>
-
-            <div class="example-panel active" id="ex-bad">
-                <p><strong>Monolithic design (breaks SRP, OCP, DIP):</strong></p>
-                <div class="output-box"><pre>
-class Notifier:
-    def send(self, user, message, method):
-        # validation
-        if not user.email and method == "email":
-            raise ValueError("No email")
-
-        # direct branching
-        if method == "email":
-            # send email directly
-            ...
-        elif method == "sms":
-            # send sms directly
-            ...
-        elif method == "push":
-            # send push directly
-            ...
-        # logging, retries, etc mixed in here...
-</pre></div>
-
-                <ul style="padding-left:5%; margin-top:10px;">
-                    <li><strong>SRP broken:</strong> validation, sending, branching, logging all mixed.</li>
-                    <li><strong>OCP broken:</strong> new channel = edit this class again.</li>
-                    <li><strong>DIP broken:</strong> depends on concrete sending implementations.</li>
-                </ul>
-            </div>
-
-            <div class="example-panel" id="ex-solid">
-                <p><strong>Refactored using SOLID:</strong></p>
-                <div class="output-box"><pre>
-class Channel:
-    def send(self, user, message): ...
-
-class EmailChannel(Channel):
-    def send(self, user, message):
-        # logic for email
-        ...
-
-class SMSChannel(Channel):
-    def send(self, user, message):
-        # logic for sms
-        ...
-
-class PushChannel(Channel):
-    def send(self, user, message):
-        # logic for push
-        ...
-
-class NotificationValidator:
-    def validate(self, user, message):
-        ...
-
-class NotificationService:
-    def __init__(self, validator: NotificationValidator):
-        self.validator = validator
-
-    def notify(self, user, message, channel: Channel):
-        self.validator.validate(user, message)
-        channel.send(user, message)
-</pre></div>
-
-                <ul style="padding-left:5%; margin-top:10px;">
-                    <li><strong>SRP:</strong> validator, channels, and service each have one job.</li>
-                    <li><strong>OCP:</strong> add <code>WhatsAppChannel</code> without touching existing code.</li>
-                    <li><strong>DIP:</strong> <code>NotificationService</code> depends on abstractions (<code>Channel</code>).</li>
-                </ul>
-            </div>
-
-            <div class="diagram">
-                User Request
-                │
-                ▼
-                NotificationService ──► Validator ──► Channel (Email / SMS / Push / ...)
-            </div>
-        </div>
-
-        <!-- ================= SUMMARY ================== -->
-        <div class="card" id="summary">
-            <h2>Summary – When SOLID Really Matters</h2>
-
-            <p>
-                These principles are most useful when your codebase:
-            </p>
-            <ul style="padding-left:5%;">
-                <li>Is used by other developers (APIs, libraries, internal tools)</li>
-                <li>Will grow over time (new features, new modules, new integrations)</li>
-                <li>Must be testable (unit tests, mocks, CI/CD pipelines)</li>
-                <li>Is part of a large system (microservices, layered architecture)</li>
-            </ul>
-
-            <table>
-                <thead>
-                <tr>
-                    <th>Principle</th>
-                    <th>Solves</th>
-                    <th>Benefit</th>
-                </tr>
-                </thead>
-                <tbody>
-                <tr>
-                    <td>SRP</td>
-                    <td>Classes doing too much</td>
-                    <td>Cleaner code, easier testing</td>
-                </tr>
-                <tr>
-                    <td>OCP</td>
-                    <td>Constant code changes just to add features</td>
-                    <td>Plugin-like extensibility</td>
-                </tr>
-                <tr>
-                    <td>LSP</td>
-                    <td>Broken inheritance hierarchies</td>
-                    <td>Safe polymorphism</td>
-                </tr>
-                <tr>
-                    <td>ISP</td>
-                    <td>Huge interfaces and unused methods</td>
-                    <td>Focused, readable APIs</td>
-                </tr>
-                <tr>
-                    <td>DIP</td>
-                    <td>Tight coupling to frameworks / DBs</td>
-                    <td>Flexible architecture, better testing</td>
-                </tr>
-                </tbody>
-            </table>
-        </div>
 
         <div class="lesson-nav">
             <a href="encapsulation.html" class="prev-btn">◀ Previous Lesson</a>
@@ -690,8 +218,6 @@ class NotificationService:
             <li><a href="#lsp">Liskov Substitution</a></li>
             <li><a href="#isp">Interface Segregation</a></li>
             <li><a href="#dip">Dependency Inversion</a></li>
-            <li><a href="#examples">Applied Example</a></li>
-            <li><a href="#summary">Summary</a></li>
         </ul>
     </div>
 </div>
@@ -699,26 +225,6 @@ class NotificationService:
 <footer style="text-align:center;margin-block:40px;">
     © 2025 Python OOP — Design Better, Break Less
 </footer>
-
-<script>
-    // Simple example tab switcher
-    const buttons = document.querySelectorAll('.example-btn');
-    const panels = document.querySelectorAll('.example-panel');
-
-    buttons.forEach(btn => {
-        btn.addEventListener('click', () => {
-            const target = btn.getAttribute('data-target');
-
-            buttons.forEach(b => b.classList.remove('active'));
-            btn.classList.add('active');
-
-            panels.forEach(p => {
-                if (p.id === target) p.classList.add('active');
-                else p.classList.remove('active');
-            });
-        });
-    });
-</script>
 
 <script src="../../lesson/chat-widget.js"></script>
 </body>

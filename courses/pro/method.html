@@ -35,6 +35,11 @@
             background: linear-gradient(90deg, #00E098, #0bbf82);
             color: #000;
         }
+
+        .section {
+            margin-top: 40px;
+        }
+
     </style>
 </head>
 
@@ -64,23 +69,22 @@
         <p>When Python calls a class method, instead of passing the object as the first argument, it passes the <strong>class</strong> itself.
             So instead of <code>self</code>, we use <strong>cls</strong>.</p>
 
-        <hr><br>
 
-        <h2>So... Why Do Class Methods Exist?</h2>
+        <div class="section" id="why">
+            <h2>Why Do Class Methods Exist?</h2>
 
-        <ul style="padding-left:5%;">
-            <li>To work with class-level data (shared by all objects)</li>
-            <li>To create alternative ways to construct objects</li>
-            <li>To keep logic that belongs to the class in one place, instead of inside objects</li>
-        </ul>
+            <ul style="padding-left:5%;">
+                <li>To work with class-level data (shared by all objects)</li>
+                <li>To create alternative ways to construct objects</li>
+                <li>To keep logic that belongs to the class in one place</li>
+            </ul>
+        </div>
 
-        <hr><br>
 
-        <h2>Example 1 — Counting Objects</h2>
+        <div class="section" id="examples">
+            <h2>Example 1 — Counting Objects</h2>
 
-        <p>Here, every time we create a new student, we increase the shared counter.</p>
-
-        <div class="output-box"><pre>
+            <div class="output-box"><pre>
 class Student:
     count = 0  # class variable (shared across all objects)
 
@@ -99,16 +103,11 @@ s2 = Student("Sara")
 print(Student.get_total_students())
 </pre></div>
 
-        <p><strong>Output:</strong></p>
-        <div class="output-box"><pre>Total students: 2</pre></div>
+            <div class="output-box"><pre>Total students: 2</pre></div>
 
-        <hr><br>
+            <h2 style="margin-top:34px;">Example 2 — Alternate Constructor</h2>
 
-        <h2>Example 2 — Alternate Constructor</h2>
-
-        <p>Sometimes we want a different way to build an object (like from a string).</p>
-
-        <div class="output-box"><pre>
+            <div class="output-box"><pre>
 class User:
     def __init__(self, name, age):
         self.name = name
@@ -126,44 +125,33 @@ u2 = User.from_string("Ahmad-22")
 print(u2.name, u2.age)
 </pre></div>
 
-        <p><strong>Output:</strong></p>
-        <div class="output-box"><pre>Ahmad 22</pre></div>
+            <div class="output-box"><pre>Ahmad 22</pre></div>
+        </div>
 
-        <hr><br>
 
-        <h2>Where Do Class Methods Fit?</h2>
+        <div class="section" id="comparison">
+            <h2>Where Do Class Methods Fit?</h2>
 
-        <table>
-            <thead>
-            <tr><th>Type</th><th>First Argument</th><th>Access Instance Data?</th><th>Access Class Data?</th><th>Use Case</th></tr>
-            </thead>
-            <tbody>
-            <tr><td>Instance Method</td><td>self</td><td>✔ Yes</td><td>✔ Yes</td><td>Behavior depends on each object</td></tr>
-            <tr><td>Class Method</td><td>cls</td><td>❌ No</td><td>✔ Yes</td><td>Factory methods / shared logic</td></tr>
-            <tr><td>Static Method</td><td>None</td><td>❌ No</td><td>❌ No</td><td>Utility/helper functions</td></tr>
-            </tbody>
-        </table>
+            <table>
+                <thead>
+                <tr><th>Type</th><th>First Argument</th><th>Access Instance Data?</th><th>Access Class Data?</th><th>Use Case</th></tr>
+                </thead>
+                <tbody>
+                <tr><td>Instance Method</td><td>self</td><td>✔ Yes</td><td>✔ Yes</td><td>Behavior depends on each object</td></tr>
+                <tr><td>Class Method</td><td>cls</td><td>❌ No</td><td>✔ Yes</td><td>Factory methods / shared logic</td></tr>
+                <tr><td>Static Method</td><td>None</td><td>❌ No</td><td>❌ No</td><td>Utility/helper functions</td></tr>
+                </tbody>
+            </table>
+        </div>
 
-        <hr><br>
 
-        <h2>When Should You Use a Class Method?</h2>
+        <div class="section" id="summary">
+            <h2>Summary</h2>
+            <code>@classmethod</code> makes the method operate on the class.
+            It receives <code>cls</code> instead of <code>self</code>.
+            Great for class-level data and alternate constructors.
 
-        <ul style="padding-left:5%;">
-            <li>When the method affects the entire class, not a single object</li>
-            <li>If you’re modifying or using shared class variables</li>
-            <li>If you want multiple ways to create objects (alternate constructors)</li>
-            <li>When logic belongs to the class, not individual instances</li>
-        </ul>
-
-        <hr><br>
-
-        <h2>Quick Summary 🧠</h2>
-
-        <ul style="padding-left:5%;">
-            <li><code>@classmethod</code> makes the method operate on the class, not just one object.</li>
-            <li>It receives <code>cls</code> instead of <code>self</code>.</li>
-            <li>Perfect for shared counters, tracking objects, and alternate constructors.</li>
-        </ul>
+        </div>
 
         <div class="lesson-nav">
             <a href="polymorphism.html" class="prev-btn">◀ Previous</a>
@@ -176,9 +164,9 @@ print(u2.name, u2.age)
     <div class="navigate">
         <h3>Lesson Content</h3>
         <ul class="listNav">
-            <li><a href="#top">Intro</a></li>
+            <li><a href="#why">Why?</a></li>
             <li><a href="#examples">Examples</a></li>
-            <li><a href="#comparison">Comparisons</a></li>
+            <li><a href="#comparison">Comparison</a></li>
             <li><a href="#summary">Summary</a></li>
         </ul>
     </div>

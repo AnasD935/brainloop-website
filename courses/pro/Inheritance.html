@@ -76,7 +76,7 @@
 <div class="block">
     <div class="content">
 
-        <h1 style="text-align:center;">Inheritance in OOP 🧬</h1>
+        <h1 style="text-align:center;">Inheritance in OOP</h1>
 
         <p id="intro">
             Inheritance is one of the core pillars of Object-Oriented Programming (OOP). It allows a
@@ -91,344 +91,115 @@
             <strong>inherit</strong> from <em>Animal</em> and only add what is special to dogs.
         </div>
 
-        <hr><br>
-
-        <h2 id="definition">1. Formal Definition</h2>
+        <h2 id="definition">What Is Inheritance?</h2>
         <p>
-            <strong>Inheritance</strong> is a mechanism that enables a class (called the <em>derived</em> or
-            <em>child</em> class) to acquire the attributes and behaviors (fields and methods) of another class
-            (called the <em>base</em> or <em>parent</em> class), forming an <strong>is-a relationship</strong>.
+            <strong>Inheritance</strong> allows a class (child) to acquire attributes and methods from another class
+            (parent), forming an <strong>is-a relationship</strong>.
         </p>
 
-        <p>
-            In Python, inheritance is implemented by specifying the parent class inside parentheses:
-        </p>
-
-        <div class="example-box">
-<pre>
+        <div class="example-box"><pre>
 class Parent:
     pass
 
 class Child(Parent):
     pass
-</pre>
-        </div>
+</pre></div>
 
-        <hr><br>
-
-        <h2 id="why">2. Why Do We Use Inheritance?</h2>
-
-        <p>From an academic point of view, inheritance mainly supports:</p>
-
+        <h2 id="why">Why We Use Inheritance</h2>
         <table class="keyword-table">
-            <thead>
-            <tr>
-                <th>Benefit</th>
-                <th>Explanation</th>
-            </tr>
-            </thead>
+            <thead><tr><th>Benefit</th><th>Explanation</th></tr></thead>
             <tbody>
-            <tr>
-                <td>Code Reusability</td>
-                <td>Common attributes and methods are defined once in the parent class and reused by child classes.</td>
-            </tr>
-            <tr>
-                <td>Extensibility</td>
-                <td>New behavior can be added in child classes without modifying the original parent class.</td>
-            </tr>
-            <tr>
-                <td>Maintainability</td>
-                <td>Shared logic is centralized, so fixing it in the parent class updates all children.</td>
-            </tr>
-            <tr>
-                <td>Abstraction</td>
-                <td>We can work with general types (e.g. <code>Shape</code>) while using specific ones (e.g. <code>Circle</code>).</td>
-            </tr>
+            <tr><td>Code Reusability</td><td>Write code once in the parent class; reuse in children.</td></tr>
+            <tr><td>Extensibility</td><td>Child classes can add new behavior.</td></tr>
+            <tr><td>Maintainability</td><td>Update the parent once → all children fixed.</td></tr>
+            <tr><td>Abstraction</td><td>Work with general types while using specific ones.</td></tr>
             </tbody>
         </table>
 
-        <div class="diagram">
-            If you find yourself copying the same attributes and methods across multiple classes,
-            it’s usually a sign that inheritance (or composition) should be considered.
-        </div>
-
-        <hr><br>
-
-        <h2 id="syntax">3. Basic Syntax & Example (Python)</h2>
-
-        <p>Let’s start with a simple base class and one derived class:</p>
-
-        <div class="example-box">
-<pre>
-class Animal:                  # Base / Parent class
+        <h2 id="syntax">Basic Syntax & Example</h2>
+        <div class="example-box"><pre>
+class Animal:
     def __init__(self, name):
         self.name = name
 
     def speak(self):
-        return "Some generic sound"
+        return "Some sound"
 
-
-class Dog(Animal):             # Derived / Child class
-    def speak(self):           # Method overriding
+class Dog(Animal):
+    def speak(self):
         return "Woof!"
+</pre></div>
 
-
-dog = Dog("Rocky")
-print(dog.name)         # Inherited attribute
-print(dog.speak())      # Overridden method
-</pre>
-        </div>
-
-        <p>
-            Here:
-        </p>
-        <ul style="padding-left:5%;">
-            <li><code>Dog</code> <strong>inherits</strong> from <code>Animal</code>.</li>
-            <li>It automatically gets the <code>name</code> attribute from <code>Animal.__init__</code>.</li>
-            <li>It <strong>overrides</strong> <code>speak()</code> to provide a more specific behavior.</li>
-        </ul>
-
-        <hr><br>
-
-        <h2 id="super">4. Using <code>super()</code> to Call the Parent Constructor</h2>
-
-        <p>
-            In many cases, the child class needs all the initialization work of the parent class plus some extra fields.
-            We use <code>super()</code> to call the parent’s constructor.
-        </p>
-
-        <div class="example-box">
-<pre>
+        <h2 id="super">Using super()</h2>
+        <div class="example-box"><pre>
 class Vehicle:
     def __init__(self, brand):
         self.brand = brand
 
-
 class Car(Vehicle):
-    def __init__(self, brand, model, year):
-        super().__init__(brand)     # Call Vehicle.__init__
+    def __init__(self, brand, model):
+        super().__init__(brand)
         self.model = model
-        self.year = year
+</pre></div>
 
-
-car = Car("Toyota", "Corolla", 2020)
-print(car.brand, car.model, car.year)
-</pre>
-        </div>
-
-        <p>
-            Academically, this demonstrates:
-        </p>
-        <ul style="padding-left:5%;">
-            <li><strong>Constructor chaining</strong> (child constructor extends the parent constructor).</li>
-            <li><strong>Reusability</strong> of parent initialization logic.</li>
-        </ul>
-
-        <hr><br>
-
-        <h2 id="types">5. Types of Inheritance (Conceptual)</h2>
-
-        <p>In theory/OOP design, you may see the following forms of inheritance:</p>
-
+        <h2 id="types">Types of Inheritance</h2>
         <table class="keyword-table">
-            <thead>
-            <tr>
-                <th>Type</th>
-                <th>Structure</th>
-                <th>Example</th>
-            </tr>
-            </thead>
+            <thead><tr><th>Type</th><th>Structure</th><th>Example</th></tr></thead>
             <tbody>
-            <tr>
-                <td>Single Inheritance</td>
-                <td>One parent → one child</td>
-                <td><code>Animal → Dog</code></td>
-            </tr>
-            <tr>
-                <td>Multilevel Inheritance</td>
-                <td>Chain of inheritance</td>
-                <td><code>Animal → Mammal → Dog</code></td>
-            </tr>
-            <tr>
-                <td>Hierarchical Inheritance</td>
-                <td>One parent → multiple children</td>
-                <td><code>Animal → Dog, Cat, Bird</code></td>
-            </tr>
-            <tr>
-                <td>Multiple Inheritance</td>
-                <td>One child → multiple parents</td>
-                <td><code>Student + Athlete → StudentAthlete</code></td>
-            </tr>
-            <tr>
-                <td>Hybrid Inheritance</td>
-                <td>Combination of the above patterns</td>
-                <td>Complex class hierarchies in large systems</td>
-            </tr>
+            <tr><td>Single</td><td>One parent → one child</td><td>Animal → Dog</td></tr>
+            <tr><td>Multilevel</td><td>Chain</td><td>Animal → Mammal → Dog</td></tr>
+            <tr><td>Hierarchical</td><td>One parent → many children</td><td>Animal → Dog, Cat</td></tr>
+            <tr><td>Multiple</td><td>One child → many parents</td><td>Student + Athlete</td></tr>
             </tbody>
         </table>
 
-        <p>
-            Python supports <strong>multiple inheritance</strong>, but it should be used carefully, as it can make the
-            class hierarchy harder to understand and maintain.
-        </p>
-
-        <hr><br>
-
-        <h2 id="overriding">6. Method Overriding & Polymorphism</h2>
-
-        <p>
-            Method <strong>overriding</strong> happens when a derived class provides its own implementation of a method
-            that already exists in the base class.
-        </p>
-
-        <div class="example-box">
-<pre>
+        <h2 id="overriding">Overriding & Polymorphism</h2>
+        <div class="example-box"><pre>
 class Shape:
-    def area(self):
-        return 0
-
+    def area(self): return 0
 
 class Rectangle(Shape):
     def __init__(self, w, h):
-        self.w = w
-        self.h = h
+        self.w = w; self.h = h
+    def area(self): return self.w * self.h
+</pre></div>
 
-    def area(self):
-        return self.w * self.h
-
-
-class Circle(Shape):
-    def __init__(self, r):
-        self.r = r
-
-    def area(self):
-        return 3.14 * self.r * self.r
-
-
-shapes = [Rectangle(3, 4), Circle(5)]
-
-for s in shapes:
-    print(s.area())   # Polymorphic call
-</pre>
-        </div>
-
-        <p>
-            The same method call <code>s.area()</code> behaves differently depending on the
-            <strong>actual object type</strong>. This is the classical
-            <strong>polymorphism via inheritance</strong> you see in textbooks.
-        </p>
-
-        <hr><br>
-
-        <h2 id="isa">7. The "Is-A" Relationship</h2>
-
-        <p>
-            Inheritance should represent a logical <strong>is-a</strong> relationship:
-        </p>
-
-        <ul style="padding-left:5%;">
-            <li><code>Dog</code> <strong>is an</strong> <code>Animal</code> ✔</li>
-            <li><code>Car</code> <strong>is a</strong> <code>Vehicle</code> ✔</li>
-            <li><code>DatabaseConnection</code> <strong>is a</strong> <code>LogFile</code> ✖ (doesn't make sense)</li>
-        </ul>
-
+        <h2 id="isa">The Is-A Rule</h2>
         <div class="diagram">
-            If the sentence "<code>Child</code> is a <code>Parent</code>" sounds wrong in natural language,
-            inheritance is probably the wrong design. Use <strong>composition</strong> instead.
+            If <code>Child is a Parent</code> sounds wrong → do NOT use inheritance.
         </div>
 
-        <hr><br>
-
-        <h2 id="composition">8. Inheritance vs Composition</h2>
-
-        <p>
-            Academically, inheritance is not the only way to reuse code. Another important concept is
-            <strong>composition</strong>, where a class uses another class as a field instead of inheriting from it.
-        </p>
-
-        <div class="example-box">
-<pre>
-# Composition example
-
+        <h2 id="composition">Composition vs Inheritance</h2>
+        <div class="example-box"><pre>
 class Engine:
-    def start(self):
-        print("Engine started")
-
+    def start(self): print("Engine on")
 
 class Car:
-    def __init__(self):
-        self.engine = Engine()   # Car <em>has an</em> Engine
+    def __init__(self): self.engine = Engine()
+    def start(self): self.engine.start()
+</pre></div>
 
-    def start(self):
-        self.engine.start()
-        print("Car is moving")
-</pre>
-        </div>
-
-        <p>
-            Here, <code>Car</code> does not inherit from <code>Engine</code>. Instead, a car <strong>has an</strong>
-            engine. This is usually better when there is a <strong>has-a</strong> relationship, not an <strong>is-a</strong>.
-        </p>
-
-        <hr><br>
-
-        <h2 id="when">9. When to Use / Not Use Inheritance</h2>
-
+        <h2 id="when">When to Use / Avoid</h2>
         <table class="keyword-table">
-            <thead>
-            <tr>
-                <th>Use Inheritance When...</th>
-                <th>Avoid Inheritance When...</th>
-            </tr>
-            </thead>
+            <thead><tr><th>Use</th><th>Avoid</th></tr></thead>
             <tbody>
-            <tr>
-                <td>There is a clear <strong>is-a</strong> relationship</td>
-                <td>The relationship feels forced or artificial</td>
-            </tr>
-            <tr>
-                <td>Many classes share common attributes/behavior</td>
-                <td>You just want to reuse one small method</td>
-            </tr>
-            <tr>
-                <td>You need polymorphic behavior</td>
-                <td>Behavior should not be changed by subclasses</td>
-            </tr>
-            <tr>
-                <td>You want a well-structured hierarchy</td>
-                <td>The hierarchy becomes too deep or confusing</td>
-            </tr>
+            <tr><td>Clear is-a relation</td><td>Forced hierarchy</td></tr>
+            <tr><td>Shared attributes</td><td>Needing only 1 method</td></tr>
+            <tr><td>Polymorphism needed</td><td>Deep/complex inheritance</td></tr>
             </tbody>
         </table>
 
-        <hr><br>
-
-        <h2 id="summary">10. Summary</h2>
-
-        <ul style="padding-left:5%;">
-            <li>Inheritance lets a child class reuse and extend behavior from a parent class.</li>
-            <li>It supports <strong>code reusability</strong>, <strong>extensibility</strong>, and
-                <strong>polymorphism</strong>.</li>
-            <li><code>super()</code> is used to call parent constructors and methods.</li>
-            <li>Always check the <strong>is-a</strong> relationship: if it doesn’t make sense, don’t use inheritance.</li>
-            <li>In advanced design, inheritance and composition are often combined for clean architecture.</li>
+        <h2 id="summary">Summary</h2>
+        <ul>
+            <li>Inheritance reuses parent logic.</li>
+            <li>super() extends parent constructors.</li>
+            <li>Use only for valid is-a relationships.</li>
         </ul>
-
-        <div class="diagram">
-            In short:<br><br>
-            <strong>Inheritance</strong> = “Child is a specialized version of Parent.”<br>
-            Use it with logic, not just because it exists.
-        </div>
-
-        <hr><br>
 
         <div class="lesson-nav">
             <a href="destructor.html" class="prev-btn">◀ Previous Lesson</a>
-            <a class="prev-btn">
-                <img src="../../img/correct%20icon.png" height="25" width="25">
-                Complete
-            </a>
-            <a href="polymorphism.html" class="next-btn">Next Lesson ▶</a>
+            <a class="prev-btn"><img src="../../img/correct%20icon.png" height="25"> Complete</a>
+            <a href="polymorphism.html" class="next-btn">Next ▶</a>
         </div>
 
     </div>
@@ -437,14 +208,10 @@ class Car:
         <h3>Lesson Content</h3>
         <ul class="listNav">
             <li><a href="#definition">Definition</a></li>
-            <li><a href="#why">Why we use inheritance</a></li>
-            <li><a href="#syntax">Basic syntax & example</a></li>
-            <li><a href="#super"><code>super()</code> usage</a></li>
-            <li><a href="#types">Types of inheritance</a></li>
-            <li><a href="#overriding">Overriding & polymorphism</a></li>
-            <li><a href="#isa">Is-A relationship</a></li>
-            <li><a href="#composition">Inheritance vs composition</a></li>
-            <li><a href="#when">When to use / avoid</a></li>
+            <li><a href="#syntax">Syntax & Example</a></li>
+            <li><a href="#types">Types</a></li>
+            <li><a href="#overriding">Polymorphism</a></li>
+            <li><a href="#composition">Composition</a></li>
             <li><a href="#summary">Summary</a></li>
         </ul>
     </div>

@@ -35,6 +35,8 @@
             background: linear-gradient(90deg, #00E098, #0bbf82);
             color: #000;
         }
+
+       
     </style>
 </head>
 
@@ -53,8 +55,9 @@
 <div class="block">
     <div class="content">
 
-        <h1 style="text-align:center;">Encapsulation in Python OOP 🔒</h1>
+        <h1 style="text-align:center;" id="top">Encapsulation in Python OOP</h1>
 
+        <h2 id="why">Why Do We Need Encapsulation?</h2>
         <p>
             Encapsulation is one of the most important principles of Object-Oriented Programming.
             The idea is simple:
@@ -65,12 +68,9 @@ Keep the data safe, controlled, and accessed only in the correct way.
 </pre></div>
 
         <p>
-            Instead of letting anyone access or change internal variables directly, we hide them and expose only safe methods (like getters/setters).
+            Instead of letting anyone access or change internal variables directly, we hide them and expose only
+            safe methods.
         </p>
-
-        <hr><br>
-
-        <h2>Why Do We Need Encapsulation?</h2>
 
         <ul style="padding-left:5%;">
             <li>To protect data from accidental or dangerous modification</li>
@@ -79,10 +79,9 @@ Keep the data safe, controlled, and accessed only in the correct way.
             <li>To make code easier to maintain and update later</li>
         </ul>
 
-        <hr><br>
+        <br>
 
-        <h2>Access Levels in Python</h2>
-
+        <h2 id="access">Access Levels in Python</h2>
         <p>Python doesn't have strict private keywords like Java or C++, but it follows naming rules:</p>
 
         <table>
@@ -94,9 +93,9 @@ Keep the data safe, controlled, and accessed only in the correct way.
             </tbody>
         </table>
 
-        <hr><br>
+        <br>
 
-        <h2>Example: Without Encapsulation (Bad Way 😬)</h2>
+        <h2 id="bad">Example: Without Encapsulation</h2>
 
         <div class="output-box"><pre>
 class BankAccount:
@@ -109,19 +108,18 @@ print(acc.balance)
 </pre></div>
 
         <p><strong>Output:</strong></p>
-
         <div class="output-box"><pre>-99999</pre></div>
 
-        <p>Yeah... not great. A bank allowing negative infinity balance is how worlds collapse.</p>
+        <p>Yeah... not great.</p>
 
-        <hr><br>
+        <br>
 
-        <h2>Encapsulation Done Right ✔</h2>
+        <h2 id="good">Encapsulation Done Right ✔</h2>
 
         <div class="output-box"><pre>
 class BankAccount:
     def __init__(self, balance):
-        self.__balance = balance  # private variable
+        self.__balance = balance  # private
 
     def deposit(self, amount):
         if amount > 0:
@@ -134,56 +132,33 @@ class BankAccount:
     def get_balance(self):
         return self.__balance
 
-
 acc = BankAccount(500)
 acc.withdraw(200)
 print(acc.get_balance())
 </pre></div>
 
         <p><strong>Output:</strong></p>
-
         <div class="output-box"><pre>300</pre></div>
 
-        <p>
-            Now we have control — no accidental destruction of financial systems.
-        </p>
+        <br>
 
-        <hr><br>
-
-        <h2>But Can We Still Access Private Data?</h2>
-
-        <p>
-            Technically yes (Python doesn't have true private), but it's not recommended:
-        </p>
+        <h2 id="private">Accessing Private Data</h2>
+        <p>Not recommended, but possible using name mangling:</p>
 
         <div class="output-box"><pre>
-print(acc._BankAccount__balance)  # python: do you REALLY want to?
+print(acc._BankAccount__balance)
 </pre></div>
 
-        <p>
-            This is called <strong>name mangling</strong>. Python hides private variables by renaming them internally.
-        </p>
+        <br>
 
-        <hr><br>
+        <h2 id="summary">Quick Summary</h2>
 
-        <h2>When to Use Encapsulation?</h2>
-
-        <ul style="padding-left:5%;">
-            <li>When working with sensitive information (passwords, banking, grades, etc.)</li>
-            <li>When the value must follow rules (age ≥ 0, salary ≥ minimum wage, etc.)</li>
-            <li>When you want clean safe access using methods instead of chaos</li>
-        </ul>
-
-        <hr><br>
-
-        <h2>Quick Summary 🧠</h2>
-
-        <ul style="padding-left:5%;">
-            <li>Encapsulation protects variables and controls access.</li>
-            <li><code>_variable</code> → meant to be internal (convention).</li>
-            <li><code>__variable</code> → private (name mangling).</li>
-            <li>Use getter/setter methods to safely control changes.</li>
-        </ul>
+        
+            Encapsulation protects variables and controls access.
+            <code>_variable</code> → internal use.
+            <code>__variable</code> → private (name mangling).
+            Use getters/setters for safe access.
+    
 
         <div class="lesson-nav">
             <a href="static_method.html" class="prev-btn">◀ Previous</a>
@@ -196,10 +171,12 @@ print(acc._BankAccount__balance)  # python: do you REALLY want to?
     <div class="navigate">
         <h3>Lesson Content</h3>
         <ul class="listNav">
-            <li>Why Encapsulation?</li>
-            <li>Access Levels</li>
-            <li>Good vs Bad Code</li>
-            <li>Summary</li>
+            <li><a href="#why">Why Encapsulation?</a></li>
+            <li><a href="#access">Access Levels</a></li>
+            <li><a href="#bad">Bad Code Example</a></li>
+            <li><a href="#good">Correct Encapsulation</a></li>
+            <li><a href="#private">Private Access</a></li>
+            <li><a href="#summary">Summary</a></li>
         </ul>
     </div>
 </div>

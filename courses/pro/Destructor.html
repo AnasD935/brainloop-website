@@ -4,7 +4,6 @@
     <meta charset="UTF-8">
     <title>Destructor in OOP</title>
     <link rel="stylesheet" href="../../lesson/style.css">
-
     <style>
         .example-box {
             background: #111;
@@ -14,7 +13,6 @@
             margin-top: 12px;
             color: #cfcfcf;
         }
-
         .diagram {
             background: #1a1a1a;
             padding: 18px;
@@ -26,7 +24,6 @@
     </style>
 </head>
 <body>
-
 <div id="bar">
     <ul class="barList">
         <li><img src="../../img/logoWhite.png" width="50px"></li>
@@ -40,35 +37,29 @@
 <div class="block">
     <div class="content">
 
-        <h1 style="text-align:center;">Destructor in OOP 💀</h1>
+        <h1 style="text-align:center;" id="what">Destructor in OOP</h1>
 
+        <h2 id="what-is">What is a Destructor?</h2>
         <p>
             A <strong>destructor</strong> is a special method that is called automatically when an object is about to be destroyed from memory.
         </p>
 
         <p>
-            If the constructor is the <strong>"birth certificate"</strong>,
-            the destructor is the <strong>"goodbye message"</strong>.
+            If the constructor is the <strong>"birth certificate"</strong>, the destructor is the <strong>"goodbye message"</strong>.
         </p>
 
         <div class="diagram">
-            🔥 Object created → works → no longer needed → memory cleanup
+            Object created → works → no longer needed → memory cleanup
             <br><br>
             Destructor: <em>"My job here is done."</em>
         </div>
 
-        <hr><br>
-
-        <h2>Why Do We Need a Destructor?</h2>
-
+        <h2 id="why">Why Do We Need a Destructor?</h2>
         <p>
             In Python, memory cleanup happens automatically (thanks to garbage collection), so destructors are not always required.
         </p>
 
-        <p>
-            But they are useful when you want to:
-        </p>
-
+        <p>But they are useful when you want to:</p>
         <ul style="padding-left:5%;">
             <li>Close files</li>
             <li>Close database connections</li>
@@ -76,39 +67,28 @@
             <li>Print a final message for debugging</li>
         </ul>
 
-        <hr><br>
-
-        <h2>Destructor Syntax</h2>
-
-        <p>
-            Python uses <strong>__del__()</strong> as the destructor method.
-        </p>
+        <h2 id="how">Destructor Syntax</h2>
+        <p>Python uses <strong>__del__()</strong> as the destructor method.</p>
 
         <div class="example-box">
             class Car:<br>
             &nbsp;&nbsp;&nbsp;&nbsp;def __init__(self, brand):<br>
             &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;self.brand = brand<br>
-            &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;print(f"{brand} created 🚗")<br><br>
+            &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;print(f"{brand} created")<br><br>
 
             &nbsp;&nbsp;&nbsp;&nbsp;def __del__(self):<br>
-            &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;print(f"{self.brand} destroyed 💀")<br><br>
+            &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;print(f"{self.brand} destroyed")<br><br>
 
             car1 = Car("BMW")<br>
-            del car1     # manually deleting object
+            del car1
         </div>
 
         <div class="diagram">
-            ⚠️ When <code>del</code> is called → Python triggers <strong>__del__()</strong>.
+            When <code>del</code> is called → Python triggers <strong>__del__()</strong>.
         </div>
 
-        <hr><br>
-
-        <h2>Destructor Without Manual Delete</h2>
-
-        <p>
-            Sometimes you don't call <code>del</code>.
-            Python will destroy the object automatically when it goes out of scope.
-        </p>
+        <h2 id="when">Destructor Without Manual Delete</h2>
+        <p>Sometimes you don't call <code>del</code>. Python will destroy the object automatically when it goes out of scope.</p>
 
         <div class="example-box">
             def make_object():<br>
@@ -116,14 +96,9 @@
             make_object()  # function ends → object gone
         </div>
 
-        <p>
-            When the function ends, <code>temp</code> disappears → destructor runs.
-        </p>
+        <p>When the function ends, <code>temp</code> disappears → destructor runs.</p>
 
-        <hr><br>
-
-        <h2>Important Notes 🧠</h2>
-
+        <h2 id="notes">Important Notes</h2>
         <table class="keyword-table">
             <thead>
             <tr><th>Behavior</th><th>Description</th></tr>
@@ -136,19 +111,12 @@
             </tbody>
         </table>
 
-        <hr><br>
-
-        <h2>Summary 📝</h2>
-
-        <p>
-            | Constructor = setup | Destructor = cleanup |
-        </p>
+        <h2 id="summary">Summary</h2>
+        <p>| Constructor = setup | Destructor = cleanup |</p>
 
         <div class="diagram">
             🌱 Birth → 🧠 Life → 💀 Destructor → 🗑 Memory Freed
         </div>
-
-        <hr><br>
 
         <div class="lesson-nav">
             <a href="getters.html" class="prev-btn">◀ Back</a>
@@ -161,10 +129,12 @@
     <div class="navigate">
         <h3>Lesson Content</h3>
         <ul class="listNav">
-            <li>What is destructor?</li>
-            <li>When it runs</li>
-            <li>How to use</li>
-            <li>Cleanup use cases</li>
+            <li><a href="#what-is">What is a destructor?</a></li>
+            <li><a href="#when">When it runs</a></li>
+            <li><a href="#how">How to use</a></li>
+            <li><a href="#why">Cleanup use cases</a></li>
+            <li><a href="#notes">Important notes</a></li>
+            <li><a href="#summary">Summary</a></li>
         </ul>
     </div>
 </div>

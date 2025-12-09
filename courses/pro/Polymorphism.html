@@ -11,9 +11,11 @@
             border: 1px solid #00e098;
             border-radius: 10px;
             padding: 14px;
-            margin-top: 12px;
+            margin: 12px 0;
             color: #cfcfcf;
             font-family: monospace;
+            width: 100%;
+            box-sizing: border-box;
         }
 
         .diagram {
@@ -25,6 +27,8 @@
             text-align: center;
             color: #00e098;
             font-weight: bold;
+            width: 100%;
+            box-sizing: border-box;
         }
 
         .keyword-table {
@@ -50,7 +54,6 @@
             font-weight: 700;
         }
     </style>
-
 </head>
 
 <body>
@@ -68,9 +71,9 @@
 <div class="block">
     <div class="content">
 
-        <h1 style="text-align:center;">Polymorphism in OOP 🎭</h1>
+        <h1 style="text-align:center;">Polymorphism in OOP</h1>
 
-        <p>
+        <p id="what-is-polymorphism">
             Polymorphism allows objects to respond to the same method name in different ways.
             The word comes from Greek:
         </p>
@@ -86,13 +89,10 @@
         </p>
 
         <div class="diagram">
-            Same Command → Different Output
-            (Depends on the object)
+            Same Command → Different Output (Depends on the object)
         </div>
 
-        <hr><br>
-
-        <h2>Why do we need polymorphism?</h2>
+        <h2 id="why-needed">Why do we need polymorphism?</h2>
 
         <p>
             Without polymorphism, code becomes repetitive and tied to specific classes.
@@ -106,9 +106,7 @@
             <li>True object-oriented behavior</li>
         </ul>
 
-        <hr><br>
-
-        <h2>Runtime Polymorphism (Method Overriding)</h2>
+        <h2 id="method-overriding">Runtime Polymorphism (Method Overriding)</h2>
 
         <p>
             The most common form of polymorphism in Python. The child class replaces a method from the parent class.
@@ -135,9 +133,7 @@
 
         <p><strong>Same method name → different result.</strong></p>
 
-        <hr><br>
-
-        <h2>Duck Typing (Python-Style Polymorphism)</h2>
+        <h2 id="duck-typing">Duck Typing (Python-Style Polymorphism)</h2>
 
         <p>
             Python doesn’t check the type.
@@ -168,13 +164,9 @@
             Works even without inheritance → because Python focuses on behavior, not type.
         </p>
 
-        <hr><br>
+        <h2 id="operator-polymorphism">Operator Polymorphism</h2>
 
-        <h2>Operator Polymorphism</h2>
-
-        <p>
-            Operators behave differently based on data type.
-        </p>
+        <p>Operators behave differently based on data type.</p>
 
         <div class="example-box">
             print(5 + 7)              # numbers → addition<br>
@@ -182,13 +174,9 @@
             print([1,2] + [3,4])      # lists → merge
         </div>
 
-        <hr><br>
+        <h2 id="function-polymorphism">Function Polymorphism</h2>
 
-        <h2>Function Polymorphism</h2>
-
-        <p>
-            Some built-in functions adapt automatically depending on the object.
-        </p>
+        <p>Some built-in functions adapt automatically depending on the object.</p>
 
         <div class="example-box">
             print(len("Python"))<br>
@@ -196,9 +184,7 @@
             print(len({10,20,30}))
         </div>
 
-        <hr><br>
-
-        <h2>Comparison of Polymorphism Types</h2>
+        <h2 id="comparison">Comparison of Polymorphism Types</h2>
 
         <table class="keyword-table">
             <thead>
@@ -231,9 +217,7 @@
             </tbody>
         </table>
 
-        <hr><br>
-
-        <h2>Why Polymorphism Matters</h2>
+        <h2 id="why-matters">Why Polymorphism Matters</h2>
 
         <ul style="padding-left:5%;">
             <li>Supports abstraction</li>
@@ -246,8 +230,6 @@
             Polymorphism = Reusable + Flexible + Professional Code
         </div>
 
-        <hr><br>
-
         <div class="lesson-nav">
             <a href="inheritance.html" class="prev-btn">◀ Previous Lesson</a>
             <a class="prev-btn"><img src="../../img/correct%20icon.png" height="25"> Complete</a>
@@ -259,12 +241,14 @@
     <div class="navigate">
         <h3>Lesson Content</h3>
         <ul class="listNav">
-            <li>What is polymorphism?</li>
-            <li>Why we use it</li>
-            <li>Method overriding</li>
-            <li>Duck typing</li>
-            <li>Operator polymorphism</li>
-            <li>Summary</li>
+            <li><a href="#what-is-polymorphism">What is polymorphism?</a></li>
+            <li><a href="#why-needed">Why we use it</a></li>
+            <li><a href="#method-overriding">Method overriding</a></li>
+            <li><a href="#duck-typing">Duck typing</a></li>
+            <li><a href="#operator-polymorphism">Operator polymorphism</a></li>
+            <li><a href="#function-polymorphism">Function polymorphism</a></li>
+            <li><a href="#comparison">Comparison</a></li>
+            <li><a href="#why-matters">Why it matters</a></li>
         </ul>
     </div>
 </div>

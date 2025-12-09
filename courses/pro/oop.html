@@ -62,7 +62,7 @@
 <div class="block">
     <div class="content">
 
-        <h1 style="text-align:center;">Object-Oriented Programming 💡</h1>
+        <h1 id="intro" style="text-align:center;">Object-Oriented Programming</h1>
 
         <p>
             OOP is a way of writing code that treats everything like an object: something that has
@@ -74,15 +74,13 @@
         </p>
 
         <div class="diagram">
-            📦 Object = Data + Actions
+            Object = Data + Actions
             <br><br>
             <strong>Example:</strong>
-            🐶 Dog → (name, age, breed) + (bark(), sit(), eat())
+            Dog → (name, age, breed) + (bark(), sit(), eat())
         </div>
 
-        <hr><br>
-
-        <h2>Why OOP?</h2>
+        <h2 id="why">Why OOP?</h2>
         <ul style="padding-left:5%;">
             <li>Your program becomes easier to understand</li>
             <li>Less repeated code (reuse behavior)</li>
@@ -90,13 +88,9 @@
             <li>Matches how humans think: objects and actions</li>
         </ul>
 
-        <hr><br>
+        <h2 id="core">Core OOP Concepts</h2>
 
-        <h2>Core OOP Concepts</h2>
-
-        ---
-
-        <h3>1️⃣ Class</h3>
+        <h3 id="class">1. Class</h3>
         <p>A <strong>class</strong> is the blueprint. Nothing exists yet, it’s just a template.</p>
 
         <div class="example-box">
@@ -106,9 +100,7 @@
             &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;print("Woof!")
         </div>
 
-        ---
-
-        <h3>2️⃣ Object (Instance)</h3>
+        <h3 id="object">2. Object (Instance)</h3>
         <p>An <strong>object</strong> is created from a class. Think: class = recipe, object = the actual cake.</p>
 
         <div class="example-box">
@@ -117,28 +109,22 @@
             my_dog.bark()
         </div>
 
-        ---
-
-        <h3>3️⃣ Attributes</h3>
+        <h3 id="attributes">3. Attributes</h3>
         <p>These are variables stored inside an object. They describe the object.</p>
 
         <div class="diagram">
-            📌 Dog.name = "Bingo"<br>
-            📌 Dog.age = 2
+            Dog.name = "Bingo"<br>
+            Dog.age = 2
         </div>
 
-        ---
-
-        <h3>4️⃣ Methods</h3>
+        <h3 id="methods">4. Methods</h3>
         <p>Functions inside the class. They define what the object can do.</p>
 
         <div class="diagram">
-            🐶 Dog.bark() → "Woof!"
+            Dog.bark() → "Woof!"
         </div>
 
-        ---
-
-        <h3>5️⃣ Constructor (__init__)</h3>
+        <h3 id="constructor">5. Constructor (__init__)</h3>
         <p>This method runs automatically when you create an object.</p>
 
         <div class="example-box">
@@ -149,18 +135,14 @@
             dog1 = Dog("Rocky", 3)
         </div>
 
-        ---
-
-        <h3>6️⃣ Encapsulation</h3>
+        <h3 id="encapsulation">6. Encapsulation</h3>
         <p>Hide data and protect it using getters/setters.</p>
 
         <div class="diagram">
-            🔒 Private data → not changed by accident
+            Private data → not changed by accident
         </div>
 
-        ---
-
-        <h3>7️⃣ Inheritance</h3>
+        <h3 id="inheritance">7. Inheritance</h3>
         <p>A class can extend another class and reuse its code.</p>
 
         <div class="example-box">
@@ -172,9 +154,7 @@
 
         Dog now has <code>eat()</code> even without writing it again.
 
-        ---
-
-        <h3>8️⃣ Polymorphism</h3>
+        <h3 id="polymorphism">8. Polymorphism</h3>
         <p>Same method name, but different behavior depending on the object.</p>
 
         <div class="example-box">
@@ -183,19 +163,15 @@
             for animal in [Cat(), Dog()]: animal.sound()
         </div>
 
-        ---
-
-        <h3>9️⃣ Abstraction</h3>
+        <h3 id="abstraction">9. Abstraction</h3>
         <p>Show only what matters, hide the complexity.</p>
 
         <div class="diagram">
-            🚗 "Start Engine" button
+            "Start Engine" button
             No one cares how spark plugs and fuel injection work.
         </div>
 
-        <hr><br>
-
-        <h2>Summary Table</h2>
+        <h2 id="summary">Summary Table</h2>
 
         <table class="keyword-table">
             <thead>
@@ -214,10 +190,7 @@
             </tbody>
         </table>
 
-        <br><hr>
-
         <div class="lesson-nav">
-
             <a class="prev-btn"><img src="../../img/correct%20icon.png" height="25"> Complete</a>
             <a href="oop_constructors.html" class="next-btn">Next ▶</a>
         </div>
@@ -227,9 +200,10 @@
     <div class="navigate">
         <h3>Lesson Content</h3>
         <ul class="listNav">
-            <li><a href="#bubble">What is OOP?</a></li>
+            <li><a href="#intro">What is OOP?</a></li>
             <li><a href="#class">Classes</a></li>
             <li><a href="#object">Objects</a></li>
+            <li><a href="#summary">Summary</a></li>
         </ul>
     </div>
 
