@@ -22,7 +22,7 @@ if ($_SERVER["REQUEST_METHOD"] == "POST") {
             $_SESSION['user_id'] = $id;
             $_SESSION['name'] = $name;
 
-            header("Location: pricing.html");
+            header("Location: /web-fall-project/pricing/pricing.html");
             exit;
         } else {
             echo "Wrong password.";
