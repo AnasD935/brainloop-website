@@ -27,7 +27,8 @@ if ($_SERVER['REQUEST_METHOD'] == 'POST') {
     $stmt->bind_param("sss", $name, $email, $password);
 
     if ($stmt->execute()) {
-        echo "Account created successfully. <a href='signUp.html'>Login</a>";
+        header("Location: wellcome.php?signup=success");
+        exit();
     } else {
         echo "Error: " . $stmt->error;
     }
