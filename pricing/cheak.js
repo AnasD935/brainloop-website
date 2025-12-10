@@ -27,7 +27,7 @@ const form = document.getElementById("paymentForm");
 const error = document.getElementById("error");
 const success = document.getElementById("success");
 
-// Card format
+// Card number formatting
 cardInput.addEventListener("input", e => {
     let val = e.target.value.replace(/\D/g, "");
     val = val.match(/.{1,4}/g)?.join(" ") || "";
@@ -35,12 +35,12 @@ cardInput.addEventListener("input", e => {
     cardNumDisplay.innerText = val || "#### #### #### ####";
 });
 
-// Name
+// Name visual update
 nameInput.addEventListener("input", e => {
     nameDisplay.innerText = e.target.value || "FULL NAME";
 });
 
-// Exp
+// Expiration formatting
 expInput.addEventListener("input", e => {
     let v = e.target.value.replace(/\D/g, "");
     if (v.length >= 3) v = v.slice(0,2) + "/" + v.slice(2,4);
@@ -48,14 +48,14 @@ expInput.addEventListener("input", e => {
     expDisplay.innerText = v || "MM/YY";
 });
 
-// CVV show back
+// CVV flip animation
 cvvInput.addEventListener("focus", () => card.classList.add("active"));
 cvvInput.addEventListener("blur", () => card.classList.remove("active"));
 cvvInput.addEventListener("input", e => {
     cvvBox.innerText = e.target.value || "***";
 });
 
-// Luhn
+/* ----------------- LUHN CHECK ----------------- */
 function isValidCard(num) {
     num = num.replace(/\s/g, "");
     let sum = 0;
@@ -72,7 +72,7 @@ function isValidCard(num) {
     return sum % 10 === 0;
 }
 
-/* ----------------- FORM VALIDATION ----------------- */
+/* ----------------- FORM VALIDATION + SUBMIT ----------------- */
 form.addEventListener("submit", e => {
     e.preventDefault();
     error.innerText = "";
@@ -83,14 +83,14 @@ form.addEventListener("submit", e => {
     const exp = expInput.value.trim();
     const cvv = cvvInput.value.trim();
 
+    // Validation
     if (name.length < 3) {
         error.innerText = "Invalid name.";
         return;
     }
 
-    // Visa only example
-    let clean = cardNumber.replace(/\s/g,"");
-    if (!clean.startsWith("4") || clean.length !== 16) {
+    const cleanCard = cardNumber.replace(/\s/g,"");
+    if (!cleanCard.startsWith("4") || cleanCard.length !== 16) {
         error.innerText = "Only Visa accepted.";
         return;
     }
@@ -106,14 +106,15 @@ form.addEventListener("submit", e => {
     }
 
     const [m, y] = exp.split("/");
+    const now = new Date();
+    const cm = now.getMonth() + 1;
+    const cy = now.getFullYear() % 100;
+
     if (+m < 1 || +m > 12) {
         error.innerText = "Invalid month.";
         return;
     }
 
-    const now = new Date();
-    const cm = now.getMonth() + 1;
-    const cy = now.getFullYear() % 100;
     if (+y < cy || (+y === cy && +m < cm)) {
         error.innerText = "Card expired.";
         return;
@@ -124,24 +125,27 @@ form.addEventListener("submit", e => {
         return;
     }
 
-    /* ---------- SUCCESS ---------- */
-    success.innerText = `Payment ${amount}$ Accepted ✔️`;
-    const card_last4 = cardNumber.slice(-4);
-    success.innerText = `Payment ${amount}$ Accepted ✔️`;
+    /* ---------- SUCCESS: show message, send email, then SUBMIT ---------- */
+    success.innerText = `Payment of $${amount} accepted ✔️`;
 
+    const last4 = cleanCard.slice(-4);
+
+    // Send invoice email
     emailjs.send("service_joeltjp", "template_1bw4w7b", {
         email: "saeedenab87@gmail.com",
         from_name: "BrainLoop",
         billing_type: "Visa",
         plan_price: amount,
         invoice_amount: amount,
-        card_last4: card_last4
-    })
-        .then(() => {
-            console.log("Invoice email sent successfully ✔️");
-        })
-        .catch(err => {
-            console.error("Email send failed:", err);
-        });
+        card_last4: last4
+    }).then(() => {
+        console.log("Invoice sent ✔️");
+    }).catch(err => {
+        console.error("Email failed:", err);
+    });
 
+    // Submit form to PHP after a small delay
+    setTimeout(() => {
+        form.submit();
+    }, 800);
 });
