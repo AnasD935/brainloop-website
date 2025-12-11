@@ -7,9 +7,8 @@ if (!isset($_SESSION['user_id'])) {
     exit();
 }
 
-
 // Get plan + amount from URL
-$plan   = $_GET['plan']  ?? null;
+$plan   = $_GET['plan']   ?? null;
 $amount = $_GET['amount'] ?? null;
 
 if (!$plan || !$amount) {
@@ -23,20 +22,56 @@ if (!$plan || !$amount) {
     <title>Payment Card Form</title>
     <link rel="stylesheet" href="visa.css">
 </head>
+
 <body>
 
 <div class="layout">
 
-    <h3>Chosen Plan: <?php echo htmlspecialchars(strtoupper($plan)); ?></h3>
-    <h2>Amount: $<?php echo htmlspecialchars($amount); ?></h2>
+    <!-- CREDIT CARD PREVIEW -->
+    <div class="left">
+   
+        <div class="billing-header">
+    <div>
+        <div class="bh-label">PLAN</div>
+        <div class="bh-value"><?php echo strtoupper($plan); ?></div>
+    </div>
 
+    <div>
+        <div class="bh-label">AMOUNT</div>
+        <div class="bh-value">$<?php echo $amount; ?></div>
+    </div>
+</div>
+        
+        <div class="credit-card">
+            <div class="front card-face">
+                <div class="chip"></div>
+                <div class="card-number-display">#### #### #### ####</div>
+
+                <div class="card-holder">
+                    <label>Card Holder</label>
+                    <div class="card-holder-name">FULL NAME</div>
+                </div>
+
+                <div class="card-exp">
+                    <label>Expires</label>
+                    <div class="exp-date">MM/YY</div>
+                </div>
+            </div>
+
+            <div class="back card-face">
+                <div class="stripe"></div>
+                <div class="cvv-box">***</div>
+            </div>
+        </div>
+    </div>
+
+    <!-- PAYMENT FORM -->
     <form id="paymentForm" action="/web-fall-project/pricing/pricing.php" method="post">
-        <!-- send plan & amount to PHP -->
 
+        <!-- Hidden to send values -->
         <input type="hidden" name="plan" value="<?php echo htmlspecialchars($plan); ?>">
         <input type="hidden" name="amount" value="<?php echo htmlspecialchars($amount); ?>">
 
-        <!-- give fields NAMES so PHP can see them if needed -->
         <label>Name on Card</label>
         <input type="text" id="name" name="card_name" placeholder="John Doe" required>
 
@@ -57,6 +92,13 @@ if (!$plan || !$amount) {
 
 </div>
 
+
+
+<!-- EMAIL JS FIXED COMMENT -->
+<!-- <script src="https://cdn.jsdelivr.net/npm/emailjs-com@3/dist/email.min.js"></script> -->
+<script>
+    emailjs.init("uPAaZaPgRMm3c5amk");
+</script>
+<script src="cheak.js"></script>
 </body>
 </html>
-

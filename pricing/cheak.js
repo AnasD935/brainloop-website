@@ -1,16 +1,3 @@
-/* ----------------- GET PLAN + AMOUNT ----------------- */
-const params = new URLSearchParams(window.location.search);
-const plan = params.get("plan");
-const amount = params.get("amount");
-
-/* If user came empty page or manipulated URL */
-if (!plan || !amount || isNaN(amount)) {
-    document.getElementById("selected-plan").innerText = "⚠️ No plan selected";
-    document.getElementById("selected-amount").innerText = "";
-} else {
-    document.getElementById("selected-plan").innerText = "Chosen Plan: " + plan.toUpperCase();
-    document.getElementById("selected-amount").innerText = "Amount: $" + amount;
-}
 
 /* ----------------- CREDIT CARD UI ----------------- */
 const card = document.querySelector(".credit-card");
