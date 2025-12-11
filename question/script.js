@@ -1,25 +1,18 @@
-
 document.addEventListener('DOMContentLoaded', () => {
     const quizTextElement = document.querySelector('.quiz_text');
     const answersListElement = document.querySelector('.answers-list');
     const checkAnswerButton = document.querySelector('.correct_answer');
 
-    /**
-     * Renders the question and answers on the page.
-     */
     function renderQuiz() {
         if (!quizData || !quizData.question_text) {
             quizTextElement.textContent = "Error loading quiz data.";
             return;
         }
 
-        // 1. Set the Question Text
         quizTextElement.textContent = quizData.question_text;
-
-        // 2. Clear existing answers
         answersListElement.innerHTML = '';
 
-        // 3. Generate Answer List Items
+        // Generate Answer List Items
         quizData.answers.forEach((answer, index) => {
             const li = document.createElement('li');
             const radioId = `a_${index + 1}`;
@@ -35,16 +28,13 @@ document.addEventListener('DOMContentLoaded', () => {
         });
     }
 
-    /**
-     * Handles the click event for checking the answer.
-     */
     function handleCheckAnswer() {
         console.log('handleCheckAnswer called');
-         selectedRadio = document.querySelector('input[name="selection"]:checked');
-         form = document.getElementById('quizForm');
-         questionIdInput = document.getElementById('questionIdInput');
-         selectedAnswerInput = document.getElementById('selectedAnswerInput');
-         isCorrectInput = document.getElementById('isCorrectInput');
+        const selectedRadio = document.querySelector('input[name="selection"]:checked');
+        const form = document.getElementById('quizForm');
+        const questionIdInput = document.getElementById('questionIdInput');
+        const selectedAnswerInput = document.getElementById('selectedAnswerInput');
+        const isCorrectInput = document.getElementById('isCorrectInput');
 
         // If no answer is selected, alert the user
         if (!selectedRadio) {
@@ -54,12 +44,12 @@ document.addEventListener('DOMContentLoaded', () => {
 
         try {
             // Get the selected answer index and its data
-             selectedIndex = Array.from(document.querySelectorAll('input[name="selection"]')).indexOf(selectedRadio);
+            const selectedIndex = Array.from(document.querySelectorAll('input[name="selection"]')).indexOf(selectedRadio);
             console.log('Selected index:', selectedIndex);
             console.log('quizData.answers:', quizData.answers);
-            
-             selectedAnswer = quizData.answers[selectedIndex];
-             isCorrect = selectedAnswer.is_correct;
+
+            const selectedAnswer = quizData.answers[selectedIndex];
+            const isCorrect = selectedAnswer.is_correct;
 
             // Debug: Log the data being sent
             console.log('Question ID:', quizData.id);
@@ -81,13 +71,6 @@ document.addEventListener('DOMContentLoaded', () => {
             questionIdInput.value = quizData.id;
             selectedAnswerInput.value = selectedAnswer.id;
             isCorrectInput.value = isCorrect ? '1' : '0';
-            
-            // Debug: Verify form values before submission
-            console.log('Form values before submission:', {
-                question_id: questionIdInput.value,
-                selected_answer_id: selectedAnswerInput.value,
-                is_correct: isCorrectInput.value
-            });
 
             // Show feedback to user
             if (isCorrect) {
@@ -117,18 +100,17 @@ document.addEventListener('DOMContentLoaded', () => {
 
             // Update button text
             checkAnswerButton.textContent = isCorrect ? 'CORRECT!' : 'INCORRECT!';
-            
-            // Submit the form immediately (removed the timeout to prevent issues)
+
+            // Submit the form
             form.submit();
-            
+
         } catch (error) {
             console.error('Error in handleCheckAnswer:', error);
             alert('An error occurred while processing your answer. Please try again.');
         }
-        
-        return false; // Prevent default form submission
-    }
 
+        return false;
+    }
 
     // --- Initialization ---
     renderQuiz();

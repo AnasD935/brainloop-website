@@ -23,7 +23,7 @@ const nameInput = document.getElementById("name");
 const cardInput = document.getElementById("cardnumber");
 const expInput = document.getElementById("exp");
 const cvvInput = document.getElementById("cvv");
-const form = document.getElementById("paymentForm");
+let form = document.getElementById("paymentForm");
 const error = document.getElementById("error");
 const success = document.getElementById("success");
 

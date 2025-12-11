@@ -5,6 +5,11 @@ ini_set('display_errors', 1);
 require __DIR__ . '/../signUp/db.php';
 session_start();
 
+// Initialize session variables if they don't exist
+if (!isset($_SESSION['questions_answered'])) {
+    $_SESSION['questions_answered'] = 0;
+}
+
 $logFile = __DIR__ . '/debug.log';
 
 function logError($msg) {
@@ -114,8 +119,16 @@ try {
     $_SESSION['answer_message'] = $isCorrect ? "correct" : "incorrect";
     logError("Successfully processed updates for user $userId");
 
-    header("Location: quitons.php");
-    exit;
+    // Increment the question counter
+    $_SESSION['questions_answered']++;
+    
+    // Redirect to next question or results
+    if ($_SESSION['questions_answered'] >= 10) {
+        header('Location: results.php');
+    } else {
+        header('Location: quitons.php');
+    }
+    exit();
 
 } catch (Exception $e) {
     $error = "Error: " . $e->getMessage();
