@@ -1,0 +1,1263 @@
+[04:12:29] ---- New Request Received ----
+[04:12:29] Using user_id = 3
+[04:12:29] SQL: 
+    SELECT 
+        syntax_fundamentals,
+        control_flow_logic,
+        data_structures,
+        oop_design,
+        algorithms_complexity,
+        debugging_problem_solving
+    FROM user_skills
+    WHERE user_id = 3
+
+[04:12:32] ---- New Request Received ----
+[04:12:32] Using user_id = 3
+[04:12:32] SQL: 
+    SELECT 
+        syntax_fundamentals,
+        control_flow_logic,
+        data_structures,
+        oop_design,
+        algorithms_complexity,
+        debugging_problem_solving
+    FROM user_skills
+    WHERE user_id = 3
+
+[04:12:34] ---- New Request Received ----
+[04:12:34] Using user_id = 3
+[04:12:34] SQL: 
+    SELECT 
+        syntax_fundamentals,
+        control_flow_logic,
+        data_structures,
+        oop_design,
+        algorithms_complexity,
+        debugging_problem_solving
+    FROM user_skills
+    WHERE user_id = 3
+
+[04:13:05] ---- New Request Received ----
+[04:13:05] Using user_id = 3
+[04:13:05] SQL: 
+    SELECT 
+        syntax_fundamentals,
+        control_flow_logic,
+        data_structures,
+        oop_design,
+        algorithms_complexity,
+        debugging_problem_solving
+    FROM user_skills
+    WHERE user_id = 3
+
+[04:13:35] ---- New Request Received ----
+[04:13:35] Using user_id = 3
+[04:13:35] SQL: 
+    SELECT 
+        syntax_fundamentals,
+        control_flow_logic,
+        data_structures,
+        oop_design,
+        algorithms_complexity,
+        debugging_problem_solving
+    FROM user_skills
+    WHERE user_id = 3
+
+[04:14:05] ---- New Request Received ----
+[04:14:05] Using user_id = 3
+[04:14:05] SQL: 
+    SELECT 
+        syntax_fundamentals,
+        control_flow_logic,
+        data_structures,
+        oop_design,
+        algorithms_complexity,
+        debugging_problem_solving
+    FROM user_skills
+    WHERE user_id = 3
+
+[04:14:35] ---- New Request Received ----
+[04:14:35] Using user_id = 3
+[04:14:35] SQL: 
+    SELECT 
+        syntax_fundamentals,
+        control_flow_logic,
+        data_structures,
+        oop_design,
+        algorithms_complexity,
+        debugging_problem_solving
+    FROM user_skills
+    WHERE user_id = 3
+
+[04:15:05] ---- New Request Received ----
+[04:15:05] Using user_id = 3
+[04:15:05] SQL: 
+    SELECT 
+        syntax_fundamentals,
+        control_flow_logic,
+        data_structures,
+        oop_design,
+        algorithms_complexity,
+        debugging_problem_solving
+    FROM user_skills
+    WHERE user_id = 3
+
+[04:15:35] ---- New Request Received ----
+[04:15:35] Using user_id = 3
+[04:15:35] SQL: 
+    SELECT 
+        syntax_fundamentals,
+        control_flow_logic,
+        data_structures,
+        oop_design,
+        algorithms_complexity,
+        debugging_problem_solving
+    FROM user_skills
+    WHERE user_id = 3
+
+[04:16:01] ===== New Request =====
+[04:16:01] Using user_id: 1
+[04:16:01] ===== New Request =====
+[04:16:01] Using user_id: 1
+[04:16:02] ===== New Request =====
+[04:16:02] Using user_id: 1
+[04:16:02] ===== New Request =====
+[04:16:02] Using user_id: 1
+[04:16:02] ===== New Request =====
+[04:16:02] Using user_id: 1
+[04:16:02] ===== New Request =====
+[04:16:02] Using user_id: 1
+[04:16:22] ===== New Request =====
+[04:16:22] Using user_id: 1
+[04:16:53] ===== New Request =====
+[04:16:53] Using user_id: 1
+[04:17:23] ===== New Request =====
+[04:17:23] Using user_id: 1
+[04:17:33] ===== New Request =====
+[04:17:33] Using user_id: 3
+[04:18:04] ===== New Request =====
+[04:18:04] Using user_id: 
+[04:18:12] ===== New Request =====
+[04:18:12] Using FIXED user_id = 3
+[04:18:12] SQL = SELECT * FROM user_skills WHERE user_id = 3
+[04:18:13] ===== New Request =====
+[04:18:13] Using FIXED user_id = 3
+[04:18:13] SQL = SELECT * FROM user_skills WHERE user_id = 3
+[04:18:44] ===== New Request =====
+[04:18:44] Using FIXED user_id = 3
+[04:18:44] SQL = SELECT * FROM user_skills WHERE user_id = 3
+[04:18:56] ===== New Request =====
+[04:18:56] Using FIXED user_id = 3
+[04:18:56] SQL = SELECT * FROM user_skills WHERE user_id = 3
+[04:18:57] ===== New Request =====
+[04:18:57] Using FIXED user_id = 3
+[04:18:57] SQL = SELECT * FROM user_skills WHERE user_id = 3
+[04:18:59] ===== New Request =====
+[04:18:59] Using FIXED user_id = 3
+[04:18:59] SQL = SELECT * FROM user_skills WHERE user_id = 3
+[04:18:59] ===== New Request =====
+[04:18:59] Using FIXED user_id = 3
+[04:18:59] SQL = SELECT * FROM user_skills WHERE user_id = 3
+[04:18:59] ===== New Request =====
+[04:18:59] Using FIXED user_id = 3
+[04:18:59] SQL = SELECT * FROM user_skills WHERE user_id = 3
+[04:18:59] ===== New Request =====
+[04:18:59] Using FIXED user_id = 3
+[04:18:59] SQL = SELECT * FROM user_skills WHERE user_id = 3
+[04:18:59] ===== New Request =====
+[04:18:59] Using FIXED user_id = 3
+[04:18:59] SQL = SELECT * FROM user_skills WHERE user_id = 3
+[04:19:00] ===== New Request =====
+[04:19:00] Using FIXED user_id = 3
+[04:19:00] SQL = SELECT * FROM user_skills WHERE user_id = 3
+[04:19:00] ===== New Request =====
+[04:19:00] Using FIXED user_id = 3
+[04:19:00] SQL = SELECT * FROM user_skills WHERE user_id = 3
+[04:19:00] ===== New Request =====
+[04:19:00] Using FIXED user_id = 3
+[04:19:00] SQL = SELECT * FROM user_skills WHERE user_id = 3
+[04:19:00] ===== New Request =====
+[04:19:00] Using FIXED user_id = 3
+[04:19:00] SQL = SELECT * FROM user_skills WHERE user_id = 3
+[04:19:01] ===== New Request =====
+[04:19:01] Using FIXED user_id = 3
+[04:19:01] SQL = SELECT * FROM user_skills WHERE user_id = 3
+[04:19:01] ===== New Request =====
+[04:19:01] Using FIXED user_id = 3
+[04:19:01] SQL = SELECT * FROM user_skills WHERE user_id = 3
+[04:19:01] ===== New Request =====
+[04:19:01] Using FIXED user_id = 3
+[04:19:01] SQL = SELECT * FROM user_skills WHERE user_id = 3
+[04:19:06] ===== New Request =====
+[04:19:06] Using FIXED user_id = 3
+[04:19:06] SQL = SELECT * FROM user_skills WHERE user_id = 3
+[04:19:08] ===== New Request =====
+[04:19:08] Using FIXED user_id = 3
+[04:19:08] SQL = SELECT * FROM user_skills WHERE user_id = 3
+[04:19:10] ===== New Request =====
+[04:19:10] Using FIXED user_id = 3
+[04:19:10] SQL = SELECT * FROM user_skills WHERE user_id = 3
+[04:19:12] ===== New Request =====
+[04:19:12] Using FIXED user_id = 3
+[04:19:12] SQL = SELECT * FROM user_skills WHERE user_id = 3
+[04:19:14] ===== New Request =====
+[04:19:14] Using FIXED user_id = 3
+[04:19:14] SQL = SELECT * FROM user_skills WHERE user_id = 3
+[04:19:45] ===== New Request =====
+[04:19:45] Using FIXED user_id = 3
+[04:19:45] SQL = SELECT * FROM user_skills WHERE user_id = 3
+[04:20:15] ===== New Request =====
+[04:20:15] Using FIXED user_id = 3
+[04:20:17] ===== New Request =====
+[04:20:17] Using FIXED user_id = 3
+[04:20:48] ===== New Request =====
+[04:20:48] Using FIXED user_id = 3
+[04:21:15] ===== New Request =====
+[04:21:15] Using FIXED user_id = 3
+[04:21:46] ===== New Request =====
+[04:21:46] Using FIXED user_id = 3
+[04:22:09] ===== New Request =====
+[04:22:09] Using FIXED user_id = 3
+[04:22:09] Total rows in user_skills = 2
+[04:22:09] ROW: {"user_id":"3","syntax_fundamentals":"17","control_flow_logic":"24","data_structures":"65","oop_design":"23","algorithms_complexity":"99","debugging_problem_solving":"32"}
+[04:22:09] ROW: {"user_id":"6","syntax_fundamentals":"0","control_flow_logic":"0","data_structures":"0","oop_design":"0","algorithms_complexity":"0","debugging_problem_solving":"4"}
+[04:22:09] SQL = SELECT * FROM user_matrix WHERE user_id = 3
+[04:22:09] Rows for user_id=3: 1
+[04:22:09] Fetched exact row: {"user_id":"3","syntax_fundamentals":"17","control_flow_logic":"24","data_structures":"65","oop_design":"23","algorithms_complexity":"99","debugging_problem_solving":"32"}
+[04:22:09] Final response: {"syntax_fundamentals":17,"control_flow_logic":24,"data_structures":65,"oop_design":23,"algorithms_complexity":99,"debugging_problem_solving":32}
+[04:22:09] ===== END =====
+
+[04:22:17] ===== New Request =====
+[04:22:17] Using FIXED user_id = 3
+[04:22:17] Total rows in user_skills = 2
+[04:22:17] ROW: {"user_id":"3","syntax_fundamentals":"17","control_flow_logic":"24","data_structures":"65","oop_design":"23","algorithms_complexity":"99","debugging_problem_solving":"32"}
+[04:22:17] ROW: {"user_id":"6","syntax_fundamentals":"0","control_flow_logic":"0","data_structures":"0","oop_design":"0","algorithms_complexity":"0","debugging_problem_solving":"4"}
+[04:22:17] SQL = SELECT * FROM user_matrix WHERE user_id = 3
+[04:22:17] Rows for user_id=3: 1
+[04:22:17] Fetched exact row: {"user_id":"3","syntax_fundamentals":"17","control_flow_logic":"24","data_structures":"65","oop_design":"23","algorithms_complexity":"99","debugging_problem_solving":"32"}
+[04:22:17] Final response: {"syntax_fundamentals":17,"control_flow_logic":24,"data_structures":65,"oop_design":23,"algorithms_complexity":99,"debugging_problem_solving":32}
+[04:22:17] ===== END =====
+
+[04:22:23] ===== New Request =====
+[04:22:23] Using FIXED user_id = 3
+[04:22:23] Total rows in user_skills = 2
+[04:22:23] ROW: {"user_id":"3","syntax_fundamentals":"17","control_flow_logic":"24","data_structures":"65","oop_design":"23","algorithms_complexity":"99","debugging_problem_solving":"32"}
+[04:22:23] ROW: {"user_id":"6","syntax_fundamentals":"0","control_flow_logic":"0","data_structures":"0","oop_design":"0","algorithms_complexity":"0","debugging_problem_solving":"4"}
+[04:22:23] SQL = SELECT * FROM user_matrix WHERE user_id = 3
+[04:22:23] Rows for user_id=3: 1
+[04:22:23] Fetched exact row: {"user_id":"3","syntax_fundamentals":"17","control_flow_logic":"24","data_structures":"65","oop_design":"23","algorithms_complexity":"99","debugging_problem_solving":"32"}
+[04:22:23] Final response: {"syntax_fundamentals":17,"control_flow_logic":24,"data_structures":65,"oop_design":23,"algorithms_complexity":99,"debugging_problem_solving":32}
+[04:22:23] ===== END =====
+
+[04:22:54] ===== New Request =====
+[04:22:54] Using FIXED user_id = 3
+[04:22:54] Total rows in user_skills = 2
+[04:22:54] ROW: {"user_id":"3","syntax_fundamentals":"17","control_flow_logic":"24","data_structures":"65","oop_design":"23","algorithms_complexity":"99","debugging_problem_solving":"32"}
+[04:22:54] ROW: {"user_id":"6","syntax_fundamentals":"0","control_flow_logic":"0","data_structures":"0","oop_design":"0","algorithms_complexity":"0","debugging_problem_solving":"4"}
+[04:22:54] SQL = SELECT * FROM user_matrix WHERE user_id = 3
+[04:22:54] Rows for user_id=3: 1
+[04:22:54] Fetched exact row: {"user_id":"3","syntax_fundamentals":"17","control_flow_logic":"24","data_structures":"65","oop_design":"23","algorithms_complexity":"99","debugging_problem_solving":"32"}
+[04:22:54] Final response: {"syntax_fundamentals":17,"control_flow_logic":24,"data_structures":65,"oop_design":23,"algorithms_complexity":99,"debugging_problem_solving":32}
+[04:22:54] ===== END =====
+
+[04:22:57] ===== New Request =====
+[04:22:57] Using FIXED user_id = 3
+[04:22:57] Total rows in user_skills = 2
+[04:22:57] ROW: {"user_id":"3","syntax_fundamentals":"17","control_flow_logic":"24","data_structures":"65","oop_design":"23","algorithms_complexity":"99","debugging_problem_solving":"32"}
+[04:22:57] ROW: {"user_id":"6","syntax_fundamentals":"0","control_flow_logic":"0","data_structures":"0","oop_design":"0","algorithms_complexity":"0","debugging_problem_solving":"4"}
+[04:22:57] SQL = SELECT * FROM user_matrix WHERE user_id = 3
+[04:22:57] Rows for user_id=3: 1
+[04:22:57] Fetched exact row: {"user_id":"3","syntax_fundamentals":"17","control_flow_logic":"24","data_structures":"65","oop_design":"23","algorithms_complexity":"99","debugging_problem_solving":"32"}
+[04:22:57] Final response: {"syntax_fundamentals":17,"control_flow_logic":24,"data_structures":65,"oop_design":23,"algorithms_complexity":99,"debugging_problem_solving":32}
+[04:22:57] ===== END =====
+
+[04:23:02] ===== New Request =====
+[04:23:02] Using FIXED user_id = 3
+[04:23:02] Total rows in user_skills = 2
+[04:23:02] ROW: {"user_id":"3","syntax_fundamentals":"17","control_flow_logic":"24","data_structures":"65","oop_design":"23","algorithms_complexity":"99","debugging_problem_solving":"32"}
+[04:23:02] ROW: {"user_id":"6","syntax_fundamentals":"0","control_flow_logic":"0","data_structures":"0","oop_design":"0","algorithms_complexity":"0","debugging_problem_solving":"4"}
+[04:23:02] SQL = SELECT * FROM user_matrix WHERE user_id = 3
+[04:23:02] Rows for user_id=3: 1
+[04:23:02] Fetched exact row: {"user_id":"3","syntax_fundamentals":"17","control_flow_logic":"24","data_structures":"65","oop_design":"23","algorithms_complexity":"99","debugging_problem_solving":"32"}
+[04:23:02] Final response: {"syntax_fundamentals":17,"control_flow_logic":24,"data_structures":65,"oop_design":23,"algorithms_complexity":99,"debugging_problem_solving":32}
+[04:23:02] ===== END =====
+
+[04:24:48] ===== New Request =====
+[04:24:48] Using FIXED user_id = 6
+[04:24:48] Total rows in user_skills = 2
+[04:24:48] ROW: {"user_id":"3","syntax_fundamentals":"17","control_flow_logic":"24","data_structures":"65","oop_design":"23","algorithms_complexity":"99","debugging_problem_solving":"32"}
+[04:24:48] ROW: {"user_id":"6","syntax_fundamentals":"0","control_flow_logic":"0","data_structures":"0","oop_design":"0","algorithms_complexity":"0","debugging_problem_solving":"4"}
+[04:24:48] SQL = SELECT * FROM user_matrix WHERE user_id = 6
+[04:24:48] Rows for user_id=3: 1
+[04:24:48] Fetched exact row: {"user_id":"6","syntax_fundamentals":"0","control_flow_logic":"0","data_structures":"0","oop_design":"0","algorithms_complexity":"0","debugging_problem_solving":"4"}
+[04:24:48] Final response: {"syntax_fundamentals":0,"control_flow_logic":0,"data_structures":0,"oop_design":0,"algorithms_complexity":0,"debugging_problem_solving":4}
+[04:24:48] ===== END =====
+
+[04:24:50] ===== New Request =====
+[04:24:50] Using FIXED user_id = 6
+[04:24:50] Total rows in user_skills = 2
+[04:24:50] ROW: {"user_id":"3","syntax_fundamentals":"17","control_flow_logic":"24","data_structures":"65","oop_design":"23","algorithms_complexity":"99","debugging_problem_solving":"32"}
+[04:24:50] ROW: {"user_id":"6","syntax_fundamentals":"0","control_flow_logic":"0","data_structures":"0","oop_design":"0","algorithms_complexity":"0","debugging_problem_solving":"4"}
+[04:24:50] SQL = SELECT * FROM user_matrix WHERE user_id = 6
+[04:24:50] Rows for user_id=3: 1
+[04:24:50] Fetched exact row: {"user_id":"6","syntax_fundamentals":"0","control_flow_logic":"0","data_structures":"0","oop_design":"0","algorithms_complexity":"0","debugging_problem_solving":"4"}
+[04:24:50] Final response: {"syntax_fundamentals":0,"control_flow_logic":0,"data_structures":0,"oop_design":0,"algorithms_complexity":0,"debugging_problem_solving":4}
+[04:24:50] ===== END =====
+
+[04:24:52] ===== New Request =====
+[04:24:52] Using FIXED user_id = 6
+[04:24:52] Total rows in user_skills = 2
+[04:24:52] ROW: {"user_id":"3","syntax_fundamentals":"17","control_flow_logic":"24","data_structures":"65","oop_design":"23","algorithms_complexity":"99","debugging_problem_solving":"32"}
+[04:24:52] ROW: {"user_id":"6","syntax_fundamentals":"0","control_flow_logic":"0","data_structures":"0","oop_design":"0","algorithms_complexity":"0","debugging_problem_solving":"4"}
+[04:24:52] SQL = SELECT * FROM user_matrix WHERE user_id = 6
+[04:24:52] Rows for user_id=3: 1
+[04:24:52] Fetched exact row: {"user_id":"6","syntax_fundamentals":"0","control_flow_logic":"0","data_structures":"0","oop_design":"0","algorithms_complexity":"0","debugging_problem_solving":"4"}
+[04:24:52] Final response: {"syntax_fundamentals":0,"control_flow_logic":0,"data_structures":0,"oop_design":0,"algorithms_complexity":0,"debugging_problem_solving":4}
+[04:24:52] ===== END =====
+
+[04:25:23] ===== New Request =====
+[04:25:23] Using FIXED user_id = 6
+[04:25:23] Total rows in user_skills = 2
+[04:25:23] ROW: {"user_id":"3","syntax_fundamentals":"17","control_flow_logic":"24","data_structures":"65","oop_design":"23","algorithms_complexity":"99","debugging_problem_solving":"32"}
+[04:25:23] ROW: {"user_id":"6","syntax_fundamentals":"0","control_flow_logic":"6","data_structures":"5","oop_design":"3","algorithms_complexity":"0","debugging_problem_solving":"11"}
+[04:25:23] SQL = SELECT * FROM user_matrix WHERE user_id = 6
+[04:25:23] Rows for user_id=3: 1
+[04:25:23] Fetched exact row: {"user_id":"6","syntax_fundamentals":"0","control_flow_logic":"6","data_structures":"5","oop_design":"3","algorithms_complexity":"0","debugging_problem_solving":"11"}
+[04:25:23] Final response: {"syntax_fundamentals":0,"control_flow_logic":6,"data_structures":5,"oop_design":3,"algorithms_complexity":0,"debugging_problem_solving":11}
+[04:25:23] ===== END =====
+
+[04:25:34] ===== New Request =====
+[04:25:34] Using FIXED user_id = 6
+[04:25:34] Total rows in user_skills = 2
+[04:25:34] ROW: {"user_id":"3","syntax_fundamentals":"17","control_flow_logic":"24","data_structures":"65","oop_design":"23","algorithms_complexity":"99","debugging_problem_solving":"32"}
+[04:25:34] ROW: {"user_id":"6","syntax_fundamentals":"0","control_flow_logic":"6","data_structures":"2","oop_design":"3","algorithms_complexity":"0","debugging_problem_solving":"10"}
+[04:25:34] SQL = SELECT * FROM user_matrix WHERE user_id = 6
+[04:25:34] Rows for user_id=3: 1
+[04:25:34] Fetched exact row: {"user_id":"6","syntax_fundamentals":"0","control_flow_logic":"6","data_structures":"2","oop_design":"3","algorithms_complexity":"0","debugging_problem_solving":"10"}
+[04:25:34] Final response: {"syntax_fundamentals":0,"control_flow_logic":6,"data_structures":2,"oop_design":3,"algorithms_complexity":0,"debugging_problem_solving":10}
+[04:25:34] ===== END =====
+
+[04:25:39] ===== New Request =====
+[04:25:39] Using FIXED user_id = 6
+[04:25:39] Total rows in user_skills = 2
+[04:25:39] ROW: {"user_id":"3","syntax_fundamentals":"17","control_flow_logic":"24","data_structures":"65","oop_design":"23","algorithms_complexity":"99","debugging_problem_solving":"32"}
+[04:25:39] ROW: {"user_id":"6","syntax_fundamentals":"0","control_flow_logic":"6","data_structures":"2","oop_design":"6","algorithms_complexity":"0","debugging_problem_solving":"10"}
+[04:25:39] SQL = SELECT * FROM user_matrix WHERE user_id = 6
+[04:25:39] Rows for user_id=3: 1
+[04:25:39] Fetched exact row: {"user_id":"6","syntax_fundamentals":"0","control_flow_logic":"6","data_structures":"2","oop_design":"6","algorithms_complexity":"0","debugging_problem_solving":"10"}
+[04:25:39] Final response: {"syntax_fundamentals":0,"control_flow_logic":6,"data_structures":2,"oop_design":6,"algorithms_complexity":0,"debugging_problem_solving":10}
+[04:25:39] ===== END =====
+
+[04:25:40] ===== New Request =====
+[04:25:40] Using FIXED user_id = 6
+[04:25:40] Total rows in user_skills = 2
+[04:25:40] ROW: {"user_id":"3","syntax_fundamentals":"17","control_flow_logic":"24","data_structures":"65","oop_design":"23","algorithms_complexity":"99","debugging_problem_solving":"32"}
+[04:25:40] ROW: {"user_id":"6","syntax_fundamentals":"0","control_flow_logic":"6","data_structures":"2","oop_design":"6","algorithms_complexity":"0","debugging_problem_solving":"10"}
+[04:25:40] SQL = SELECT * FROM user_matrix WHERE user_id = 6
+[04:25:40] Rows for user_id=3: 1
+[04:25:40] Fetched exact row: {"user_id":"6","syntax_fundamentals":"0","control_flow_logic":"6","data_structures":"2","oop_design":"6","algorithms_complexity":"0","debugging_problem_solving":"10"}
+[04:25:40] Final response: {"syntax_fundamentals":0,"control_flow_logic":6,"data_structures":2,"oop_design":6,"algorithms_complexity":0,"debugging_problem_solving":10}
+[04:25:40] ===== END =====
+
+[04:26:11] ===== New Request =====
+[04:26:11] Using FIXED user_id = 6
+[04:26:11] Total rows in user_skills = 2
+[04:26:11] ROW: {"user_id":"3","syntax_fundamentals":"17","control_flow_logic":"24","data_structures":"65","oop_design":"23","algorithms_complexity":"99","debugging_problem_solving":"32"}
+[04:26:11] ROW: {"user_id":"6","syntax_fundamentals":"0","control_flow_logic":"6","data_structures":"2","oop_design":"6","algorithms_complexity":"0","debugging_problem_solving":"10"}
+[04:26:11] SQL = SELECT * FROM user_matrix WHERE user_id = 6
+[04:26:11] Rows for user_id=3: 1
+[04:26:11] Fetched exact row: {"user_id":"6","syntax_fundamentals":"0","control_flow_logic":"6","data_structures":"2","oop_design":"6","algorithms_complexity":"0","debugging_problem_solving":"10"}
+[04:26:11] Final response: {"syntax_fundamentals":0,"control_flow_logic":6,"data_structures":2,"oop_design":6,"algorithms_complexity":0,"debugging_problem_solving":10}
+[04:26:11] ===== END =====
+
+[04:26:41] ===== New Request =====
+[04:26:41] Using FIXED user_id = 6
+[04:26:41] Total rows in user_skills = 2
+[04:26:41] ROW: {"user_id":"3","syntax_fundamentals":"17","control_flow_logic":"24","data_structures":"65","oop_design":"23","algorithms_complexity":"99","debugging_problem_solving":"32"}
+[04:26:41] ROW: {"user_id":"6","syntax_fundamentals":"0","control_flow_logic":"6","data_structures":"2","oop_design":"6","algorithms_complexity":"0","debugging_problem_solving":"10"}
+[04:26:41] SQL = SELECT * FROM user_matrix WHERE user_id = 6
+[04:26:41] Rows for user_id=3: 1
+[04:26:41] Fetched exact row: {"user_id":"6","syntax_fundamentals":"0","control_flow_logic":"6","data_structures":"2","oop_design":"6","algorithms_complexity":"0","debugging_problem_solving":"10"}
+[04:26:41] Final response: {"syntax_fundamentals":0,"control_flow_logic":6,"data_structures":2,"oop_design":6,"algorithms_complexity":0,"debugging_problem_solving":10}
+[04:26:41] ===== END =====
+
+[04:27:11] ===== New Request =====
+[04:27:11] Using FIXED user_id = 6
+[04:27:11] Total rows in user_skills = 2
+[04:27:11] ROW: {"user_id":"3","syntax_fundamentals":"17","control_flow_logic":"24","data_structures":"65","oop_design":"23","algorithms_complexity":"99","debugging_problem_solving":"32"}
+[04:27:11] ROW: {"user_id":"6","syntax_fundamentals":"0","control_flow_logic":"6","data_structures":"2","oop_design":"6","algorithms_complexity":"0","debugging_problem_solving":"10"}
+[04:27:11] SQL = SELECT * FROM user_matrix WHERE user_id = 6
+[04:27:11] Rows for user_id=3: 1
+[04:27:11] Fetched exact row: {"user_id":"6","syntax_fundamentals":"0","control_flow_logic":"6","data_structures":"2","oop_design":"6","algorithms_complexity":"0","debugging_problem_solving":"10"}
+[04:27:11] Final response: {"syntax_fundamentals":0,"control_flow_logic":6,"data_structures":2,"oop_design":6,"algorithms_complexity":0,"debugging_problem_solving":10}
+[04:27:11] ===== END =====
+
+[04:27:41] ===== New Request =====
+[04:27:41] Using FIXED user_id = 6
+[04:27:41] Total rows in user_skills = 2
+[04:27:41] ROW: {"user_id":"3","syntax_fundamentals":"17","control_flow_logic":"24","data_structures":"65","oop_design":"23","algorithms_complexity":"99","debugging_problem_solving":"32"}
+[04:27:41] ROW: {"user_id":"6","syntax_fundamentals":"0","control_flow_logic":"6","data_structures":"2","oop_design":"6","algorithms_complexity":"0","debugging_problem_solving":"10"}
+[04:27:41] SQL = SELECT * FROM user_matrix WHERE user_id = 6
+[04:27:41] Rows for user_id=3: 1
+[04:27:41] Fetched exact row: {"user_id":"6","syntax_fundamentals":"0","control_flow_logic":"6","data_structures":"2","oop_design":"6","algorithms_complexity":"0","debugging_problem_solving":"10"}
+[04:27:41] Final response: {"syntax_fundamentals":0,"control_flow_logic":6,"data_structures":2,"oop_design":6,"algorithms_complexity":0,"debugging_problem_solving":10}
+[04:27:41] ===== END =====
+
+[04:28:11] ===== New Request =====
+[04:28:11] Using FIXED user_id = 6
+[04:28:11] Total rows in user_skills = 2
+[04:28:11] ROW: {"user_id":"3","syntax_fundamentals":"17","control_flow_logic":"24","data_structures":"65","oop_design":"23","algorithms_complexity":"99","debugging_problem_solving":"32"}
+[04:28:11] ROW: {"user_id":"6","syntax_fundamentals":"0","control_flow_logic":"6","data_structures":"2","oop_design":"6","algorithms_complexity":"0","debugging_problem_solving":"10"}
+[04:28:11] SQL = SELECT * FROM user_matrix WHERE user_id = 6
+[04:28:11] Rows for user_id=3: 1
+[04:28:11] Fetched exact row: {"user_id":"6","syntax_fundamentals":"0","control_flow_logic":"6","data_structures":"2","oop_design":"6","algorithms_complexity":"0","debugging_problem_solving":"10"}
+[04:28:11] Final response: {"syntax_fundamentals":0,"control_flow_logic":6,"data_structures":2,"oop_design":6,"algorithms_complexity":0,"debugging_problem_solving":10}
+[04:28:11] ===== END =====
+
+[04:28:41] ===== New Request =====
+[04:28:41] Using FIXED user_id = 6
+[04:28:41] Total rows in user_skills = 2
+[04:28:41] ROW: {"user_id":"3","syntax_fundamentals":"17","control_flow_logic":"24","data_structures":"65","oop_design":"23","algorithms_complexity":"99","debugging_problem_solving":"32"}
+[04:28:41] ROW: {"user_id":"6","syntax_fundamentals":"0","control_flow_logic":"6","data_structures":"2","oop_design":"6","algorithms_complexity":"0","debugging_problem_solving":"10"}
+[04:28:41] SQL = SELECT * FROM user_matrix WHERE user_id = 6
+[04:28:41] Rows for user_id=3: 1
+[04:28:41] Fetched exact row: {"user_id":"6","syntax_fundamentals":"0","control_flow_logic":"6","data_structures":"2","oop_design":"6","algorithms_complexity":"0","debugging_problem_solving":"10"}
+[04:28:41] Final response: {"syntax_fundamentals":0,"control_flow_logic":6,"data_structures":2,"oop_design":6,"algorithms_complexity":0,"debugging_problem_solving":10}
+[04:28:41] ===== END =====
+
+[04:29:53] ===== New Request =====
+[04:29:53] Using FIXED user_id = 6
+[04:29:53] Total rows in user_skills = 2
+[04:29:53] ROW: {"user_id":"3","syntax_fundamentals":"17","control_flow_logic":"24","data_structures":"65","oop_design":"23","algorithms_complexity":"99","debugging_problem_solving":"32"}
+[04:29:53] ROW: {"user_id":"6","syntax_fundamentals":"0","control_flow_logic":"6","data_structures":"2","oop_design":"6","algorithms_complexity":"0","debugging_problem_solving":"10"}
+[04:29:53] SQL = SELECT * FROM user_matrix WHERE user_id = 6
+[04:29:53] Rows for user_id=3: 1
+[04:29:53] Fetched exact row: {"user_id":"6","syntax_fundamentals":"0","control_flow_logic":"6","data_structures":"2","oop_design":"6","algorithms_complexity":"0","debugging_problem_solving":"10"}
+[04:29:53] Final response: {"syntax_fundamentals":0,"control_flow_logic":6,"data_structures":2,"oop_design":6,"algorithms_complexity":0,"debugging_problem_solving":10}
+[04:29:53] ===== END =====
+
+[04:30:53] ===== New Request =====
+[04:30:53] Using FIXED user_id = 6
+[04:30:53] Total rows in user_skills = 2
+[04:30:53] ROW: {"user_id":"3","syntax_fundamentals":"17","control_flow_logic":"24","data_structures":"65","oop_design":"23","algorithms_complexity":"99","debugging_problem_solving":"32"}
+[04:30:53] ROW: {"user_id":"6","syntax_fundamentals":"0","control_flow_logic":"6","data_structures":"2","oop_design":"6","algorithms_complexity":"0","debugging_problem_solving":"10"}
+[04:30:53] SQL = SELECT * FROM user_matrix WHERE user_id = 6
+[04:30:53] Rows for user_id=3: 1
+[04:30:53] Fetched exact row: {"user_id":"6","syntax_fundamentals":"0","control_flow_logic":"6","data_structures":"2","oop_design":"6","algorithms_complexity":"0","debugging_problem_solving":"10"}
+[04:30:53] Final response: {"syntax_fundamentals":0,"control_flow_logic":6,"data_structures":2,"oop_design":6,"algorithms_complexity":0,"debugging_problem_solving":10}
+[04:30:53] ===== END =====
+
+[04:31:53] ===== New Request =====
+[04:31:53] Using FIXED user_id = 6
+[04:31:53] Total rows in user_skills = 2
+[04:31:53] ROW: {"user_id":"3","syntax_fundamentals":"17","control_flow_logic":"24","data_structures":"65","oop_design":"23","algorithms_complexity":"99","debugging_problem_solving":"32"}
+[04:31:53] ROW: {"user_id":"6","syntax_fundamentals":"0","control_flow_logic":"6","data_structures":"2","oop_design":"6","algorithms_complexity":"0","debugging_problem_solving":"10"}
+[04:31:53] SQL = SELECT * FROM user_matrix WHERE user_id = 6
+[04:31:53] Rows for user_id=3: 1
+[04:31:53] Fetched exact row: {"user_id":"6","syntax_fundamentals":"0","control_flow_logic":"6","data_structures":"2","oop_design":"6","algorithms_complexity":"0","debugging_problem_solving":"10"}
+[04:31:53] Final response: {"syntax_fundamentals":0,"control_flow_logic":6,"data_structures":2,"oop_design":6,"algorithms_complexity":0,"debugging_problem_solving":10}
+[04:31:53] ===== END =====
+
+[04:32:53] ===== New Request =====
+[04:32:53] Using FIXED user_id = 6
+[04:32:53] Total rows in user_skills = 2
+[04:32:53] ROW: {"user_id":"3","syntax_fundamentals":"17","control_flow_logic":"24","data_structures":"65","oop_design":"23","algorithms_complexity":"99","debugging_problem_solving":"32"}
+[04:32:53] ROW: {"user_id":"6","syntax_fundamentals":"0","control_flow_logic":"6","data_structures":"2","oop_design":"6","algorithms_complexity":"0","debugging_problem_solving":"10"}
+[04:32:53] SQL = SELECT * FROM user_matrix WHERE user_id = 6
+[04:32:53] Rows for user_id=3: 1
+[04:32:53] Fetched exact row: {"user_id":"6","syntax_fundamentals":"0","control_flow_logic":"6","data_structures":"2","oop_design":"6","algorithms_complexity":"0","debugging_problem_solving":"10"}
+[04:32:53] Final response: {"syntax_fundamentals":0,"control_flow_logic":6,"data_structures":2,"oop_design":6,"algorithms_complexity":0,"debugging_problem_solving":10}
+[04:32:53] ===== END =====
+
+[04:33:53] ===== New Request =====
+[04:33:53] Using FIXED user_id = 6
+[04:33:53] Total rows in user_skills = 2
+[04:33:53] ROW: {"user_id":"3","syntax_fundamentals":"17","control_flow_logic":"24","data_structures":"65","oop_design":"23","algorithms_complexity":"99","debugging_problem_solving":"32"}
+[04:33:53] ROW: {"user_id":"6","syntax_fundamentals":"0","control_flow_logic":"6","data_structures":"2","oop_design":"6","algorithms_complexity":"0","debugging_problem_solving":"10"}
+[04:33:53] SQL = SELECT * FROM user_matrix WHERE user_id = 6
+[04:33:53] Rows for user_id=3: 1
+[04:33:53] Fetched exact row: {"user_id":"6","syntax_fundamentals":"0","control_flow_logic":"6","data_structures":"2","oop_design":"6","algorithms_complexity":"0","debugging_problem_solving":"10"}
+[04:33:53] Final response: {"syntax_fundamentals":0,"control_flow_logic":6,"data_structures":2,"oop_design":6,"algorithms_complexity":0,"debugging_problem_solving":10}
+[04:33:53] ===== END =====
+
+[04:34:53] ===== New Request =====
+[04:34:53] Using FIXED user_id = 6
+[04:34:53] Total rows in user_skills = 2
+[04:34:53] ROW: {"user_id":"3","syntax_fundamentals":"17","control_flow_logic":"24","data_structures":"65","oop_design":"23","algorithms_complexity":"99","debugging_problem_solving":"32"}
+[04:34:53] ROW: {"user_id":"6","syntax_fundamentals":"0","control_flow_logic":"6","data_structures":"2","oop_design":"6","algorithms_complexity":"0","debugging_problem_solving":"10"}
+[04:34:53] SQL = SELECT * FROM user_matrix WHERE user_id = 6
+[04:34:53] Rows for user_id=3: 1
+[04:34:53] Fetched exact row: {"user_id":"6","syntax_fundamentals":"0","control_flow_logic":"6","data_structures":"2","oop_design":"6","algorithms_complexity":"0","debugging_problem_solving":"10"}
+[04:34:53] Final response: {"syntax_fundamentals":0,"control_flow_logic":6,"data_structures":2,"oop_design":6,"algorithms_complexity":0,"debugging_problem_solving":10}
+[04:34:53] ===== END =====
+
+[04:35:53] ===== New Request =====
+[04:35:53] Using FIXED user_id = 6
+[04:35:53] Total rows in user_skills = 2
+[04:35:53] ROW: {"user_id":"3","syntax_fundamentals":"17","control_flow_logic":"24","data_structures":"65","oop_design":"23","algorithms_complexity":"99","debugging_problem_solving":"32"}
+[04:35:53] ROW: {"user_id":"6","syntax_fundamentals":"0","control_flow_logic":"6","data_structures":"2","oop_design":"6","algorithms_complexity":"0","debugging_problem_solving":"10"}
+[04:35:53] SQL = SELECT * FROM user_matrix WHERE user_id = 6
+[04:35:53] Rows for user_id=3: 1
+[04:35:53] Fetched exact row: {"user_id":"6","syntax_fundamentals":"0","control_flow_logic":"6","data_structures":"2","oop_design":"6","algorithms_complexity":"0","debugging_problem_solving":"10"}
+[04:35:53] Final response: {"syntax_fundamentals":0,"control_flow_logic":6,"data_structures":2,"oop_design":6,"algorithms_complexity":0,"debugging_problem_solving":10}
+[04:35:53] ===== END =====
+
+[04:36:53] ===== New Request =====
+[04:36:53] Using FIXED user_id = 6
+[04:36:53] Total rows in user_skills = 2
+[04:36:53] ROW: {"user_id":"3","syntax_fundamentals":"17","control_flow_logic":"24","data_structures":"65","oop_design":"23","algorithms_complexity":"99","debugging_problem_solving":"32"}
+[04:36:53] ROW: {"user_id":"6","syntax_fundamentals":"0","control_flow_logic":"6","data_structures":"2","oop_design":"6","algorithms_complexity":"0","debugging_problem_solving":"10"}
+[04:36:53] SQL = SELECT * FROM user_matrix WHERE user_id = 6
+[04:36:53] Rows for user_id=3: 1
+[04:36:53] Fetched exact row: {"user_id":"6","syntax_fundamentals":"0","control_flow_logic":"6","data_structures":"2","oop_design":"6","algorithms_complexity":"0","debugging_problem_solving":"10"}
+[04:36:53] Final response: {"syntax_fundamentals":0,"control_flow_logic":6,"data_structures":2,"oop_design":6,"algorithms_complexity":0,"debugging_problem_solving":10}
+[04:36:53] ===== END =====
+
+[04:37:53] ===== New Request =====
+[04:37:53] Using FIXED user_id = 6
+[04:37:53] Total rows in user_skills = 2
+[04:37:53] ROW: {"user_id":"3","syntax_fundamentals":"17","control_flow_logic":"24","data_structures":"65","oop_design":"23","algorithms_complexity":"99","debugging_problem_solving":"32"}
+[04:37:53] ROW: {"user_id":"6","syntax_fundamentals":"0","control_flow_logic":"6","data_structures":"2","oop_design":"6","algorithms_complexity":"0","debugging_problem_solving":"10"}
+[04:37:53] SQL = SELECT * FROM user_matrix WHERE user_id = 6
+[04:37:53] Rows for user_id=3: 1
+[04:37:53] Fetched exact row: {"user_id":"6","syntax_fundamentals":"0","control_flow_logic":"6","data_structures":"2","oop_design":"6","algorithms_complexity":"0","debugging_problem_solving":"10"}
+[04:37:53] Final response: {"syntax_fundamentals":0,"control_flow_logic":6,"data_structures":2,"oop_design":6,"algorithms_complexity":0,"debugging_problem_solving":10}
+[04:37:53] ===== END =====
+
+[04:38:53] ===== New Request =====
+[04:38:53] Using FIXED user_id = 6
+[04:38:53] Total rows in user_skills = 2
+[04:38:53] ROW: {"user_id":"3","syntax_fundamentals":"17","control_flow_logic":"24","data_structures":"65","oop_design":"23","algorithms_complexity":"99","debugging_problem_solving":"32"}
+[04:38:53] ROW: {"user_id":"6","syntax_fundamentals":"0","control_flow_logic":"6","data_structures":"2","oop_design":"6","algorithms_complexity":"0","debugging_problem_solving":"10"}
+[04:38:53] SQL = SELECT * FROM user_matrix WHERE user_id = 6
+[04:38:53] Rows for user_id=3: 1
+[04:38:53] Fetched exact row: {"user_id":"6","syntax_fundamentals":"0","control_flow_logic":"6","data_structures":"2","oop_design":"6","algorithms_complexity":"0","debugging_problem_solving":"10"}
+[04:38:53] Final response: {"syntax_fundamentals":0,"control_flow_logic":6,"data_structures":2,"oop_design":6,"algorithms_complexity":0,"debugging_problem_solving":10}
+[04:38:53] ===== END =====
+
+[04:39:53] ===== New Request =====
+[04:39:53] Using FIXED user_id = 6
+[04:39:53] Total rows in user_skills = 2
+[04:39:53] ROW: {"user_id":"3","syntax_fundamentals":"17","control_flow_logic":"24","data_structures":"65","oop_design":"23","algorithms_complexity":"99","debugging_problem_solving":"32"}
+[04:39:53] ROW: {"user_id":"6","syntax_fundamentals":"0","control_flow_logic":"6","data_structures":"2","oop_design":"6","algorithms_complexity":"0","debugging_problem_solving":"10"}
+[04:39:53] SQL = SELECT * FROM user_matrix WHERE user_id = 6
+[04:39:53] Rows for user_id=3: 1
+[04:39:53] Fetched exact row: {"user_id":"6","syntax_fundamentals":"0","control_flow_logic":"6","data_structures":"2","oop_design":"6","algorithms_complexity":"0","debugging_problem_solving":"10"}
+[04:39:53] Final response: {"syntax_fundamentals":0,"control_flow_logic":6,"data_structures":2,"oop_design":6,"algorithms_complexity":0,"debugging_problem_solving":10}
+[04:39:53] ===== END =====
+
+[04:40:53] ===== New Request =====
+[04:40:53] Using FIXED user_id = 6
+[04:40:53] Total rows in user_skills = 2
+[04:40:53] ROW: {"user_id":"3","syntax_fundamentals":"17","control_flow_logic":"24","data_structures":"65","oop_design":"23","algorithms_complexity":"99","debugging_problem_solving":"32"}
+[04:40:53] ROW: {"user_id":"6","syntax_fundamentals":"0","control_flow_logic":"6","data_structures":"2","oop_design":"6","algorithms_complexity":"0","debugging_problem_solving":"10"}
+[04:40:53] SQL = SELECT * FROM user_matrix WHERE user_id = 6
+[04:40:53] Rows for user_id=3: 1
+[04:40:53] Fetched exact row: {"user_id":"6","syntax_fundamentals":"0","control_flow_logic":"6","data_structures":"2","oop_design":"6","algorithms_complexity":"0","debugging_problem_solving":"10"}
+[04:40:53] Final response: {"syntax_fundamentals":0,"control_flow_logic":6,"data_structures":2,"oop_design":6,"algorithms_complexity":0,"debugging_problem_solving":10}
+[04:40:53] ===== END =====
+
+[04:41:53] ===== New Request =====
+[04:41:53] Using FIXED user_id = 6
+[04:41:53] Total rows in user_skills = 2
+[04:41:53] ROW: {"user_id":"3","syntax_fundamentals":"17","control_flow_logic":"24","data_structures":"65","oop_design":"23","algorithms_complexity":"99","debugging_problem_solving":"32"}
+[04:41:53] ROW: {"user_id":"6","syntax_fundamentals":"0","control_flow_logic":"6","data_structures":"2","oop_design":"6","algorithms_complexity":"0","debugging_problem_solving":"10"}
+[04:41:53] SQL = SELECT * FROM user_matrix WHERE user_id = 6
+[04:41:53] Rows for user_id=3: 1
+[04:41:53] Fetched exact row: {"user_id":"6","syntax_fundamentals":"0","control_flow_logic":"6","data_structures":"2","oop_design":"6","algorithms_complexity":"0","debugging_problem_solving":"10"}
+[04:41:53] Final response: {"syntax_fundamentals":0,"control_flow_logic":6,"data_structures":2,"oop_design":6,"algorithms_complexity":0,"debugging_problem_solving":10}
+[04:41:53] ===== END =====
+
+[04:42:53] ===== New Request =====
+[04:42:53] Using FIXED user_id = 6
+[04:42:53] Total rows in user_skills = 2
+[04:42:53] ROW: {"user_id":"3","syntax_fundamentals":"17","control_flow_logic":"24","data_structures":"65","oop_design":"23","algorithms_complexity":"99","debugging_problem_solving":"32"}
+[04:42:53] ROW: {"user_id":"6","syntax_fundamentals":"0","control_flow_logic":"6","data_structures":"2","oop_design":"6","algorithms_complexity":"0","debugging_problem_solving":"10"}
+[04:42:53] SQL = SELECT * FROM user_matrix WHERE user_id = 6
+[04:42:53] Rows for user_id=3: 1
+[04:42:53] Fetched exact row: {"user_id":"6","syntax_fundamentals":"0","control_flow_logic":"6","data_structures":"2","oop_design":"6","algorithms_complexity":"0","debugging_problem_solving":"10"}
+[04:42:53] Final response: {"syntax_fundamentals":0,"control_flow_logic":6,"data_structures":2,"oop_design":6,"algorithms_complexity":0,"debugging_problem_solving":10}
+[04:42:53] ===== END =====
+
+[04:43:53] ===== New Request =====
+[04:43:53] Using FIXED user_id = 6
+[04:43:53] Total rows in user_skills = 2
+[04:43:53] ROW: {"user_id":"3","syntax_fundamentals":"17","control_flow_logic":"24","data_structures":"65","oop_design":"23","algorithms_complexity":"99","debugging_problem_solving":"32"}
+[04:43:53] ROW: {"user_id":"6","syntax_fundamentals":"0","control_flow_logic":"6","data_structures":"2","oop_design":"6","algorithms_complexity":"0","debugging_problem_solving":"10"}
+[04:43:53] SQL = SELECT * FROM user_matrix WHERE user_id = 6
+[04:43:53] Rows for user_id=3: 1
+[04:43:53] Fetched exact row: {"user_id":"6","syntax_fundamentals":"0","control_flow_logic":"6","data_structures":"2","oop_design":"6","algorithms_complexity":"0","debugging_problem_solving":"10"}
+[04:43:53] Final response: {"syntax_fundamentals":0,"control_flow_logic":6,"data_structures":2,"oop_design":6,"algorithms_complexity":0,"debugging_problem_solving":10}
+[04:43:53] ===== END =====
+
+[04:44:53] ===== New Request =====
+[04:44:53] Using FIXED user_id = 6
+[04:44:53] Total rows in user_skills = 2
+[04:44:53] ROW: {"user_id":"3","syntax_fundamentals":"17","control_flow_logic":"24","data_structures":"65","oop_design":"23","algorithms_complexity":"99","debugging_problem_solving":"32"}
+[04:44:53] ROW: {"user_id":"6","syntax_fundamentals":"0","control_flow_logic":"6","data_structures":"2","oop_design":"6","algorithms_complexity":"0","debugging_problem_solving":"10"}
+[04:44:53] SQL = SELECT * FROM user_matrix WHERE user_id = 6
+[04:44:53] Rows for user_id=3: 1
+[04:44:53] Fetched exact row: {"user_id":"6","syntax_fundamentals":"0","control_flow_logic":"6","data_structures":"2","oop_design":"6","algorithms_complexity":"0","debugging_problem_solving":"10"}
+[04:44:53] Final response: {"syntax_fundamentals":0,"control_flow_logic":6,"data_structures":2,"oop_design":6,"algorithms_complexity":0,"debugging_problem_solving":10}
+[04:44:53] ===== END =====
+
+[04:45:53] ===== New Request =====
+[04:45:53] Using FIXED user_id = 6
+[04:45:53] Total rows in user_skills = 2
+[04:45:53] ROW: {"user_id":"3","syntax_fundamentals":"17","control_flow_logic":"24","data_structures":"65","oop_design":"23","algorithms_complexity":"99","debugging_problem_solving":"32"}
+[04:45:53] ROW: {"user_id":"6","syntax_fundamentals":"0","control_flow_logic":"6","data_structures":"2","oop_design":"6","algorithms_complexity":"0","debugging_problem_solving":"10"}
+[04:45:53] SQL = SELECT * FROM user_matrix WHERE user_id = 6
+[04:45:53] Rows for user_id=3: 1
+[04:45:53] Fetched exact row: {"user_id":"6","syntax_fundamentals":"0","control_flow_logic":"6","data_structures":"2","oop_design":"6","algorithms_complexity":"0","debugging_problem_solving":"10"}
+[04:45:53] Final response: {"syntax_fundamentals":0,"control_flow_logic":6,"data_structures":2,"oop_design":6,"algorithms_complexity":0,"debugging_problem_solving":10}
+[04:45:53] ===== END =====
+
+[04:46:53] ===== New Request =====
+[04:46:53] Using FIXED user_id = 6
+[04:46:53] Total rows in user_skills = 2
+[04:46:53] ROW: {"user_id":"3","syntax_fundamentals":"17","control_flow_logic":"24","data_structures":"65","oop_design":"23","algorithms_complexity":"99","debugging_problem_solving":"32"}
+[04:46:53] ROW: {"user_id":"6","syntax_fundamentals":"0","control_flow_logic":"6","data_structures":"2","oop_design":"6","algorithms_complexity":"0","debugging_problem_solving":"10"}
+[04:46:53] SQL = SELECT * FROM user_matrix WHERE user_id = 6
+[04:46:53] Rows for user_id=3: 1
+[04:46:53] Fetched exact row: {"user_id":"6","syntax_fundamentals":"0","control_flow_logic":"6","data_structures":"2","oop_design":"6","algorithms_complexity":"0","debugging_problem_solving":"10"}
+[04:46:53] Final response: {"syntax_fundamentals":0,"control_flow_logic":6,"data_structures":2,"oop_design":6,"algorithms_complexity":0,"debugging_problem_solving":10}
+[04:46:53] ===== END =====
+
+[04:47:53] ===== New Request =====
+[04:47:53] Using FIXED user_id = 6
+[04:47:53] Total rows in user_skills = 2
+[04:47:53] ROW: {"user_id":"3","syntax_fundamentals":"17","control_flow_logic":"24","data_structures":"65","oop_design":"23","algorithms_complexity":"99","debugging_problem_solving":"32"}
+[04:47:53] ROW: {"user_id":"6","syntax_fundamentals":"0","control_flow_logic":"6","data_structures":"2","oop_design":"6","algorithms_complexity":"0","debugging_problem_solving":"10"}
+[04:47:53] SQL = SELECT * FROM user_matrix WHERE user_id = 6
+[04:47:53] Rows for user_id=3: 1
+[04:47:53] Fetched exact row: {"user_id":"6","syntax_fundamentals":"0","control_flow_logic":"6","data_structures":"2","oop_design":"6","algorithms_complexity":"0","debugging_problem_solving":"10"}
+[04:47:53] Final response: {"syntax_fundamentals":0,"control_flow_logic":6,"data_structures":2,"oop_design":6,"algorithms_complexity":0,"debugging_problem_solving":10}
+[04:47:53] ===== END =====
+
+[04:48:53] ===== New Request =====
+[04:48:53] Using FIXED user_id = 6
+[04:48:53] Total rows in user_skills = 2
+[04:48:53] ROW: {"user_id":"3","syntax_fundamentals":"17","control_flow_logic":"24","data_structures":"65","oop_design":"23","algorithms_complexity":"99","debugging_problem_solving":"32"}
+[04:48:53] ROW: {"user_id":"6","syntax_fundamentals":"0","control_flow_logic":"6","data_structures":"2","oop_design":"6","algorithms_complexity":"0","debugging_problem_solving":"10"}
+[04:48:53] SQL = SELECT * FROM user_matrix WHERE user_id = 6
+[04:48:53] Rows for user_id=3: 1
+[04:48:53] Fetched exact row: {"user_id":"6","syntax_fundamentals":"0","control_flow_logic":"6","data_structures":"2","oop_design":"6","algorithms_complexity":"0","debugging_problem_solving":"10"}
+[04:48:53] Final response: {"syntax_fundamentals":0,"control_flow_logic":6,"data_structures":2,"oop_design":6,"algorithms_complexity":0,"debugging_problem_solving":10}
+[04:48:53] ===== END =====
+
+[04:49:53] ===== New Request =====
+[04:49:53] Using FIXED user_id = 6
+[04:49:53] Total rows in user_skills = 2
+[04:49:53] ROW: {"user_id":"3","syntax_fundamentals":"17","control_flow_logic":"24","data_structures":"65","oop_design":"23","algorithms_complexity":"99","debugging_problem_solving":"32"}
+[04:49:53] ROW: {"user_id":"6","syntax_fundamentals":"0","control_flow_logic":"6","data_structures":"2","oop_design":"6","algorithms_complexity":"0","debugging_problem_solving":"10"}
+[04:49:53] SQL = SELECT * FROM user_matrix WHERE user_id = 6
+[04:49:53] Rows for user_id=3: 1
+[04:49:53] Fetched exact row: {"user_id":"6","syntax_fundamentals":"0","control_flow_logic":"6","data_structures":"2","oop_design":"6","algorithms_complexity":"0","debugging_problem_solving":"10"}
+[04:49:53] Final response: {"syntax_fundamentals":0,"control_flow_logic":6,"data_structures":2,"oop_design":6,"algorithms_complexity":0,"debugging_problem_solving":10}
+[04:49:53] ===== END =====
+
+[04:50:53] ===== New Request =====
+[04:50:53] Using FIXED user_id = 6
+[04:50:53] Total rows in user_skills = 2
+[04:50:53] ROW: {"user_id":"3","syntax_fundamentals":"17","control_flow_logic":"24","data_structures":"65","oop_design":"23","algorithms_complexity":"99","debugging_problem_solving":"32"}
+[04:50:53] ROW: {"user_id":"6","syntax_fundamentals":"0","control_flow_logic":"6","data_structures":"2","oop_design":"6","algorithms_complexity":"0","debugging_problem_solving":"10"}
+[04:50:53] SQL = SELECT * FROM user_matrix WHERE user_id = 6
+[04:50:53] Rows for user_id=3: 1
+[04:50:53] Fetched exact row: {"user_id":"6","syntax_fundamentals":"0","control_flow_logic":"6","data_structures":"2","oop_design":"6","algorithms_complexity":"0","debugging_problem_solving":"10"}
+[04:50:53] Final response: {"syntax_fundamentals":0,"control_flow_logic":6,"data_structures":2,"oop_design":6,"algorithms_complexity":0,"debugging_problem_solving":10}
+[04:50:53] ===== END =====
+
+[04:51:53] ===== New Request =====
+[04:51:53] Using FIXED user_id = 6
+[04:51:53] Total rows in user_skills = 2
+[04:51:53] ROW: {"user_id":"3","syntax_fundamentals":"17","control_flow_logic":"24","data_structures":"65","oop_design":"23","algorithms_complexity":"99","debugging_problem_solving":"32"}
+[04:51:53] ROW: {"user_id":"6","syntax_fundamentals":"0","control_flow_logic":"6","data_structures":"2","oop_design":"6","algorithms_complexity":"0","debugging_problem_solving":"10"}
+[04:51:53] SQL = SELECT * FROM user_matrix WHERE user_id = 6
+[04:51:53] Rows for user_id=3: 1
+[04:51:53] Fetched exact row: {"user_id":"6","syntax_fundamentals":"0","control_flow_logic":"6","data_structures":"2","oop_design":"6","algorithms_complexity":"0","debugging_problem_solving":"10"}
+[04:51:53] Final response: {"syntax_fundamentals":0,"control_flow_logic":6,"data_structures":2,"oop_design":6,"algorithms_complexity":0,"debugging_problem_solving":10}
+[04:51:53] ===== END =====
+
+[04:52:53] ===== New Request =====
+[04:52:53] Using FIXED user_id = 6
+[04:52:53] Total rows in user_skills = 2
+[04:52:53] ROW: {"user_id":"3","syntax_fundamentals":"17","control_flow_logic":"24","data_structures":"65","oop_design":"23","algorithms_complexity":"99","debugging_problem_solving":"32"}
+[04:52:53] ROW: {"user_id":"6","syntax_fundamentals":"0","control_flow_logic":"6","data_structures":"2","oop_design":"6","algorithms_complexity":"0","debugging_problem_solving":"10"}
+[04:52:53] SQL = SELECT * FROM user_matrix WHERE user_id = 6
+[04:52:53] Rows for user_id=3: 1
+[04:52:53] Fetched exact row: {"user_id":"6","syntax_fundamentals":"0","control_flow_logic":"6","data_structures":"2","oop_design":"6","algorithms_complexity":"0","debugging_problem_solving":"10"}
+[04:52:53] Final response: {"syntax_fundamentals":0,"control_flow_logic":6,"data_structures":2,"oop_design":6,"algorithms_complexity":0,"debugging_problem_solving":10}
+[04:52:53] ===== END =====
+
+[04:53:53] ===== New Request =====
+[04:53:53] Using FIXED user_id = 6
+[04:53:53] Total rows in user_skills = 2
+[04:53:53] ROW: {"user_id":"3","syntax_fundamentals":"17","control_flow_logic":"24","data_structures":"65","oop_design":"23","algorithms_complexity":"99","debugging_problem_solving":"32"}
+[04:53:53] ROW: {"user_id":"6","syntax_fundamentals":"0","control_flow_logic":"6","data_structures":"2","oop_design":"6","algorithms_complexity":"0","debugging_problem_solving":"10"}
+[04:53:53] SQL = SELECT * FROM user_matrix WHERE user_id = 6
+[04:53:53] Rows for user_id=3: 1
+[04:53:53] Fetched exact row: {"user_id":"6","syntax_fundamentals":"0","control_flow_logic":"6","data_structures":"2","oop_design":"6","algorithms_complexity":"0","debugging_problem_solving":"10"}
+[04:53:53] Final response: {"syntax_fundamentals":0,"control_flow_logic":6,"data_structures":2,"oop_design":6,"algorithms_complexity":0,"debugging_problem_solving":10}
+[04:53:53] ===== END =====
+
+[04:54:53] ===== New Request =====
+[04:54:53] Using FIXED user_id = 6
+[04:54:53] Total rows in user_skills = 2
+[04:54:53] ROW: {"user_id":"3","syntax_fundamentals":"17","control_flow_logic":"24","data_structures":"65","oop_design":"23","algorithms_complexity":"99","debugging_problem_solving":"32"}
+[04:54:53] ROW: {"user_id":"6","syntax_fundamentals":"0","control_flow_logic":"6","data_structures":"2","oop_design":"6","algorithms_complexity":"0","debugging_problem_solving":"10"}
+[04:54:53] SQL = SELECT * FROM user_matrix WHERE user_id = 6
+[04:54:53] Rows for user_id=3: 1
+[04:54:53] Fetched exact row: {"user_id":"6","syntax_fundamentals":"0","control_flow_logic":"6","data_structures":"2","oop_design":"6","algorithms_complexity":"0","debugging_problem_solving":"10"}
+[04:54:53] Final response: {"syntax_fundamentals":0,"control_flow_logic":6,"data_structures":2,"oop_design":6,"algorithms_complexity":0,"debugging_problem_solving":10}
+[04:54:53] ===== END =====
+
+[04:55:53] ===== New Request =====
+[04:55:53] Using FIXED user_id = 6
+[04:55:53] Total rows in user_skills = 2
+[04:55:53] ROW: {"user_id":"3","syntax_fundamentals":"17","control_flow_logic":"24","data_structures":"65","oop_design":"23","algorithms_complexity":"99","debugging_problem_solving":"32"}
+[04:55:53] ROW: {"user_id":"6","syntax_fundamentals":"0","control_flow_logic":"6","data_structures":"2","oop_design":"6","algorithms_complexity":"0","debugging_problem_solving":"10"}
+[04:55:53] SQL = SELECT * FROM user_matrix WHERE user_id = 6
+[04:55:53] Rows for user_id=3: 1
+[04:55:53] Fetched exact row: {"user_id":"6","syntax_fundamentals":"0","control_flow_logic":"6","data_structures":"2","oop_design":"6","algorithms_complexity":"0","debugging_problem_solving":"10"}
+[04:55:53] Final response: {"syntax_fundamentals":0,"control_flow_logic":6,"data_structures":2,"oop_design":6,"algorithms_complexity":0,"debugging_problem_solving":10}
+[04:55:53] ===== END =====
+
+[04:56:53] ===== New Request =====
+[04:56:53] Using FIXED user_id = 6
+[04:56:53] Total rows in user_skills = 2
+[04:56:53] ROW: {"user_id":"3","syntax_fundamentals":"17","control_flow_logic":"24","data_structures":"65","oop_design":"23","algorithms_complexity":"99","debugging_problem_solving":"32"}
+[04:56:53] ROW: {"user_id":"6","syntax_fundamentals":"0","control_flow_logic":"6","data_structures":"2","oop_design":"6","algorithms_complexity":"0","debugging_problem_solving":"10"}
+[04:56:53] SQL = SELECT * FROM user_matrix WHERE user_id = 6
+[04:56:53] Rows for user_id=3: 1
+[04:56:53] Fetched exact row: {"user_id":"6","syntax_fundamentals":"0","control_flow_logic":"6","data_structures":"2","oop_design":"6","algorithms_complexity":"0","debugging_problem_solving":"10"}
+[04:56:53] Final response: {"syntax_fundamentals":0,"control_flow_logic":6,"data_structures":2,"oop_design":6,"algorithms_complexity":0,"debugging_problem_solving":10}
+[04:56:53] ===== END =====
+
+[04:57:53] ===== New Request =====
+[04:57:53] Using FIXED user_id = 6
+[04:57:53] Total rows in user_skills = 2
+[04:57:53] ROW: {"user_id":"3","syntax_fundamentals":"17","control_flow_logic":"24","data_structures":"65","oop_design":"23","algorithms_complexity":"99","debugging_problem_solving":"32"}
+[04:57:53] ROW: {"user_id":"6","syntax_fundamentals":"0","control_flow_logic":"6","data_structures":"2","oop_design":"6","algorithms_complexity":"0","debugging_problem_solving":"10"}
+[04:57:53] SQL = SELECT * FROM user_matrix WHERE user_id = 6
+[04:57:53] Rows for user_id=3: 1
+[04:57:53] Fetched exact row: {"user_id":"6","syntax_fundamentals":"0","control_flow_logic":"6","data_structures":"2","oop_design":"6","algorithms_complexity":"0","debugging_problem_solving":"10"}
+[04:57:53] Final response: {"syntax_fundamentals":0,"control_flow_logic":6,"data_structures":2,"oop_design":6,"algorithms_complexity":0,"debugging_problem_solving":10}
+[04:57:53] ===== END =====
+
+[04:58:53] ===== New Request =====
+[04:58:53] Using FIXED user_id = 6
+[04:58:53] Total rows in user_skills = 2
+[04:58:53] ROW: {"user_id":"3","syntax_fundamentals":"17","control_flow_logic":"24","data_structures":"65","oop_design":"23","algorithms_complexity":"99","debugging_problem_solving":"32"}
+[04:58:53] ROW: {"user_id":"6","syntax_fundamentals":"0","control_flow_logic":"6","data_structures":"2","oop_design":"6","algorithms_complexity":"0","debugging_problem_solving":"10"}
+[04:58:53] SQL = SELECT * FROM user_matrix WHERE user_id = 6
+[04:58:53] Rows for user_id=3: 1
+[04:58:53] Fetched exact row: {"user_id":"6","syntax_fundamentals":"0","control_flow_logic":"6","data_structures":"2","oop_design":"6","algorithms_complexity":"0","debugging_problem_solving":"10"}
+[04:58:53] Final response: {"syntax_fundamentals":0,"control_flow_logic":6,"data_structures":2,"oop_design":6,"algorithms_complexity":0,"debugging_problem_solving":10}
+[04:58:53] ===== END =====
+
+[04:59:53] ===== New Request =====
+[04:59:53] Using FIXED user_id = 6
+[04:59:53] Total rows in user_skills = 2
+[04:59:53] ROW: {"user_id":"3","syntax_fundamentals":"17","control_flow_logic":"24","data_structures":"65","oop_design":"23","algorithms_complexity":"99","debugging_problem_solving":"32"}
+[04:59:53] ROW: {"user_id":"6","syntax_fundamentals":"0","control_flow_logic":"6","data_structures":"2","oop_design":"6","algorithms_complexity":"0","debugging_problem_solving":"10"}
+[04:59:53] SQL = SELECT * FROM user_matrix WHERE user_id = 6
+[04:59:53] Rows for user_id=3: 1
+[04:59:53] Fetched exact row: {"user_id":"6","syntax_fundamentals":"0","control_flow_logic":"6","data_structures":"2","oop_design":"6","algorithms_complexity":"0","debugging_problem_solving":"10"}
+[04:59:53] Final response: {"syntax_fundamentals":0,"control_flow_logic":6,"data_structures":2,"oop_design":6,"algorithms_complexity":0,"debugging_problem_solving":10}
+[04:59:53] ===== END =====
+
+[05:00:53] ===== New Request =====
+[05:00:53] Using FIXED user_id = 6
+[05:00:53] Total rows in user_skills = 2
+[05:00:53] ROW: {"user_id":"3","syntax_fundamentals":"17","control_flow_logic":"24","data_structures":"65","oop_design":"23","algorithms_complexity":"99","debugging_problem_solving":"32"}
+[05:00:53] ROW: {"user_id":"6","syntax_fundamentals":"0","control_flow_logic":"6","data_structures":"2","oop_design":"6","algorithms_complexity":"0","debugging_problem_solving":"10"}
+[05:00:53] SQL = SELECT * FROM user_matrix WHERE user_id = 6
+[05:00:53] Rows for user_id=3: 1
+[05:00:53] Fetched exact row: {"user_id":"6","syntax_fundamentals":"0","control_flow_logic":"6","data_structures":"2","oop_design":"6","algorithms_complexity":"0","debugging_problem_solving":"10"}
+[05:00:53] Final response: {"syntax_fundamentals":0,"control_flow_logic":6,"data_structures":2,"oop_design":6,"algorithms_complexity":0,"debugging_problem_solving":10}
+[05:00:53] ===== END =====
+
+[05:01:53] ===== New Request =====
+[05:01:53] Using FIXED user_id = 6
+[05:01:53] Total rows in user_skills = 2
+[05:01:53] ROW: {"user_id":"3","syntax_fundamentals":"17","control_flow_logic":"24","data_structures":"65","oop_design":"23","algorithms_complexity":"99","debugging_problem_solving":"32"}
+[05:01:53] ROW: {"user_id":"6","syntax_fundamentals":"0","control_flow_logic":"6","data_structures":"2","oop_design":"6","algorithms_complexity":"0","debugging_problem_solving":"10"}
+[05:01:53] SQL = SELECT * FROM user_matrix WHERE user_id = 6
+[05:01:53] Rows for user_id=3: 1
+[05:01:53] Fetched exact row: {"user_id":"6","syntax_fundamentals":"0","control_flow_logic":"6","data_structures":"2","oop_design":"6","algorithms_complexity":"0","debugging_problem_solving":"10"}
+[05:01:53] Final response: {"syntax_fundamentals":0,"control_flow_logic":6,"data_structures":2,"oop_design":6,"algorithms_complexity":0,"debugging_problem_solving":10}
+[05:01:53] ===== END =====
+
+[05:02:53] ===== New Request =====
+[05:02:53] Using FIXED user_id = 6
+[05:02:53] Total rows in user_skills = 2
+[05:02:53] ROW: {"user_id":"3","syntax_fundamentals":"17","control_flow_logic":"24","data_structures":"65","oop_design":"23","algorithms_complexity":"99","debugging_problem_solving":"32"}
+[05:02:53] ROW: {"user_id":"6","syntax_fundamentals":"0","control_flow_logic":"6","data_structures":"2","oop_design":"6","algorithms_complexity":"0","debugging_problem_solving":"10"}
+[05:02:53] SQL = SELECT * FROM user_matrix WHERE user_id = 6
+[05:02:53] Rows for user_id=3: 1
+[05:02:53] Fetched exact row: {"user_id":"6","syntax_fundamentals":"0","control_flow_logic":"6","data_structures":"2","oop_design":"6","algorithms_complexity":"0","debugging_problem_solving":"10"}
+[05:02:53] Final response: {"syntax_fundamentals":0,"control_flow_logic":6,"data_structures":2,"oop_design":6,"algorithms_complexity":0,"debugging_problem_solving":10}
+[05:02:53] ===== END =====
+
+[05:03:53] ===== New Request =====
+[05:03:53] Using FIXED user_id = 6
+[05:03:53] Total rows in user_skills = 2
+[05:03:53] ROW: {"user_id":"3","syntax_fundamentals":"17","control_flow_logic":"24","data_structures":"65","oop_design":"23","algorithms_complexity":"99","debugging_problem_solving":"32"}
+[05:03:53] ROW: {"user_id":"6","syntax_fundamentals":"0","control_flow_logic":"6","data_structures":"2","oop_design":"6","algorithms_complexity":"0","debugging_problem_solving":"10"}
+[05:03:53] SQL = SELECT * FROM user_matrix WHERE user_id = 6
+[05:03:53] Rows for user_id=3: 1
+[05:03:53] Fetched exact row: {"user_id":"6","syntax_fundamentals":"0","control_flow_logic":"6","data_structures":"2","oop_design":"6","algorithms_complexity":"0","debugging_problem_solving":"10"}
+[05:03:53] Final response: {"syntax_fundamentals":0,"control_flow_logic":6,"data_structures":2,"oop_design":6,"algorithms_complexity":0,"debugging_problem_solving":10}
+[05:03:53] ===== END =====
+
+[05:04:53] ===== New Request =====
+[05:04:53] Using FIXED user_id = 6
+[05:04:53] Total rows in user_skills = 2
+[05:04:53] ROW: {"user_id":"3","syntax_fundamentals":"17","control_flow_logic":"24","data_structures":"65","oop_design":"23","algorithms_complexity":"99","debugging_problem_solving":"32"}
+[05:04:53] ROW: {"user_id":"6","syntax_fundamentals":"0","control_flow_logic":"6","data_structures":"2","oop_design":"6","algorithms_complexity":"0","debugging_problem_solving":"10"}
+[05:04:53] SQL = SELECT * FROM user_matrix WHERE user_id = 6
+[05:04:53] Rows for user_id=3: 1
+[05:04:53] Fetched exact row: {"user_id":"6","syntax_fundamentals":"0","control_flow_logic":"6","data_structures":"2","oop_design":"6","algorithms_complexity":"0","debugging_problem_solving":"10"}
+[05:04:53] Final response: {"syntax_fundamentals":0,"control_flow_logic":6,"data_structures":2,"oop_design":6,"algorithms_complexity":0,"debugging_problem_solving":10}
+[05:04:53] ===== END =====
+
+[05:05:53] ===== New Request =====
+[05:05:53] Using FIXED user_id = 6
+[05:05:53] Total rows in user_skills = 2
+[05:05:53] ROW: {"user_id":"3","syntax_fundamentals":"17","control_flow_logic":"24","data_structures":"65","oop_design":"23","algorithms_complexity":"99","debugging_problem_solving":"32"}
+[05:05:53] ROW: {"user_id":"6","syntax_fundamentals":"0","control_flow_logic":"6","data_structures":"2","oop_design":"6","algorithms_complexity":"0","debugging_problem_solving":"10"}
+[05:05:53] SQL = SELECT * FROM user_matrix WHERE user_id = 6
+[05:05:53] Rows for user_id=3: 1
+[05:05:53] Fetched exact row: {"user_id":"6","syntax_fundamentals":"0","control_flow_logic":"6","data_structures":"2","oop_design":"6","algorithms_complexity":"0","debugging_problem_solving":"10"}
+[05:05:53] Final response: {"syntax_fundamentals":0,"control_flow_logic":6,"data_structures":2,"oop_design":6,"algorithms_complexity":0,"debugging_problem_solving":10}
+[05:05:53] ===== END =====
+
+[05:06:53] ===== New Request =====
+[05:06:53] Using FIXED user_id = 6
+[05:06:53] Total rows in user_skills = 2
+[05:06:53] ROW: {"user_id":"3","syntax_fundamentals":"17","control_flow_logic":"24","data_structures":"65","oop_design":"23","algorithms_complexity":"99","debugging_problem_solving":"32"}
+[05:06:53] ROW: {"user_id":"6","syntax_fundamentals":"0","control_flow_logic":"6","data_structures":"2","oop_design":"6","algorithms_complexity":"0","debugging_problem_solving":"10"}
+[05:06:53] SQL = SELECT * FROM user_matrix WHERE user_id = 6
+[05:06:53] Rows for user_id=3: 1
+[05:06:53] Fetched exact row: {"user_id":"6","syntax_fundamentals":"0","control_flow_logic":"6","data_structures":"2","oop_design":"6","algorithms_complexity":"0","debugging_problem_solving":"10"}
+[05:06:53] Final response: {"syntax_fundamentals":0,"control_flow_logic":6,"data_structures":2,"oop_design":6,"algorithms_complexity":0,"debugging_problem_solving":10}
+[05:06:53] ===== END =====
+
+[05:07:53] ===== New Request =====
+[05:07:53] Using FIXED user_id = 6
+[05:07:53] Total rows in user_skills = 2
+[05:07:53] ROW: {"user_id":"3","syntax_fundamentals":"17","control_flow_logic":"24","data_structures":"65","oop_design":"23","algorithms_complexity":"99","debugging_problem_solving":"32"}
+[05:07:53] ROW: {"user_id":"6","syntax_fundamentals":"0","control_flow_logic":"6","data_structures":"2","oop_design":"6","algorithms_complexity":"0","debugging_problem_solving":"10"}
+[05:07:53] SQL = SELECT * FROM user_matrix WHERE user_id = 6
+[05:07:53] Rows for user_id=3: 1
+[05:07:53] Fetched exact row: {"user_id":"6","syntax_fundamentals":"0","control_flow_logic":"6","data_structures":"2","oop_design":"6","algorithms_complexity":"0","debugging_problem_solving":"10"}
+[05:07:53] Final response: {"syntax_fundamentals":0,"control_flow_logic":6,"data_structures":2,"oop_design":6,"algorithms_complexity":0,"debugging_problem_solving":10}
+[05:07:53] ===== END =====
+
+[05:08:53] ===== New Request =====
+[05:08:53] Using FIXED user_id = 6
+[05:08:53] Total rows in user_skills = 2
+[05:08:53] ROW: {"user_id":"3","syntax_fundamentals":"17","control_flow_logic":"24","data_structures":"65","oop_design":"23","algorithms_complexity":"99","debugging_problem_solving":"32"}
+[05:08:53] ROW: {"user_id":"6","syntax_fundamentals":"0","control_flow_logic":"6","data_structures":"2","oop_design":"6","algorithms_complexity":"0","debugging_problem_solving":"10"}
+[05:08:53] SQL = SELECT * FROM user_matrix WHERE user_id = 6
+[05:08:53] Rows for user_id=3: 1
+[05:08:53] Fetched exact row: {"user_id":"6","syntax_fundamentals":"0","control_flow_logic":"6","data_structures":"2","oop_design":"6","algorithms_complexity":"0","debugging_problem_solving":"10"}
+[05:08:53] Final response: {"syntax_fundamentals":0,"control_flow_logic":6,"data_structures":2,"oop_design":6,"algorithms_complexity":0,"debugging_problem_solving":10}
+[05:08:53] ===== END =====
+
+[05:09:53] ===== New Request =====
+[05:09:53] Using FIXED user_id = 6
+[05:09:53] Total rows in user_skills = 2
+[05:09:53] ROW: {"user_id":"3","syntax_fundamentals":"17","control_flow_logic":"24","data_structures":"65","oop_design":"23","algorithms_complexity":"99","debugging_problem_solving":"32"}
+[05:09:53] ROW: {"user_id":"6","syntax_fundamentals":"0","control_flow_logic":"6","data_structures":"2","oop_design":"6","algorithms_complexity":"0","debugging_problem_solving":"10"}
+[05:09:53] SQL = SELECT * FROM user_matrix WHERE user_id = 6
+[05:09:53] Rows for user_id=3: 1
+[05:09:53] Fetched exact row: {"user_id":"6","syntax_fundamentals":"0","control_flow_logic":"6","data_structures":"2","oop_design":"6","algorithms_complexity":"0","debugging_problem_solving":"10"}
+[05:09:53] Final response: {"syntax_fundamentals":0,"control_flow_logic":6,"data_structures":2,"oop_design":6,"algorithms_complexity":0,"debugging_problem_solving":10}
+[05:09:53] ===== END =====
+
+[05:10:53] ===== New Request =====
+[05:10:53] Using FIXED user_id = 6
+[05:10:53] Total rows in user_skills = 2
+[05:10:53] ROW: {"user_id":"3","syntax_fundamentals":"17","control_flow_logic":"24","data_structures":"65","oop_design":"23","algorithms_complexity":"99","debugging_problem_solving":"32"}
+[05:10:53] ROW: {"user_id":"6","syntax_fundamentals":"0","control_flow_logic":"6","data_structures":"2","oop_design":"6","algorithms_complexity":"0","debugging_problem_solving":"10"}
+[05:10:53] SQL = SELECT * FROM user_matrix WHERE user_id = 6
+[05:10:53] Rows for user_id=3: 1
+[05:10:53] Fetched exact row: {"user_id":"6","syntax_fundamentals":"0","control_flow_logic":"6","data_structures":"2","oop_design":"6","algorithms_complexity":"0","debugging_problem_solving":"10"}
+[05:10:53] Final response: {"syntax_fundamentals":0,"control_flow_logic":6,"data_structures":2,"oop_design":6,"algorithms_complexity":0,"debugging_problem_solving":10}
+[05:10:53] ===== END =====
+
+[05:11:53] ===== New Request =====
+[05:11:53] Using FIXED user_id = 6
+[05:11:53] Total rows in user_skills = 2
+[05:11:53] ROW: {"user_id":"3","syntax_fundamentals":"17","control_flow_logic":"24","data_structures":"65","oop_design":"23","algorithms_complexity":"99","debugging_problem_solving":"32"}
+[05:11:53] ROW: {"user_id":"6","syntax_fundamentals":"0","control_flow_logic":"6","data_structures":"2","oop_design":"6","algorithms_complexity":"0","debugging_problem_solving":"10"}
+[05:11:53] SQL = SELECT * FROM user_matrix WHERE user_id = 6
+[05:11:53] Rows for user_id=3: 1
+[05:11:53] Fetched exact row: {"user_id":"6","syntax_fundamentals":"0","control_flow_logic":"6","data_structures":"2","oop_design":"6","algorithms_complexity":"0","debugging_problem_solving":"10"}
+[05:11:53] Final response: {"syntax_fundamentals":0,"control_flow_logic":6,"data_structures":2,"oop_design":6,"algorithms_complexity":0,"debugging_problem_solving":10}
+[05:11:53] ===== END =====
+
+[05:12:53] ===== New Request =====
+[05:12:53] Using FIXED user_id = 6
+[05:12:53] Total rows in user_skills = 2
+[05:12:53] ROW: {"user_id":"3","syntax_fundamentals":"17","control_flow_logic":"24","data_structures":"65","oop_design":"23","algorithms_complexity":"99","debugging_problem_solving":"32"}
+[05:12:53] ROW: {"user_id":"6","syntax_fundamentals":"0","control_flow_logic":"6","data_structures":"2","oop_design":"6","algorithms_complexity":"0","debugging_problem_solving":"10"}
+[05:12:53] SQL = SELECT * FROM user_matrix WHERE user_id = 6
+[05:12:53] Rows for user_id=3: 1
+[05:12:53] Fetched exact row: {"user_id":"6","syntax_fundamentals":"0","control_flow_logic":"6","data_structures":"2","oop_design":"6","algorithms_complexity":"0","debugging_problem_solving":"10"}
+[05:12:53] Final response: {"syntax_fundamentals":0,"control_flow_logic":6,"data_structures":2,"oop_design":6,"algorithms_complexity":0,"debugging_problem_solving":10}
+[05:12:53] ===== END =====
+
+[05:13:53] ===== New Request =====
+[05:13:53] Using FIXED user_id = 6
+[05:13:53] Total rows in user_skills = 2
+[05:13:53] ROW: {"user_id":"3","syntax_fundamentals":"17","control_flow_logic":"24","data_structures":"65","oop_design":"23","algorithms_complexity":"99","debugging_problem_solving":"32"}
+[05:13:53] ROW: {"user_id":"6","syntax_fundamentals":"0","control_flow_logic":"6","data_structures":"2","oop_design":"6","algorithms_complexity":"0","debugging_problem_solving":"10"}
+[05:13:53] SQL = SELECT * FROM user_matrix WHERE user_id = 6
+[05:13:53] Rows for user_id=3: 1
+[05:13:53] Fetched exact row: {"user_id":"6","syntax_fundamentals":"0","control_flow_logic":"6","data_structures":"2","oop_design":"6","algorithms_complexity":"0","debugging_problem_solving":"10"}
+[05:13:53] Final response: {"syntax_fundamentals":0,"control_flow_logic":6,"data_structures":2,"oop_design":6,"algorithms_complexity":0,"debugging_problem_solving":10}
+[05:13:53] ===== END =====
+
+[05:14:53] ===== New Request =====
+[05:14:53] Using FIXED user_id = 6
+[05:14:53] Total rows in user_skills = 2
+[05:14:53] ROW: {"user_id":"3","syntax_fundamentals":"17","control_flow_logic":"24","data_structures":"65","oop_design":"23","algorithms_complexity":"99","debugging_problem_solving":"32"}
+[05:14:53] ROW: {"user_id":"6","syntax_fundamentals":"0","control_flow_logic":"6","data_structures":"2","oop_design":"6","algorithms_complexity":"0","debugging_problem_solving":"10"}
+[05:14:53] SQL = SELECT * FROM user_matrix WHERE user_id = 6
+[05:14:53] Rows for user_id=3: 1
+[05:14:53] Fetched exact row: {"user_id":"6","syntax_fundamentals":"0","control_flow_logic":"6","data_structures":"2","oop_design":"6","algorithms_complexity":"0","debugging_problem_solving":"10"}
+[05:14:53] Final response: {"syntax_fundamentals":0,"control_flow_logic":6,"data_structures":2,"oop_design":6,"algorithms_complexity":0,"debugging_problem_solving":10}
+[05:14:53] ===== END =====
+
+[05:15:53] ===== New Request =====
+[05:15:53] Using FIXED user_id = 6
+[05:15:53] Total rows in user_skills = 2
+[05:15:53] ROW: {"user_id":"3","syntax_fundamentals":"17","control_flow_logic":"24","data_structures":"65","oop_design":"23","algorithms_complexity":"99","debugging_problem_solving":"32"}
+[05:15:53] ROW: {"user_id":"6","syntax_fundamentals":"0","control_flow_logic":"6","data_structures":"2","oop_design":"6","algorithms_complexity":"0","debugging_problem_solving":"10"}
+[05:15:53] SQL = SELECT * FROM user_matrix WHERE user_id = 6
+[05:15:53] Rows for user_id=3: 1
+[05:15:53] Fetched exact row: {"user_id":"6","syntax_fundamentals":"0","control_flow_logic":"6","data_structures":"2","oop_design":"6","algorithms_complexity":"0","debugging_problem_solving":"10"}
+[05:15:53] Final response: {"syntax_fundamentals":0,"control_flow_logic":6,"data_structures":2,"oop_design":6,"algorithms_complexity":0,"debugging_problem_solving":10}
+[05:15:53] ===== END =====
+
+[05:16:53] ===== New Request =====
+[05:16:53] Using FIXED user_id = 6
+[05:16:53] Total rows in user_skills = 2
+[05:16:53] ROW: {"user_id":"3","syntax_fundamentals":"17","control_flow_logic":"24","data_structures":"65","oop_design":"23","algorithms_complexity":"99","debugging_problem_solving":"32"}
+[05:16:53] ROW: {"user_id":"6","syntax_fundamentals":"0","control_flow_logic":"6","data_structures":"2","oop_design":"6","algorithms_complexity":"0","debugging_problem_solving":"10"}
+[05:16:53] SQL = SELECT * FROM user_matrix WHERE user_id = 6
+[05:16:53] Rows for user_id=3: 1
+[05:16:53] Fetched exact row: {"user_id":"6","syntax_fundamentals":"0","control_flow_logic":"6","data_structures":"2","oop_design":"6","algorithms_complexity":"0","debugging_problem_solving":"10"}
+[05:16:53] Final response: {"syntax_fundamentals":0,"control_flow_logic":6,"data_structures":2,"oop_design":6,"algorithms_complexity":0,"debugging_problem_solving":10}
+[05:16:53] ===== END =====
+
+[05:17:53] ===== New Request =====
+[05:17:53] Using FIXED user_id = 6
+[05:17:53] Total rows in user_skills = 2
+[05:17:53] ROW: {"user_id":"3","syntax_fundamentals":"17","control_flow_logic":"24","data_structures":"65","oop_design":"23","algorithms_complexity":"99","debugging_problem_solving":"32"}
+[05:17:53] ROW: {"user_id":"6","syntax_fundamentals":"0","control_flow_logic":"6","data_structures":"2","oop_design":"6","algorithms_complexity":"0","debugging_problem_solving":"10"}
+[05:17:53] SQL = SELECT * FROM user_matrix WHERE user_id = 6
+[05:17:53] Rows for user_id=3: 1
+[05:17:53] Fetched exact row: {"user_id":"6","syntax_fundamentals":"0","control_flow_logic":"6","data_structures":"2","oop_design":"6","algorithms_complexity":"0","debugging_problem_solving":"10"}
+[05:17:53] Final response: {"syntax_fundamentals":0,"control_flow_logic":6,"data_structures":2,"oop_design":6,"algorithms_complexity":0,"debugging_problem_solving":10}
+[05:17:53] ===== END =====
+
+[05:18:53] ===== New Request =====
+[05:18:53] Using FIXED user_id = 6
+[05:18:53] Total rows in user_skills = 2
+[05:18:53] ROW: {"user_id":"3","syntax_fundamentals":"17","control_flow_logic":"24","data_structures":"65","oop_design":"23","algorithms_complexity":"99","debugging_problem_solving":"32"}
+[05:18:53] ROW: {"user_id":"6","syntax_fundamentals":"0","control_flow_logic":"6","data_structures":"2","oop_design":"6","algorithms_complexity":"0","debugging_problem_solving":"10"}
+[05:18:53] SQL = SELECT * FROM user_matrix WHERE user_id = 6
+[05:18:53] Rows for user_id=3: 1
+[05:18:53] Fetched exact row: {"user_id":"6","syntax_fundamentals":"0","control_flow_logic":"6","data_structures":"2","oop_design":"6","algorithms_complexity":"0","debugging_problem_solving":"10"}
+[05:18:53] Final response: {"syntax_fundamentals":0,"control_flow_logic":6,"data_structures":2,"oop_design":6,"algorithms_complexity":0,"debugging_problem_solving":10}
+[05:18:53] ===== END =====
+
+[05:19:53] ===== New Request =====
+[05:19:53] Using FIXED user_id = 6
+[05:19:53] Total rows in user_skills = 2
+[05:19:53] ROW: {"user_id":"3","syntax_fundamentals":"17","control_flow_logic":"24","data_structures":"65","oop_design":"23","algorithms_complexity":"99","debugging_problem_solving":"32"}
+[05:19:53] ROW: {"user_id":"6","syntax_fundamentals":"0","control_flow_logic":"6","data_structures":"2","oop_design":"6","algorithms_complexity":"0","debugging_problem_solving":"10"}
+[05:19:53] SQL = SELECT * FROM user_matrix WHERE user_id = 6
+[05:19:53] Rows for user_id=3: 1
+[05:19:53] Fetched exact row: {"user_id":"6","syntax_fundamentals":"0","control_flow_logic":"6","data_structures":"2","oop_design":"6","algorithms_complexity":"0","debugging_problem_solving":"10"}
+[05:19:53] Final response: {"syntax_fundamentals":0,"control_flow_logic":6,"data_structures":2,"oop_design":6,"algorithms_complexity":0,"debugging_problem_solving":10}
+[05:19:53] ===== END =====
+
+[05:20:53] ===== New Request =====
+[05:20:53] Using FIXED user_id = 6
+[05:20:53] Total rows in user_skills = 2
+[05:20:53] ROW: {"user_id":"3","syntax_fundamentals":"17","control_flow_logic":"24","data_structures":"65","oop_design":"23","algorithms_complexity":"99","debugging_problem_solving":"32"}
+[05:20:53] ROW: {"user_id":"6","syntax_fundamentals":"0","control_flow_logic":"6","data_structures":"2","oop_design":"6","algorithms_complexity":"0","debugging_problem_solving":"10"}
+[05:20:53] SQL = SELECT * FROM user_matrix WHERE user_id = 6
+[05:20:53] Rows for user_id=3: 1
+[05:20:53] Fetched exact row: {"user_id":"6","syntax_fundamentals":"0","control_flow_logic":"6","data_structures":"2","oop_design":"6","algorithms_complexity":"0","debugging_problem_solving":"10"}
+[05:20:53] Final response: {"syntax_fundamentals":0,"control_flow_logic":6,"data_structures":2,"oop_design":6,"algorithms_complexity":0,"debugging_problem_solving":10}
+[05:20:53] ===== END =====
+
+[05:21:53] ===== New Request =====
+[05:21:53] Using FIXED user_id = 6
+[05:21:53] Total rows in user_skills = 2
+[05:21:53] ROW: {"user_id":"3","syntax_fundamentals":"17","control_flow_logic":"24","data_structures":"65","oop_design":"23","algorithms_complexity":"99","debugging_problem_solving":"32"}
+[05:21:53] ROW: {"user_id":"6","syntax_fundamentals":"0","control_flow_logic":"6","data_structures":"2","oop_design":"6","algorithms_complexity":"0","debugging_problem_solving":"10"}
+[05:21:53] SQL = SELECT * FROM user_matrix WHERE user_id = 6
+[05:21:53] Rows for user_id=3: 1
+[05:21:53] Fetched exact row: {"user_id":"6","syntax_fundamentals":"0","control_flow_logic":"6","data_structures":"2","oop_design":"6","algorithms_complexity":"0","debugging_problem_solving":"10"}
+[05:21:53] Final response: {"syntax_fundamentals":0,"control_flow_logic":6,"data_structures":2,"oop_design":6,"algorithms_complexity":0,"debugging_problem_solving":10}
+[05:21:53] ===== END =====
+
+[05:22:53] ===== New Request =====
+[05:22:53] Using FIXED user_id = 6
+[05:22:53] Total rows in user_skills = 2
+[05:22:53] ROW: {"user_id":"3","syntax_fundamentals":"17","control_flow_logic":"24","data_structures":"65","oop_design":"23","algorithms_complexity":"99","debugging_problem_solving":"32"}
+[05:22:53] ROW: {"user_id":"6","syntax_fundamentals":"0","control_flow_logic":"6","data_structures":"2","oop_design":"6","algorithms_complexity":"0","debugging_problem_solving":"10"}
+[05:22:53] SQL = SELECT * FROM user_matrix WHERE user_id = 6
+[05:22:53] Rows for user_id=3: 1
+[05:22:53] Fetched exact row: {"user_id":"6","syntax_fundamentals":"0","control_flow_logic":"6","data_structures":"2","oop_design":"6","algorithms_complexity":"0","debugging_problem_solving":"10"}
+[05:22:53] Final response: {"syntax_fundamentals":0,"control_flow_logic":6,"data_structures":2,"oop_design":6,"algorithms_complexity":0,"debugging_problem_solving":10}
+[05:22:53] ===== END =====
+
+[05:23:53] ===== New Request =====
+[05:23:53] Using FIXED user_id = 6
+[05:23:53] Total rows in user_skills = 2
+[05:23:53] ROW: {"user_id":"3","syntax_fundamentals":"17","control_flow_logic":"24","data_structures":"65","oop_design":"23","algorithms_complexity":"99","debugging_problem_solving":"32"}
+[05:23:53] ROW: {"user_id":"6","syntax_fundamentals":"0","control_flow_logic":"6","data_structures":"2","oop_design":"6","algorithms_complexity":"0","debugging_problem_solving":"10"}
+[05:23:53] SQL = SELECT * FROM user_matrix WHERE user_id = 6
+[05:23:53] Rows for user_id=3: 1
+[05:23:53] Fetched exact row: {"user_id":"6","syntax_fundamentals":"0","control_flow_logic":"6","data_structures":"2","oop_design":"6","algorithms_complexity":"0","debugging_problem_solving":"10"}
+[05:23:53] Final response: {"syntax_fundamentals":0,"control_flow_logic":6,"data_structures":2,"oop_design":6,"algorithms_complexity":0,"debugging_problem_solving":10}
+[05:23:53] ===== END =====
+
+[05:24:53] ===== New Request =====
+[05:24:53] Using FIXED user_id = 6
+[05:24:53] Total rows in user_skills = 2
+[05:24:53] ROW: {"user_id":"3","syntax_fundamentals":"17","control_flow_logic":"24","data_structures":"65","oop_design":"23","algorithms_complexity":"99","debugging_problem_solving":"32"}
+[05:24:53] ROW: {"user_id":"6","syntax_fundamentals":"0","control_flow_logic":"6","data_structures":"2","oop_design":"6","algorithms_complexity":"0","debugging_problem_solving":"10"}
+[05:24:53] SQL = SELECT * FROM user_matrix WHERE user_id = 6
+[05:24:53] Rows for user_id=3: 1
+[05:24:53] Fetched exact row: {"user_id":"6","syntax_fundamentals":"0","control_flow_logic":"6","data_structures":"2","oop_design":"6","algorithms_complexity":"0","debugging_problem_solving":"10"}
+[05:24:53] Final response: {"syntax_fundamentals":0,"control_flow_logic":6,"data_structures":2,"oop_design":6,"algorithms_complexity":0,"debugging_problem_solving":10}
+[05:24:53] ===== END =====
+
+[05:25:53] ===== New Request =====
+[05:25:53] Using FIXED user_id = 6
+[05:25:53] Total rows in user_skills = 2
+[05:25:53] ROW: {"user_id":"3","syntax_fundamentals":"17","control_flow_logic":"24","data_structures":"65","oop_design":"23","algorithms_complexity":"99","debugging_problem_solving":"32"}
+[05:25:53] ROW: {"user_id":"6","syntax_fundamentals":"0","control_flow_logic":"6","data_structures":"2","oop_design":"6","algorithms_complexity":"0","debugging_problem_solving":"10"}
+[05:25:53] SQL = SELECT * FROM user_matrix WHERE user_id = 6
+[05:25:53] Rows for user_id=3: 1
+[05:25:53] Fetched exact row: {"user_id":"6","syntax_fundamentals":"0","control_flow_logic":"6","data_structures":"2","oop_design":"6","algorithms_complexity":"0","debugging_problem_solving":"10"}
+[05:25:53] Final response: {"syntax_fundamentals":0,"control_flow_logic":6,"data_structures":2,"oop_design":6,"algorithms_complexity":0,"debugging_problem_solving":10}
+[05:25:53] ===== END =====
+
+[21:32:56] ===== New Request =====
+[21:32:56] Using FIXED user_id = 6
+[21:32:56] Total rows in user_skills = 2
+[21:32:56] ROW: {"user_id":"3","syntax_fundamentals":"17","control_flow_logic":"24","data_structures":"65","oop_design":"23","algorithms_complexity":"99","debugging_problem_solving":"32"}
+[21:32:56] ROW: {"user_id":"6","syntax_fundamentals":"0","control_flow_logic":"0","data_structures":"0","oop_design":"0","algorithms_complexity":"0","debugging_problem_solving":"4"}
+[21:32:56] SQL = SELECT * FROM user_matrix WHERE user_id = 6
+[21:32:56] Rows for user_id=3: 1
+[21:32:56] Fetched exact row: {"user_id":"6","syntax_fundamentals":"0","control_flow_logic":"0","data_structures":"0","oop_design":"0","algorithms_complexity":"0","debugging_problem_solving":"4"}
+[21:32:56] Final response: {"syntax_fundamentals":0,"control_flow_logic":0,"data_structures":0,"oop_design":0,"algorithms_complexity":0,"debugging_problem_solving":4}
+[21:32:56] ===== END =====
+
+[21:32:58] ===== New Request =====
+[21:32:58] Using FIXED user_id = 6
+[21:32:58] Total rows in user_skills = 2
+[21:32:58] ROW: {"user_id":"3","syntax_fundamentals":"17","control_flow_logic":"24","data_structures":"65","oop_design":"23","algorithms_complexity":"99","debugging_problem_solving":"32"}
+[21:32:58] ROW: {"user_id":"6","syntax_fundamentals":"0","control_flow_logic":"0","data_structures":"0","oop_design":"0","algorithms_complexity":"0","debugging_problem_solving":"4"}
+[21:32:58] SQL = SELECT * FROM user_matrix WHERE user_id = 6
+[21:32:58] Rows for user_id=3: 1
+[21:32:58] Fetched exact row: {"user_id":"6","syntax_fundamentals":"0","control_flow_logic":"0","data_structures":"0","oop_design":"0","algorithms_complexity":"0","debugging_problem_solving":"4"}
+[21:32:58] Final response: {"syntax_fundamentals":0,"control_flow_logic":0,"data_structures":0,"oop_design":0,"algorithms_complexity":0,"debugging_problem_solving":4}
+[21:32:58] ===== END =====
+
+[21:33:28] ===== New Request =====
+[21:33:28] Using FIXED user_id = 6
+[21:33:28] Total rows in user_skills = 2
+[21:33:28] ROW: {"user_id":"3","syntax_fundamentals":"17","control_flow_logic":"24","data_structures":"65","oop_design":"23","algorithms_complexity":"99","debugging_problem_solving":"32"}
+[21:33:28] ROW: {"user_id":"6","syntax_fundamentals":"0","control_flow_logic":"0","data_structures":"0","oop_design":"0","algorithms_complexity":"0","debugging_problem_solving":"4"}
+[21:33:28] SQL = SELECT * FROM user_matrix WHERE user_id = 6
+[21:33:28] Rows for user_id=3: 1
+[21:33:28] Fetched exact row: {"user_id":"6","syntax_fundamentals":"0","control_flow_logic":"0","data_structures":"0","oop_design":"0","algorithms_complexity":"0","debugging_problem_solving":"4"}
+[21:33:28] Final response: {"syntax_fundamentals":0,"control_flow_logic":0,"data_structures":0,"oop_design":0,"algorithms_complexity":0,"debugging_problem_solving":4}
+[21:33:28] ===== END =====
+
+[21:33:37] ===== New Request =====
+[21:33:37] Using FIXED user_id = 6
+[21:33:37] Total rows in user_skills = 2
+[21:33:37] ROW: {"user_id":"3","syntax_fundamentals":"17","control_flow_logic":"24","data_structures":"65","oop_design":"23","algorithms_complexity":"99","debugging_problem_solving":"32"}
+[21:33:37] ROW: {"user_id":"6","syntax_fundamentals":"100","control_flow_logic":"25","data_structures":"16","oop_design":"98","algorithms_complexity":"22","debugging_problem_solving":"4"}
+[21:33:37] SQL = SELECT * FROM user_matrix WHERE user_id = 6
+[21:33:37] Rows for user_id=3: 1
+[21:33:37] Fetched exact row: {"user_id":"6","syntax_fundamentals":"100","control_flow_logic":"25","data_structures":"16","oop_design":"98","algorithms_complexity":"22","debugging_problem_solving":"4"}
+[21:33:37] Final response: {"syntax_fundamentals":100,"control_flow_logic":25,"data_structures":16,"oop_design":98,"algorithms_complexity":22,"debugging_problem_solving":4}
+[21:33:37] ===== END =====
+
+[21:34:07] ===== New Request =====
+[21:34:07] Using FIXED user_id = 6
+[21:34:07] Total rows in user_skills = 2
+[21:34:07] ROW: {"user_id":"3","syntax_fundamentals":"17","control_flow_logic":"24","data_structures":"65","oop_design":"23","algorithms_complexity":"99","debugging_problem_solving":"32"}
+[21:34:07] ROW: {"user_id":"6","syntax_fundamentals":"98","control_flow_logic":"25","data_structures":"10","oop_design":"95","algorithms_complexity":"22","debugging_problem_solving":"1"}
+[21:34:07] SQL = SELECT * FROM user_matrix WHERE user_id = 6
+[21:34:07] Rows for user_id=3: 1
+[21:34:07] Fetched exact row: {"user_id":"6","syntax_fundamentals":"98","control_flow_logic":"25","data_structures":"10","oop_design":"95","algorithms_complexity":"22","debugging_problem_solving":"1"}
+[21:34:07] Final response: {"syntax_fundamentals":98,"control_flow_logic":25,"data_structures":10,"oop_design":95,"algorithms_complexity":22,"debugging_problem_solving":1}
+[21:34:07] ===== END =====
+
+[21:34:29] ===== New Request =====
+[21:34:29] Using FIXED user_id = 6
+[21:34:29] Total rows in user_skills = 2
+[21:34:29] ROW: {"user_id":"3","syntax_fundamentals":"17","control_flow_logic":"24","data_structures":"65","oop_design":"23","algorithms_complexity":"99","debugging_problem_solving":"32"}
+[21:34:29] ROW: {"user_id":"6","syntax_fundamentals":"98","control_flow_logic":"25","data_structures":"16","oop_design":"96","algorithms_complexity":"24","debugging_problem_solving":"7"}
+[21:34:29] SQL = SELECT * FROM user_matrix WHERE user_id = 6
+[21:34:29] Rows for user_id=3: 1
+[21:34:29] Fetched exact row: {"user_id":"6","syntax_fundamentals":"98","control_flow_logic":"25","data_structures":"16","oop_design":"96","algorithms_complexity":"24","debugging_problem_solving":"7"}
+[21:34:29] Final response: {"syntax_fundamentals":98,"control_flow_logic":25,"data_structures":16,"oop_design":96,"algorithms_complexity":24,"debugging_problem_solving":7}
+[21:34:29] ===== END =====
+
+[21:34:59] ===== New Request =====
+[21:34:59] Using FIXED user_id = 6
+[21:34:59] Total rows in user_skills = 2
+[21:34:59] ROW: {"user_id":"3","syntax_fundamentals":"17","control_flow_logic":"24","data_structures":"65","oop_design":"23","algorithms_complexity":"99","debugging_problem_solving":"32"}
+[21:34:59] ROW: {"user_id":"6","syntax_fundamentals":"98","control_flow_logic":"25","data_structures":"16","oop_design":"96","algorithms_complexity":"24","debugging_problem_solving":"7"}
+[21:34:59] SQL = SELECT * FROM user_matrix WHERE user_id = 6
+[21:34:59] Rows for user_id=3: 1
+[21:34:59] Fetched exact row: {"user_id":"6","syntax_fundamentals":"98","control_flow_logic":"25","data_structures":"16","oop_design":"96","algorithms_complexity":"24","debugging_problem_solving":"7"}
+[21:34:59] Final response: {"syntax_fundamentals":98,"control_flow_logic":25,"data_structures":16,"oop_design":96,"algorithms_complexity":24,"debugging_problem_solving":7}
+[21:34:59] ===== END =====
+
+[21:35:29] ===== New Request =====
+[21:35:29] Using FIXED user_id = 6
+[21:35:29] Total rows in user_skills = 2
+[21:35:29] ROW: {"user_id":"3","syntax_fundamentals":"17","control_flow_logic":"24","data_structures":"65","oop_design":"23","algorithms_complexity":"99","debugging_problem_solving":"32"}
+[21:35:29] ROW: {"user_id":"6","syntax_fundamentals":"98","control_flow_logic":"25","data_structures":"16","oop_design":"96","algorithms_complexity":"24","debugging_problem_solving":"7"}
+[21:35:29] SQL = SELECT * FROM user_matrix WHERE user_id = 6
+[21:35:29] Rows for user_id=3: 1
+[21:35:29] Fetched exact row: {"user_id":"6","syntax_fundamentals":"98","control_flow_logic":"25","data_structures":"16","oop_design":"96","algorithms_complexity":"24","debugging_problem_solving":"7"}
+[21:35:29] Final response: {"syntax_fundamentals":98,"control_flow_logic":25,"data_structures":16,"oop_design":96,"algorithms_complexity":24,"debugging_problem_solving":7}
+[21:35:29] ===== END =====
+
+[21:35:59] ===== New Request =====
+[21:35:59] Using FIXED user_id = 6
+[21:35:59] Total rows in user_skills = 2
+[21:35:59] ROW: {"user_id":"3","syntax_fundamentals":"17","control_flow_logic":"24","data_structures":"65","oop_design":"23","algorithms_complexity":"99","debugging_problem_solving":"32"}
+[21:35:59] ROW: {"user_id":"6","syntax_fundamentals":"98","control_flow_logic":"25","data_structures":"16","oop_design":"96","algorithms_complexity":"24","debugging_problem_solving":"7"}
+[21:35:59] SQL = SELECT * FROM user_matrix WHERE user_id = 6
+[21:35:59] Rows for user_id=3: 1
+[21:35:59] Fetched exact row: {"user_id":"6","syntax_fundamentals":"98","control_flow_logic":"25","data_structures":"16","oop_design":"96","algorithms_complexity":"24","debugging_problem_solving":"7"}
+[21:35:59] Final response: {"syntax_fundamentals":98,"control_flow_logic":25,"data_structures":16,"oop_design":96,"algorithms_complexity":24,"debugging_problem_solving":7}
+[21:35:59] ===== END =====
+
+[21:36:29] ===== New Request =====
+[21:36:29] Using FIXED user_id = 6
+[21:36:29] Total rows in user_skills = 2
+[21:36:29] ROW: {"user_id":"3","syntax_fundamentals":"17","control_flow_logic":"24","data_structures":"65","oop_design":"23","algorithms_complexity":"99","debugging_problem_solving":"32"}
+[21:36:29] ROW: {"user_id":"6","syntax_fundamentals":"98","control_flow_logic":"25","data_structures":"16","oop_design":"96","algorithms_complexity":"24","debugging_problem_solving":"7"}
+[21:36:29] SQL = SELECT * FROM user_matrix WHERE user_id = 6
+[21:36:29] Rows for user_id=3: 1
+[21:36:29] Fetched exact row: {"user_id":"6","syntax_fundamentals":"98","control_flow_logic":"25","data_structures":"16","oop_design":"96","algorithms_complexity":"24","debugging_problem_solving":"7"}
+[21:36:29] Final response: {"syntax_fundamentals":98,"control_flow_logic":25,"data_structures":16,"oop_design":96,"algorithms_complexity":24,"debugging_problem_solving":7}
+[21:36:29] ===== END =====
+
+[21:36:59] ===== New Request =====
+[21:36:59] Using FIXED user_id = 6
+[21:36:59] Total rows in user_skills = 2
+[21:36:59] ROW: {"user_id":"3","syntax_fundamentals":"17","control_flow_logic":"24","data_structures":"65","oop_design":"23","algorithms_complexity":"99","debugging_problem_solving":"32"}
+[21:36:59] ROW: {"user_id":"6","syntax_fundamentals":"98","control_flow_logic":"25","data_structures":"16","oop_design":"96","algorithms_complexity":"24","debugging_problem_solving":"7"}
+[21:36:59] SQL = SELECT * FROM user_matrix WHERE user_id = 6
+[21:36:59] Rows for user_id=3: 1
+[21:36:59] Fetched exact row: {"user_id":"6","syntax_fundamentals":"98","control_flow_logic":"25","data_structures":"16","oop_design":"96","algorithms_complexity":"24","debugging_problem_solving":"7"}
+[21:36:59] Final response: {"syntax_fundamentals":98,"control_flow_logic":25,"data_structures":16,"oop_design":96,"algorithms_complexity":24,"debugging_problem_solving":7}
+[21:36:59] ===== END =====
+
+[21:37:29] ===== New Request =====
+[21:37:29] Using FIXED user_id = 6
+[21:37:29] Total rows in user_skills = 2
+[21:37:29] ROW: {"user_id":"3","syntax_fundamentals":"17","control_flow_logic":"24","data_structures":"65","oop_design":"23","algorithms_complexity":"99","debugging_problem_solving":"32"}
+[21:37:29] ROW: {"user_id":"6","syntax_fundamentals":"98","control_flow_logic":"25","data_structures":"16","oop_design":"96","algorithms_complexity":"24","debugging_problem_solving":"7"}
+[21:37:29] SQL = SELECT * FROM user_matrix WHERE user_id = 6
+[21:37:29] Rows for user_id=3: 1
+[21:37:29] Fetched exact row: {"user_id":"6","syntax_fundamentals":"98","control_flow_logic":"25","data_structures":"16","oop_design":"96","algorithms_complexity":"24","debugging_problem_solving":"7"}
+[21:37:29] Final response: {"syntax_fundamentals":98,"control_flow_logic":25,"data_structures":16,"oop_design":96,"algorithms_complexity":24,"debugging_problem_solving":7}
+[21:37:29] ===== END =====
+
+[21:38:07] ===== New Request =====
+[21:38:07] Using FIXED user_id = 6
+[21:38:07] Total rows in user_skills = 2
+[21:38:07] ROW: {"user_id":"3","syntax_fundamentals":"17","control_flow_logic":"24","data_structures":"65","oop_design":"23","algorithms_complexity":"99","debugging_problem_solving":"32"}
+[21:38:07] ROW: {"user_id":"6","syntax_fundamentals":"98","control_flow_logic":"25","data_structures":"16","oop_design":"96","algorithms_complexity":"24","debugging_problem_solving":"7"}
+[21:38:07] SQL = SELECT * FROM user_matrix WHERE user_id = 6
+[21:38:07] Rows for user_id=3: 1
+[21:38:07] Fetched exact row: {"user_id":"6","syntax_fundamentals":"98","control_flow_logic":"25","data_structures":"16","oop_design":"96","algorithms_complexity":"24","debugging_problem_solving":"7"}
+[21:38:07] Final response: {"syntax_fundamentals":98,"control_flow_logic":25,"data_structures":16,"oop_design":96,"algorithms_complexity":24,"debugging_problem_solving":7}
+[21:38:07] ===== END =====
+
+[21:39:07] ===== New Request =====
+[21:39:07] Using FIXED user_id = 6
+[21:39:07] Total rows in user_skills = 2
+[21:39:07] ROW: {"user_id":"3","syntax_fundamentals":"17","control_flow_logic":"24","data_structures":"65","oop_design":"23","algorithms_complexity":"99","debugging_problem_solving":"32"}
+[21:39:07] ROW: {"user_id":"6","syntax_fundamentals":"98","control_flow_logic":"25","data_structures":"16","oop_design":"96","algorithms_complexity":"24","debugging_problem_solving":"7"}
+[21:39:07] SQL = SELECT * FROM user_matrix WHERE user_id = 6
+[21:39:07] Rows for user_id=3: 1
+[21:39:07] Fetched exact row: {"user_id":"6","syntax_fundamentals":"98","control_flow_logic":"25","data_structures":"16","oop_design":"96","algorithms_complexity":"24","debugging_problem_solving":"7"}
+[21:39:07] Final response: {"syntax_fundamentals":98,"control_flow_logic":25,"data_structures":16,"oop_design":96,"algorithms_complexity":24,"debugging_problem_solving":7}
+[21:39:07] ===== END =====
+
+[21:40:01] ===== New Request =====
+[21:40:01] Using FIXED user_id = 6
+[21:40:01] Total rows in user_skills = 2
+[21:40:01] ROW: {"user_id":"3","syntax_fundamentals":"17","control_flow_logic":"24","data_structures":"65","oop_design":"23","algorithms_complexity":"99","debugging_problem_solving":"32"}
+[21:40:01] ROW: {"user_id":"6","syntax_fundamentals":"98","control_flow_logic":"25","data_structures":"16","oop_design":"96","algorithms_complexity":"24","debugging_problem_solving":"7"}
+[21:40:01] SQL = SELECT * FROM user_matrix WHERE user_id = 6
+[21:40:01] Rows for user_id=3: 1
+[21:40:01] Fetched exact row: {"user_id":"6","syntax_fundamentals":"98","control_flow_logic":"25","data_structures":"16","oop_design":"96","algorithms_complexity":"24","debugging_problem_solving":"7"}
+[21:40:01] Final response: {"syntax_fundamentals":98,"control_flow_logic":25,"data_structures":16,"oop_design":96,"algorithms_complexity":24,"debugging_problem_solving":7}
+[21:40:01] ===== END =====
+
+[21:40:29] ===== New Request =====
+[21:40:29] Using FIXED user_id = 6
+[21:40:29] Total rows in user_skills = 2
+[21:40:29] ROW: {"user_id":"3","syntax_fundamentals":"17","control_flow_logic":"24","data_structures":"65","oop_design":"23","algorithms_complexity":"99","debugging_problem_solving":"32"}
+[21:40:29] ROW: {"user_id":"6","syntax_fundamentals":"98","control_flow_logic":"25","data_structures":"16","oop_design":"96","algorithms_complexity":"24","debugging_problem_solving":"7"}
+[21:40:29] SQL = SELECT * FROM user_matrix WHERE user_id = 6
+[21:40:29] Rows for user_id=3: 1
+[21:40:29] Fetched exact row: {"user_id":"6","syntax_fundamentals":"98","control_flow_logic":"25","data_structures":"16","oop_design":"96","algorithms_complexity":"24","debugging_problem_solving":"7"}
+[21:40:29] Final response: {"syntax_fundamentals":98,"control_flow_logic":25,"data_structures":16,"oop_design":96,"algorithms_complexity":24,"debugging_problem_solving":7}
+[21:40:29] ===== END =====
+
+[21:40:59] ===== New Request =====
+[21:40:59] Using FIXED user_id = 6
+[21:40:59] Total rows in user_skills = 2
+[21:40:59] ROW: {"user_id":"3","syntax_fundamentals":"17","control_flow_logic":"24","data_structures":"65","oop_design":"23","algorithms_complexity":"99","debugging_problem_solving":"32"}
+[21:40:59] ROW: {"user_id":"6","syntax_fundamentals":"98","control_flow_logic":"25","data_structures":"16","oop_design":"96","algorithms_complexity":"24","debugging_problem_solving":"7"}
+[21:40:59] SQL = SELECT * FROM user_matrix WHERE user_id = 6
+[21:40:59] Rows for user_id=3: 1
+[21:40:59] Fetched exact row: {"user_id":"6","syntax_fundamentals":"98","control_flow_logic":"25","data_structures":"16","oop_design":"96","algorithms_complexity":"24","debugging_problem_solving":"7"}
+[21:40:59] Final response: {"syntax_fundamentals":98,"control_flow_logic":25,"data_structures":16,"oop_design":96,"algorithms_complexity":24,"debugging_problem_solving":7}
+[21:40:59] ===== END =====
+
+[21:41:29] ===== New Request =====
+[21:41:29] Using FIXED user_id = 6
+[21:41:29] Total rows in user_skills = 2
+[21:41:29] ROW: {"user_id":"3","syntax_fundamentals":"17","control_flow_logic":"24","data_structures":"65","oop_design":"23","algorithms_complexity":"99","debugging_problem_solving":"32"}
+[21:41:29] ROW: {"user_id":"6","syntax_fundamentals":"98","control_flow_logic":"25","data_structures":"16","oop_design":"96","algorithms_complexity":"24","debugging_problem_solving":"7"}
+[21:41:29] SQL = SELECT * FROM user_matrix WHERE user_id = 6
+[21:41:29] Rows for user_id=3: 1
+[21:41:29] Fetched exact row: {"user_id":"6","syntax_fundamentals":"98","control_flow_logic":"25","data_structures":"16","oop_design":"96","algorithms_complexity":"24","debugging_problem_solving":"7"}
+[21:41:29] Final response: {"syntax_fundamentals":98,"control_flow_logic":25,"data_structures":16,"oop_design":96,"algorithms_complexity":24,"debugging_problem_solving":7}
+[21:41:29] ===== END =====
+
+[21:41:34] ===== New Request =====
+[21:41:34] Using FIXED user_id = 6
+[21:41:34] Total rows in user_skills = 2
+[21:41:34] ROW: {"user_id":"3","syntax_fundamentals":"17","control_flow_logic":"24","data_structures":"65","oop_design":"23","algorithms_complexity":"99","debugging_problem_solving":"32"}
+[21:41:34] ROW: {"user_id":"6","syntax_fundamentals":"98","control_flow_logic":"25","data_structures":"16","oop_design":"96","algorithms_complexity":"24","debugging_problem_solving":"7"}
+[21:41:34] SQL = SELECT * FROM user_matrix WHERE user_id = 6
+[21:41:34] Rows for user_id=3: 1
+[21:41:34] Fetched exact row: {"user_id":"6","syntax_fundamentals":"98","control_flow_logic":"25","data_structures":"16","oop_design":"96","algorithms_complexity":"24","debugging_problem_solving":"7"}
+[21:41:34] Final response: {"syntax_fundamentals":98,"control_flow_logic":25,"data_structures":16,"oop_design":96,"algorithms_complexity":24,"debugging_problem_solving":7}
+[21:41:34] ===== END =====
+

@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Radar Chart Test</title>
+    <style>
+        #container {
+            width: 400px;
+            height: 400px;
+            margin: 50px auto;
+            position: relative;
+        }
+        #dataHexSVG {
+            width: 100%;
+            height: 100%;
+        }
+    </style>
+</head>
+<body>
+    <div id="container">
+        <svg id="dataHexSVG" viewBox="0 0 210 182">
+            <polygon id="dataHexPolygon" points="" fill="rgba(0,224,152,0.4)" stroke="#00E098" stroke-width="2"/>
+        </svg>
+    </div>
+
+    <script>
+        // Test data - replace this with actual data from your database
+        const testData = {
+            syntax_fundamentals: 70,
+            control_flow_logic: 50,
+            data_structures: 80,
+            oop_design: 60,
+            algorithms_complexity: 75,
+            debugging_problem_solving: 65
+        };
+
+        function updateRadarChart(data) {
+            const polygon = document.getElementById("dataHexPolygon");
+            const centerX = 105; // half of width
+            const centerY = 91;  // half of height
+            const radius = 80;   // max radius inside hex
+
+            // Flat-top hex angles in degrees: 0° = right, clockwise
+            const angles = [0, 60, 120, 180, 240, 300].map(a => (a-30) * Math.PI / 180);
+
+            // Map the data to the correct order for the hexagon points
+            const skills = [
+                data.syntax_fundamentals,
+                data.control_flow_logic,
+                data.data_structures,
+                data.oop_design,
+                data.algorithms_complexity,
+                data.debugging_problem_solving
+            ];
+
+            const points = skills.map((val, i) => {
+                const r = radius * (val / 100); // scale by skill value (0-100)
+                const x = centerX + r * Math.cos(angles[i]);
+                const y = centerY + r * Math.sin(angles[i]);
+                return `${x},${y}`;
+            });
+
+            polygon.setAttribute("points", points.join(" "));
+            
+            // Add labels
+            const labels = [
+                { text: 'Syntax', angle: 30 },
+                { text: 'Flow Logic', angle: 90 },
+                { text: 'Data Structures', angle: 150 },
+                { text: 'OOP', angle: 210 },
+                { text: 'Algorithms', angle: 270 },
+                { text: 'Debugging', angle: 330 }
+            ];
+
+            // Clear previous labels
+            document.querySelectorAll('.hex-label').forEach(el => el.remove());
+            
+            // Add new labels
+            labels.forEach((label, i) => {
+                const r = radius + 20; // Position outside the hexagon
+                const x = centerX + r * Math.cos(angles[i]);
+                const y = centerY + r * Math.sin(angles[i]);
+                
+                const text = document.createElementNS("http://www.w3.org/2000/svg", "text");
+                text.setAttribute("x", x);
+                text.setAttribute("y", y);
+                text.setAttribute("text-anchor", "middle");
+                text.setAttribute("dominant-baseline", "middle");
+                text.setAttribute("class", "hex-label");
+                text.setAttribute("fill", "#333");
+                text.setAttribute("font-size", "8");
+                text.textContent = label.text;
+                
+                document.getElementById("dataHexSVG").appendChild(text);
+            });
+        }
+
+        // Initialize the chart with test data
+        updateRadarChart(testData);
+    </script>
+</body>
+</html>
