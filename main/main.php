@@ -27,129 +27,129 @@ $conn->close();
     <title>main</title>
     <script type="text/javascript" src="https://www.gstatic.com/charts/loader.js"></script>
     <script type="text/javascript">
-    google.charts.load('current', {'packages':['corechart']});
-    google.charts.setOnLoadCallback(drawChart);
+        google.charts.load('current', {'packages':['corechart']});
+        google.charts.setOnLoadCallback(drawChart);
 
-  function drawChart() {
-    var data = google.visualization.arrayToDataTable([
-      ['Day', 'Score'],
-      ['Sat',  20],
-      ['Sun',  14],
-      ['Mon',  16],
-      ['Tue',  9],
-      ['Wed',  17],
-      ['Thu',  11],
-      ['Fri',  13]
-    ]);
+        function drawChart() {
+            var data = google.visualization.arrayToDataTable([
+                ['Day', 'Score'],
+                ['Sat',  20],
+                ['Sun',  14],
+                ['Mon',  16],
+                ['Tue',  9],
+                ['Wed',  17],
+                ['Thu',  11],
+                ['Fri',  13]
+            ]);
 
-    var options = {
-      title: 'Weekly Activity',
-      hAxis: {
-        title: 'Days',
-        titleTextStyle: {color: '#333'}
-      },
-      vAxis: {minValue: 0},
-      colors: ['#00E098'], // main theme color
-      areaOpacity: 0.3, // transparency for gradient feel
-      curveType: 'function', // smooth lines
-      legend: { position: 'none' }
-    };
+            var options = {
+                title: 'Weekly Activity',
+                hAxis: {
+                    title: 'Days',
+                    titleTextStyle: {color: '#333'}
+                },
+                vAxis: {minValue: 0},
+                colors: ['#00E098'], // main theme color
+                areaOpacity: 0.3, // transparency for gradient feel
+                curveType: 'function', // smooth lines
+                legend: { position: 'none' }
+            };
 
-    var chart = new google.visualization.AreaChart(document.getElementById('chart_div'));
-    chart.draw(data, options);
-  }
-</script>
+            var chart = new google.visualization.AreaChart(document.getElementById('chart_div'));
+            chart.draw(data, options);
+        }
+    </script>
 </head>
 <body>
-    <div id="bar"> 
-        <ul class="barList">
-            <li><img src="../img/logoWhite.png" width="50px" height="50px"></li>
-            <li>Courses</li>
-            <li>Problem solving</li>
-            <li>Rooms</li>
-            <li>Sandbox</li>
-        </ul>
-        <img id="profile" src="../img/user.png" height="35" width="35" style=" margin: 8px 24px 8px 0px;">
+<div id="bar">
+    <ul class="barList">
+        <li><img src="/web-fall-project/img/logoWhite.png" width="50px" height="50px"></li>
+        <li>Courses</li>
+        <li>Problem solving</li>
+        <li>Rooms</li>
+        <li>Sandbox</li>
+    </ul>
+    <img id="profile" src="/web-fall-project/img/user.png" height="35" width="35" style="margin: 8px 24px 8px 0px;">
+</div>
+<div id="content">
+    <!-- <div id="leftContent">
+
+    </div> -->
+
+    <div class="progress">
+        <div class="road">
+            <div class="dot">
+
+            </div>
+
+        </div>
+        <div class="road">
+            <div class="dot">
+                <img src="/web-fall-project/img/lock.png" width="13px" height="16px">
+            </div>
+
+        </div>
+        <div class="road">
+            <div class="dot">
+                <img src="/web-fall-project/img/lock.png" width="13px" height="16px">
+            </div>
+
+        </div>
     </div>
-    <div id="content">
-        <!-- <div id="leftContent">
 
-        </div> -->
+    <div id="courseContent">
 
-        <div class="progress">
-            <div class="road">
-                <div class="dot">
-
-                </div>
-                
+        <div class="course">
+            <div class="left">
+                <div style="font-size: 14px; margin: 13px 47px 0px 0px;">COURSE</div>
+                <div style="font-size: 20px; margin: 10px 0px 0px 6px;">Bigenner</div>
+                <img src="../img/arrow.png" height="60" width="40">
             </div>
-            <div class="road">
-                <div class="dot">
-                    <img src="../img/lock.png" width="13px" height="16px">
-                </div>
-                
-            </div>
-            <div class="road">
-                <div class="dot">
-                    <img src="../img/lock.png" width="13px" height="16px">
-                </div>
-                
-            </div>
-        </div>
-
-        <div id="courseContent">
-            
-            <div class="course">
-                <div class="left">
-                    <div style="font-size: 14px; margin: 13px 47px 0px 0px;">COURSE</div>
-                    <div style="font-size: 20px; margin: 10px 0px 0px 6px;">Bigenner</div>
-                    <img src="../img/arrow.png" height="60" width="40">
-                </div>
-                <div class="right">
-                    <p style="padding-left: 10px;">
-                        Learn the fundamentals of Python, Perfect for absolute beginners!
-                    </p>
-                    <div class="course-progress">
+            <div class="right">
+                <p style="padding-left: 10px;">
+                    Learn the fundamentals of Python, Perfect for absolute beginners!
+                </p>
+                <div class="course-progress">
                     <div class="course-progress-fill" style="width: 40%;"></div>
-                    </div>
-                    <div class="course-progress-text">40% completed</div>
                 </div>
-            </div>
-            <div class="course">
-                <div class="left">
-                    <div style="font-size: 14px; margin: 13px 47px 0px 0px;">COURSE</div>
-                    <div style="font-size: 20px; margin: 10px 0px 0px 6px;">Intermediate</div>
-                    <img src="../img/arrow.png" height="60" width="40">
-                </div>
-                <div class="right">
-                    <p style="padding-left: 10px;">
-                        Strengthen your logic and coding skills by solving real challenges!
-                    </p>
-                    <div class="course-progress">
-                    <div class="course-progress-fill" style="width: 0%;"></div>
-                    </div>
-                    <div class="course-progress-text">0% completed</div>
-                </div>
-            </div>
-            <div class="course">
-                <div class="left">
-                    <div style="font-size: 14px; margin: 13px 47px 0px 0px;">COURSE</div>
-                    <div style="font-size: 20px; margin-top: 10px;">Professional</div>
-                    <img  src="../img/arrow.png" height="60" width="40">
-                </div>
-                <div class="right">
-                    <p style="padding-left: 10px;">
-                        Master advanced Python concepts to prepare for professional development!
-                    </p>
-                    <div class="course-progress">
-                    <div class="course-progress-fill" style="width: 0%;"></div>
-                    </div>
-                    <div class="course-progress-text">0% completed</div>
-                </div>
+                <div class="course-progress-text">40% completed</div>
             </div>
         </div>
+        <div class="course">
+            <div class="left">
+                <div style="font-size: 14px; margin: 13px 47px 0px 0px;">COURSE</div>
+                <div style="font-size: 20px; margin: 10px 0px 0px 6px;">Intermediate</div>
+                <img src="../img/arrow.png" height="60" width="40">
+            </div>
+            <div class="right">
+                <p style="padding-left: 10px;">
+                    Strengthen your logic and coding skills by solving real challenges!
+                </p>
+                <div class="course-progress">
+                    <div class="course-progress-fill" style="width: 0%;"></div>
+                </div>
+                <div class="course-progress-text">0% completed</div>
+            </div>
+        </div>
+        <div class="course">
+            <div class="left">
+                <div style="font-size: 14px; margin: 13px 47px 0px 0px;">COURSE</div>
+                <div style="font-size: 20px; margin-top: 10px;">Professional</div>
+                <img  src="../img/arrow.png" height="60" width="40">
+            </div>
+            <div class="right">
+                <p style="padding-left: 10px;">
+                    Master advanced Python concepts to prepare for professional development!
+                </p>
+                <div class="course-progress">
+                    <div class="course-progress-fill" style="width: 0%;"></div>
+                </div>
+                <div class="course-progress-text">0% completed</div>
+            </div>
+        </div>
+    </div>
 
-       <div id="dashBoard">
+    <div id="dashBoard">
         <div class="hex">
 
             <!-- Outer hex layers -->
@@ -157,8 +157,8 @@ $conn->close();
             <div class="skillHex" style="background:white; width:205px; height:177px; margin-top:2px;"></div>
 
             <!-- SVG for inner data hex -->
-            <svg id="dataHexSVG" width="210" height="182" viewBox="0 0 210 182" 
-                style="position:absolute; top:0; left:0; z-index:10;">
+            <svg id="dataHexSVG" width="210" height="182" viewBox="0 0 210 182"
+                 style="position:absolute; top:0; left:0; z-index:10;">
                 <polygon id="dataHexPolygon" points="" fill="rgba(0,224,152,0.4)" stroke="#00E098" stroke-width="2"/>
             </svg>
 
@@ -180,29 +180,10 @@ $conn->close();
         <div class="activity">
             <div id="chart_div" style="width: 100%; height: 100%;"></div>
         </div>
-</div>
-
-<script>
-    window.onload = function() {
-        const skills = <?php echo $skills_js; ?>;
-
-        const polygon = document.getElementById("dataHexPolygon");
-        const centerX = 105;
-        const centerY = 95;
-        const radius = 80;
-        const angles = [0, 60, 120, 180, 240, 300].map(a => a * Math.PI / 180);
-
-        const points = skills.map((val, i) => {
-            const r = radius * (val / 100);
-            const x = centerX + r * Math.cos(angles[i]);
-            const y = centerY + r * Math.sin(angles[i]);
-            return `${x},${y}`;
-        });
-
-        polygon.setAttribute("points", points.join(" "));
-    };
-</script>
-
     </div>
+
+   <script src="script.js"></script>
+
+</div>
 </body>
 </html>

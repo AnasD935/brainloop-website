@@ -40,11 +40,11 @@ document.addEventListener('DOMContentLoaded', () => {
      */
     function handleCheckAnswer() {
         console.log('handleCheckAnswer called');
-        const selectedRadio = document.querySelector('input[name="selection"]:checked');
-        const form = document.getElementById('quizForm');
-        const questionIdInput = document.getElementById('questionIdInput');
-        const selectedAnswerInput = document.getElementById('selectedAnswerInput');
-        const isCorrectInput = document.getElementById('isCorrectInput');
+         selectedRadio = document.querySelector('input[name="selection"]:checked');
+         form = document.getElementById('quizForm');
+         questionIdInput = document.getElementById('questionIdInput');
+         selectedAnswerInput = document.getElementById('selectedAnswerInput');
+         isCorrectInput = document.getElementById('isCorrectInput');
 
         // If no answer is selected, alert the user
         if (!selectedRadio) {
@@ -54,12 +54,12 @@ document.addEventListener('DOMContentLoaded', () => {
 
         try {
             // Get the selected answer index and its data
-            const selectedIndex = Array.from(document.querySelectorAll('input[name="selection"]')).indexOf(selectedRadio);
+             selectedIndex = Array.from(document.querySelectorAll('input[name="selection"]')).indexOf(selectedRadio);
             console.log('Selected index:', selectedIndex);
             console.log('quizData.answers:', quizData.answers);
             
-            const selectedAnswer = quizData.answers[selectedIndex];
-            const isCorrect = selectedAnswer.is_correct;
+             selectedAnswer = quizData.answers[selectedIndex];
+             isCorrect = selectedAnswer.is_correct;
 
             // Debug: Log the data being sent
             console.log('Question ID:', quizData.id);
