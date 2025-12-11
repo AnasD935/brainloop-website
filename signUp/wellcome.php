@@ -100,6 +100,46 @@ if(isset($_POST['login'])) {
     </div>
 </div>
 
+<script>
+    window.addEventListener('DOMContentLoaded', () => {
+    const urlParams = new URLSearchParams(window.location.search);
+    const signupStatus = urlParams.get('signup');
+
+    if(signupStatus === 'success') {
+        showPopup("Account created successfully! You can now login");
+    } else if(signupStatus === 'exist') {
+        showPopup("Account already exists! Try to login.");
+    }
+
+    // Remove query param from URL
+    if(signupStatus) {
+        window.history.replaceState({}, document.title, window.location.pathname);
+    }
+});
+
+function showPopup(message) {
+    const popup = document.createElement('div');
+    popup.innerText = message;
+    popup.style.position = "fixed";
+    popup.style.top = "-100px";
+    popup.style.left = "50%";
+    popup.style.transform = "translateX(-50%)";
+    popup.style.backgroundColor = "#00e098";
+    popup.style.color = "#FFF";
+    popup.style.padding = "15px 25px";
+    popup.style.borderRadius = "10px";
+    popup.style.boxShadow = "0 5px 15px rgba(0,0,0,0.3)";
+    popup.style.fontSize = "16px";
+    popup.style.zIndex = "9999";
+    popup.style.transition = "top 0.5s ease";
+    document.body.appendChild(popup);
+
+    setTimeout(() => { popup.style.top = "20px"; }, 100);
+    setTimeout(() => { popup.style.top = "-100px"; }, 3100);
+    setTimeout(() => { popup.remove(); }, 3600);
+}
+</script>
+
 <script src="signUp.js"></script>
 </body>
 </html>

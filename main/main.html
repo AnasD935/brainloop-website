@@ -129,31 +129,63 @@
             </div>
         </div>
 
-        <div id="dashBoard">
-            <div class="skillMtrx">
-                
-            </div>
-            <div class="skillMtrx" style="background-color: white; height: 198px; width: 198px; position: absolute; margin-top: 21px;">
+       <div id="dashBoard">
+        <div class="hex">
 
-            </div>
-            <div class="skillMtrx" style=" height: 140px; width: 140px; position: absolute; margin-top: 53px;">
+            <!-- Outer hex layers -->
+            <div class="skillHex" style="background:gray; width:210px; height:182px;"></div>
+            <div class="skillHex" style="background:white; width:205px; height:177px; margin-top:2px;"></div>
 
-            </div>
-            <div class="skillMtrx" style=" background-color: white; height: 138px; width: 138px; position: absolute; margin-top: 54px;">
+            <!-- SVG for inner data hex -->
+            <svg id="dataHexSVG" width="210" height="182" viewBox="0 0 210 182" 
+                style="position:absolute; top:0; left:0; z-index:10;">
+                <polygon id="dataHexPolygon" points="" fill="rgba(0,224,152,0.4)" stroke="#00E098" stroke-width="2"/>
+            </svg>
 
-            </div>
-            <div class="skillMtrx" style=" height: 90px; width: 90px; position: absolute; margin-top: 80px;">
+            <div class="skillHex" style="background:#000; width:150px; height:130px; margin-top:30px;"></div>
+            <div class="skillHex" style="background:white; width:148px; height:128px; margin-top:31px;"></div>
+            <div class="skillHex" style="background:#000; width:95px; height:82px; margin-top:54px;"></div>
+            <div class="skillHex" style="background:white; width:93px; height:80px; margin-top:55px;"></div>
 
-            </div>  
-            <div class="skillMtrx" style=" background-color: white;height: 88px; width: 88px; position: absolute; margin-top: 81px;">
-
-            </div>
-             
-            <div class="activity">
-                <div id="chart_div" style="width: 100%; height: 100%;"></div>
-            </div>
+            <!-- Labels -->
+            <div class="hexText top">Syntax</div>
+            <div class="hexText top-right">Flow Logic</div>
+            <div class="hexText bottom-right">Data Structure</div>
+            <div class="hexText bottom">OOP</div>
+            <div class="hexText bottom-left">Algorithm</div>
+            <div class="hexText top-left">Debugging</div>
         </div>
+
+        <!-- Activity chart -->
+        <div class="activity">
+            <div id="chart_div" style="width: 100%; height: 100%;"></div>
+        </div>
+</div>
+
+<script>
+window.onload = function() {
+    // Dummy skill values (0-100)
+    const skills = [80, 70, 90, 70, 90, 85]; // order: right, top-right, top-left, left, bottom-left, bottom-right
+
+    const polygon = document.getElementById("dataHexPolygon");
+
+    const centerX = 105; // half of width
+    const centerY = 91;  // half of height
+    const radius = 80;   // max radius inside hex
+
+    // Flat-top hex angles in degrees: 0° = right, clockwise
+    const angles = [0, 60, 120, 180, 240, 300].map(a => (a-30) * Math.PI / 180);
+
+    const points = skills.map((val, i) => {
+        const r = radius * (val / 100); // scale by skill value
+        const x = centerX + r * Math.cos(angles[i]);
+        const y = centerY + r * Math.sin(angles[i]);
+        return `${x},${y}`;
+    });
+
+    polygon.setAttribute("points", points.join(" "));
+};
+</script>
     </div>
-    
 </body>
 </html>

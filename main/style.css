@@ -101,7 +101,6 @@ ul {
 
 .progress {
     display: flex;
-    /* border: 2px solid white; */
     width: 50px;
     justify-content: center;
     align-items: center;
@@ -213,6 +212,18 @@ ul {
   );
 }
 
+.skillHex {
+    position: absolute;
+    clip-path: polygon(
+        25% 0%,   
+        75% 0%,   
+        100% 50%,
+        75% 100%, 
+        25% 100%, 
+        0% 50%    
+    );
+}
+
 .skillMtrxData {
    width: 200px;
   height: 200px;
@@ -222,7 +233,72 @@ ul {
 
 .activity{
     border-top: 2px solid #00e098;
+    flex: 1;
     width: 90%;
     height: 52%;
+}
+
+.hex {
+    display: flex;
+    justify-content: center;
+    position: relative;
+    width: 210px;   
+    height: 182px;  
+    margin-block: 60px;
+}
+
+.hexText {
+    position: absolute;
+    color: black;
+    font-size: 14px;
+    font-weight: bold;
+    transform: translate(-50%, -50%);
+}
+
+.hexText.top {
+    top: -15px;
+    left: 75%;
+}
+
+.hexText.top-right {
+    top: 50%;
+    right: -80px;
+}
+
+.hexText.bottom-right {
+    bottom: -30px;
+    right: -35px;
+}
+
+.hexText.bottom {
+    bottom: -30px;
+    left: 25%;
+}
+
+.hexText.bottom-left {
+    top: 50%;
+    left: -30px;
+}
+
+.hexText.top-left {
+    top: -15px;
+    left: 45px;
+}
+
+.dataHex {
+    position: absolute;
+    background: #00e098;   /* green with transparency */
+    clip-path: polygon(
+        25% 0%,   
+        75% 0%,   
+        100% 50%,
+        75% 100%, 
+        25% 100%, 
+        0% 50%
+    );
+    transition: 0.3s ease;
+    margin-top: 0;
+    left: 50%;
+    transform: translateX(-50%);
 }
 

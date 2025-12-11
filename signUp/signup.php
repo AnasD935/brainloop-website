@@ -19,7 +19,8 @@ if ($_SERVER['REQUEST_METHOD'] == 'POST') {
     $check->store_result();
 
     if ($check->num_rows > 0) {
-        die("Email already exists. Try logging in.");
+        header("Location: wellcome.php?signup=exist");
+         exit();
     }
 
     // Insert user
