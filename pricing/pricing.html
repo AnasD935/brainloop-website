@@ -4,182 +4,187 @@
     <meta charset="UTF-8">
     <title>Pricing</title>
     <style>
-        body {
-            font-family: Arial, sans-serif;
-            background-color: #f7f7f7;
-            margin: 0;
-            padding: 100px;
-        }
+      body {
+    font-family: Arial, sans-serif;
+    background-color: #1E1E1E;
+    margin: 0;
+    padding: 100px;
+    color: white;
+}
 
-        .pricing-container {
-            display: flex;
-            justify-content: center;
-            align-items: stretch;
-            gap: 20px;
-            flex-wrap: wrap;
-        }
+.pricing-container {
+    display: flex;
+    justify-content: center;
+    align-items: stretch;
+    gap: 20px;
+    flex-wrap: wrap;
+}
 
-        .pricing-card {
-            background: white;
-            border-radius: 10px;
-            box-shadow: 0 0 10px rgba(0,0,0,0.1);
-            flex: 1;
-            padding: 20px;
-            text-align: center;
-            transition: 0.3s ease;
-            min-width: 250px;
-            max-width: 320px;
-        }
+/* ★ Pricing Card ★ */
+.pricing-card {
+    background: #262626;
+    border: 1px solid #00E098;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0,224,152,0.15);
+    flex: 1;
+    padding: 20px;
+    text-align: center;
+    transition: 0.3s ease;
+    min-width: 250px;
+    max-width: 320px;
+}
 
-        .pricing-card h2 {
-            text-transform: capitalize;
-            color: #2e7d32;
-        }
+.pricing-card h2 {
+    text-transform: capitalize;
+    color: #00E098;
+}
 
-        .price {
-            font-size: 32px;
-            font-weight: bold;
-            margin: 15px 0;
-            color: #2e7d32;
-            display: inline-block;
-            transition: 0.3s ease;
-        }
+/* Price text */
+.price {
+    font-size: 32px;
+    font-weight: bold;
+    margin: 15px 0;
+    color: #00E098;
+    display: inline-block;
+    transition: 0.3s ease;
+}
 
-        /* Card hover lift */
-        .pricing-card:hover {
-            transform: translateY(-5px);
-            box-shadow: 0 6px 15px rgba(0,0,0,0.2);
-        }
+/* Hover effect */
+.pricing-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 0 15px rgba(0,224,152,0.45);
+}
 
-        /* Price hover effect */
-        .pricing-card:hover .price {
-            transform: scale(1.25);
-            color: #1b5e20;
-            text-shadow: 0 0 10px rgba(46,125,50,0.4);
-        }
+.pricing-card:hover .price {
+    transform: scale(1.25);
+    color: #00ffc4;
+    text-shadow: 0 0 15px rgba(0, 224, 152, 0.5);
+}
 
-        .features {
-            list-style: none;
-            padding: 0;
-            margin: 20px 0;
-        }
+/* List items */
+.features {
+    list-style: none;
+    padding: 0;
+    margin: 20px 0;
+}
 
-        .features li {
-            margin: 8px 0;
-        }
+.features li {
+    margin: 8px 0;
+    color: #d8d8d8;
+}
 
-        .button {
-            background-color: white;
-            padding: 10px 20px;
-            border-radius: 5px;
-            text-decoration: none;
-            display: inline-block;
-            font-weight: bold;
-            border: 1px solid #2e7d32;
-            color: #2e7d32;
-        }
+/* Button */
+.button {
+    background-color: transparent;
+    padding: 10px 20px;
+    border-radius: 5px;
+    text-decoration: none;
+    display: inline-block;
+    font-weight: bold;
+    border: 1px solid #00E098;
+    color: #00E098;
+    transition: 0.3s;
+}
 
-        .button:hover {
-            background-color: #256427;
-            color: white;
-        }
+.button:hover {
+    background-color: #00E098;
+    color: #1E1E1E;
+}
 
-        /* 👑 Highlight middle plan */
-        .pricing-card:nth-child(2) {
-            background-color: #2e7d32;
-            color: white;
-            transform: scale(1.07);
-            border: 2px solid #2e7d32;
-        }
+/* ★ Highlight Middle Plan ★ */
+.pricing-card:nth-child(2) {
+    background: #00E098;
+    color: #1E1E1E;
+    border-color: #00E098;
+    transform: scale(1.07);
+}
 
-        .pricing-card:nth-child(2) h2,
-        .pricing-card:nth-child(2) .price,
-        .pricing-card:nth-child(2) .features li {
-            color: white;
-        }
+.pricing-card:nth-child(2) h2,
+.pricing-card:nth-child(2) .price,
+.pricing-card:nth-child(2) .features li {
+    color: #1E1E1E;
+}
 
-        .pricing-card:nth-child(2) .button {
-            background: white;
-            color: #2e7d32;
-        }
+.pricing-card:nth-child(2) .price {
+    text-shadow: none;
+}
 
-        .pricing-card:nth-child(2) .button:hover {
-            background: #e8e8e8;
-            color: #1b5e20;
-        }
+.pricing-card:nth-child(2) .button {
+    background: #1E1E1E;
+    color: #00E098;
+    border-color: #1E1E1E;
+}
 
-        .pricing-card:nth-child(2):hover {
-            transform: scale(1.1);
-            box-shadow: 0 6px 18px rgba(0,0,0,0.25);
-        }
+.pricing-card:nth-child(2) .button:hover {
+    background: #333;
+    color: #00ffc4;
+}
 
-        @media (max-width: 768px) {
-            .pricing-container {
-                flex-direction: column;
-                align-items: center;
-            }
+.pricing-card:nth-child(2):hover {
+    transform: scale(1.1);
+    box-shadow: 0 0 20px rgba(0,224,152,0.6);
+}
 
-            .pricing-card {
-                width: 80%;
-                max-width: none;
-            }
-        }
+/* Compare Table */
+h1 {
+    text-align: center;
+    color: #00E098;
+    margin: 80px 0 30px;
+}
 
-        h1 {
-            text-align: center;
-            color: #2e7d32;
-            margin: 80px 0 30px;
-        }
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background: #262626;
+    border: 1px solid #00E098;
+    box-shadow: 0 0 10px rgba(0,224,152,0.2);
+    border-radius: 10px;
+    overflow: hidden;
+    color: white;
+}
 
-        table {
-            width: 100%;
-            border-collapse: collapse;
-            background: white;
-            box-shadow: 0 0 10px rgba(0,0,0,0.1);
-            border-radius: 10px;
-            overflow: hidden;
-        }
+th, td {
+    padding: 15px;
+    text-align: center;
+    border-bottom: 1px solid #333;
+}
 
-        th, td {
-            padding: 15px;
-            text-align: center;
-            border-bottom: 1px solid #ddd;
-        }
+th {
+    background-color: #00E098;
+    color: white;
+    font-size: 18px;
+}
 
-        th {
-            background-color: #2e7d32;
-            color: white;
-            font-size: 18px;
-        }
+tr:nth-child(even) {
+    background-color: #1b1b1b;
+}
 
-        tr:nth-child(even) {
-            background-color: #f2f2f2;
-        }
+/* Indicators */
+.yes {
+    color: #00E098;
+    font-weight: bold;
+}
 
-        .yes {
-            color: #2e7d32;
-            font-weight: bold;
-        }
+.no {
+    color: #888;
+}
 
-        .no {
-            color: #888;
-        }
+.coming {
+    color: #bbb;
+    font-style: italic;
+}
 
-        .coming {
-            color: #999;
-            font-style: italic;
-        }
+.price-table {
+    font-weight: bold;
+    font-size: 20px;
+}
 
-        .price-table {
-            font-weight: bold;
-            font-size: 20px;
-        }
+@media (max-width: 768px) {
+    table {
+        font-size: 14px;
+    }
+}
 
-        @media (max-width: 768px) {
-            table {
-                font-size: 14px;
-            }
-        }
     </style>
 </head>
 <body>

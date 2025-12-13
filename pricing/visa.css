@@ -4,7 +4,7 @@ body {
     display: flex;
     justify-content: center;
     align-items: center;
-    height: 100vh;
+    height: 90vh;
 }
 
 /* layout: card left, form right */
@@ -22,6 +22,7 @@ body {
     position: relative;
     perspective: 1000px;
     flex-shrink: 0;
+    margin-top: 0;
 }
 
 .card-face {
@@ -111,10 +112,12 @@ form {
     display: flex;
     flex-direction: column;
     gap: 14px;
+    margin-top: 100px;
 }
 
 label {
     color: white;
+    opacity: 0.7;
     font-size: 14px;
 }
 
@@ -135,6 +138,7 @@ button {
     background: #2563eb;
     color: white;
     cursor: pointer;
+    font-weight: 500;
 }
 
 button:hover {
@@ -144,9 +148,39 @@ button:hover {
 #error {
     color: rgb(255, 80, 80);
     margin-top: -5px;
+    text-align: center; 
 }
 
 #success {
     color: rgb(90, 255, 120);
     margin-top: -5px;
+    text-align: left; 
+    padding-left: 60px;
+}
+
+.left{
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+    align-content: center;
+    justify-content: center;
+}
+
+
+.billing-header {
+    display: flex;
+    gap: 40px;
+    color: white;
+}
+
+.bh-label {
+    font-size: 12px;
+    opacity: 0.6;
+    letter-spacing: 1px;
+}
+
+.bh-value {
+    font-size: 22px;
+    color: #00E098;
+    font-weight: bold;
 }
