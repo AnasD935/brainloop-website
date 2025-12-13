@@ -8,7 +8,7 @@
 </head>
 <body>
      <div id="bar">
-        
+
         <ul class="barList">
             <li><img src="../../img/logoWhite.png" width="50px" height="50px"></li>
             <li>Courses</li>
@@ -77,13 +77,13 @@
             </div>
             <div class="lesson-nav">
 
-                <a class="prev-btn">
+                <button id="completeBtn" class="prev-btn" action="post"
+                >
                     <img src="../../img/correct%20icon.png" height="25px" width="25px">
-                     Complete
-                </a>
+                    Complete
+                </button>
                 <a href="variable.html" class="next-btn">Next Lesson ▶</a>
             </div>
-
 
         </div>
         <div class="navigate">
@@ -97,12 +97,82 @@
             </ul>
         </div>
     </div>
-    
-    
 
-   
+     <script>
+         document.addEventListener('DOMContentLoaded', function() {
+             const completeBtn = document.getElementById('completeBtn');
+             if (completeBtn) {
+                 completeBtn.addEventListener('click', async function(e) {
+                     e.preventDefault();
+                     try {
+                         const lessonId = 1; // Current lesson ID
+                         const nextPage = 'variable.html'; // Next page after completion
+
+                         console.log('Sending request...');
+
+                         const response = await fetch('/web-fall-project/courses/api/lesson_complete.php', {
+                             method: 'POST',
+                             headers: {
+                                 'Content-Type': 'application/x-www-form-urlencoded',
+                             },
+                             credentials: 'same-origin', // Important for sending session cookies
+                             body: `lesson_id=${lessonId}&next_page=${encodeURIComponent(nextPage)}`
+                         });
+
+                         const responseText = await response.text();
+                         console.log('Lesson completion response:', responseText);
+                         
+                         // Check course completion status
+                         try {
+                             // The backend will get the user ID from the session
+                             const completionCheck = await fetch('/web-fall-project/courses/api/check_course_completion.php', {
+                                 method: 'POST',
+                                 headers: {
+                                     'Content-Type': 'application/x-www-form-urlencoded',
+                                 },
+                                 credentials: 'same-origin'
+                             });
+                             
+                             const completionData = await completionCheck.json();
+                             console.log('Course completion status:', completionData);
+                             
+                             if (completionData.success && completionData.completed) {
+                                 // If course is completed, show a special message
+                                 alert('Congratulations! You have completed the entire course!');
+                                 // You can add additional actions here, like showing a certificate
+                             }
+                         } catch (error) {
+                             console.error('Error checking course completion:', error);
+                             // Don't block the user if there's an error checking completion
+                         }
+                         let data;
+                         try {
+                             data = JSON.parse(responseText);
+                         } catch (e) {
+                             console.error('Failed to parse JSON:', e);
+                             throw new Error('Invalid response from server');
+                         }
+
+                         if (data.status === 'success') {
+                             alert('Lesson completed successfully!');
+                             if (data.redirect) {
+                                 window.location.href = data.redirect;
+                             }
+                         } else {
+                             throw new Error(data.message || 'Failed to complete lesson');
+                         }
+                     } catch (error) {
+                         console.error('Error:', error);
+                         alert('Error: ' + error.message);
+                     }
+                 });
+             }
+         });
+     </script>
+
 </body>
 <footer style="text-align: center; margin-block: 50px;">
+    2025 Python Basics — Learn, Build, and Have Fun
     © 2025 Python Basics — Learn, Build, and Have Fun
 </footer>
 <script src="../../lesson/chat-widget.js"></script>

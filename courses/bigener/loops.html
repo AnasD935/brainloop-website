@@ -204,10 +204,10 @@ I will never stop 😈
 
         <div class="lesson-nav">
             <a href="if_statment.html" class="prev-btn">◀ Previous Lesson</a>
-            <a class="prev-btn">
+            <button id="completeBtn" class="prev-btn">
                 <img src="../../img/correct%20icon.png" height="25px" width="25px">
                 Complete
-            </a>
+            </button>
             <a href="lists.html" class="next-btn">Next Lesson ▶</a>
         </div>
     </div>
@@ -236,4 +236,57 @@ I will never stop 😈
     © 2025 Python Basics — Learn, Build, and Have Fun
 </footer>
 <script src="../../lesson/chat-widget.js"></script>
+<script>
+    document.addEventListener('DOMContentLoaded', function() {
+        const completeBtn = document.getElementById('completeBtn');
+        if (completeBtn) {
+            completeBtn.addEventListener('click', async function(e) {
+                e.preventDefault();
+                const button = this;
+                button.disabled = true;
+                button.innerHTML = '<img src="../../img/loading.gif" height="25px" width="25px"> Processing...';
+
+                const lessonId = 5; // Current lesson ID for loops.html
+                const nextPage = 'lists.html'; // Next lesson
+
+                try {
+                    const response = await fetch('/web-fall-project/courses/api/lesson_complete.php', {
+                        method: 'POST',
+                        headers: {
+                            'Content-Type': 'application/x-www-form-urlencoded',
+                        },
+                        credentials: 'same-origin',
+                        body: `lesson_id=${lessonId}&next_page=${encodeURIComponent(nextPage)}`
+                    });
+
+                    const responseText = await response.text();
+                    console.log('Response:', responseText);
+
+                    let data;
+                    try {
+                        data = JSON.parse(responseText);
+                    } catch (e) {
+                        console.error('Failed to parse JSON:', e);
+                        throw new Error('Invalid response from server');
+                    }
+
+                    if (data.status === 'success') {
+                        alert('Lesson completed successfully!');
+                        if (data.redirect) {
+                            window.location.href = data.redirect;
+                        }
+                    } else {
+                        throw new Error(data.message || 'Failed to complete lesson');
+                    }
+                } catch (error) {
+                    console.error('Error:', error);
+                    alert('Error: ' + error.message);
+                } finally {
+                    button.disabled = false;
+                    button.innerHTML = '<img src="../../img/correct%20icon.png" height="25px" width="25px"> Complete';
+                }
+            });
+        }
+    });
+</script>
 </html>
