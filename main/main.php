@@ -98,23 +98,25 @@ $conn->close();
     </div>
 
     <div id="courseContent">
-
+    <!-- Beginner -->
+    <a href="../courses/bigener/intro.html" class="course-link">
         <div class="course">
             <div class="left">
                 <div style="font-size: 14px; margin: 13px 47px 0px 0px;">COURSE</div>
-                <div style="font-size: 20px; margin: 10px 0px 0px 6px;">Bigenner</div>
+                <div style="font-size: 20px; margin: 10px 0px 0px 6px;">Beginner</div>
                 <img src="../img/arrow.png" height="60" width="40">
             </div>
             <div class="right">
-                <p style="padding-left: 10px;">
-                    Learn the fundamentals of Python, Perfect for absolute beginners!
-                </p>
+                <p style="padding-left: 10px;">Learn the fundamentals of Python, perfect for absolute beginners!</p>
                 <div class="course-progress">
-                    <div class="course-progress-fill" style="width: 40%;"></div>
+                    <div id="beginnerProgressFill" class="course-progress-fill"></div>
                 </div>
-                <div class="course-progress-text">40% completed</div>
+                <div id="beginnerProgressText" class="course-progress-text">0/0 completed</div>
             </div>
         </div>
+    </a>
+
+
         <div class="course">
             <div class="left">
                 <div style="font-size: 14px; margin: 13px 47px 0px 0px;">COURSE</div>
@@ -183,6 +185,37 @@ $conn->close();
     </div>
 
    <script src="script.js"></script>
+   <script>
+document.addEventListener('DOMContentLoaded', () => {
+    const courses = [
+        { id: 1, fillId: 'beginnerProgressFill', textId: 'beginnerProgressText' },
+        { id: 2, fillId: 'intermediateProgressFill', textId: 'intermediateProgressText' },
+        { id: 3, fillId: 'professionalProgressFill', textId: 'professionalProgressText' }
+    ];
+
+    courses.forEach(course => {
+        fetch('/web-fall-project/courses/api/check_course_completion.php', {
+            method: 'POST',
+            credentials: 'same-origin',
+            headers: { 'Content-Type': 'application/x-www-form-urlencoded' },
+            body: `course_id=${course.id}`
+        })
+        .then(res => res.json())
+        .then(data => {
+            if (!data.success) return;
+            const fill = document.getElementById(course.fillId);
+            const text = document.getElementById(course.textId);
+            fill.style.width = data.progress.percentage + '%';
+            text.textContent = `${data.progress.completed}/${data.progress.total} completed`;
+
+            if (data.completed) {
+                console.log(`🎉 Course ${course.id} completed`);
+            }
+        })
+        .catch(err => console.error('Error fetching course progress:', err));
+    });
+});
+</script>
 
 </div>
 </body>

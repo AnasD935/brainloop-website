@@ -1,0 +1,23 @@
+[14-Dec-2025 00:54:39 Europe/Berlin] === Course Completion Check ===
+[14-Dec-2025 00:54:39 Europe/Berlin] Time: 2025-12-14 00:54:39
+[14-Dec-2025 00:54:39 Europe/Berlin] POST Data: Array
+(
+)
+
+[14-Dec-2025 00:54:39 Europe/Berlin] Checking course completion for User ID: 7, Course ID: 1
+[14-Dec-2025 00:54:39 Europe/Berlin] Total lessons: 9, Completed: 3
+[14-Dec-2025 00:54:39 Europe/Berlin] Response: Array
+(
+    [success] => 1
+    [completed] => 
+    [message] => Not all lessons are completed yet.
+    [progress] => Array
+        (
+            [completed] => 3
+            [total] => 9
+        )
+
+)
+
+[14-Dec-2025 00:54:39 Europe/Berlin] =====================
+
