@@ -116,7 +116,7 @@ $conn->close();
         </div>
     </a>
 
-
+    <a href="../courses/intermediate/function.html" class="course-link">
         <div class="course">
             <div class="left">
                 <div style="font-size: 14px; margin: 13px 47px 0px 0px;">COURSE</div>
@@ -128,29 +128,35 @@ $conn->close();
                     Strengthen your logic and coding skills by solving real challenges!
                 </p>
                 <div class="course-progress">
-                    <div class="course-progress-fill" style="width: 0%;"></div>
+                    <div id="intermediateProgressFill" class="course-progress-fill"></div>
                 </div>
-                <div class="course-progress-text">0% completed</div>
+                <div id="intermediateProgressText" class="course-progress-text">0% completed</div>
             </div>
         </div>
+    </a>
+
+        <a href="../courses/pro/oop.html" class="course-link">
         <div class="course">
             <div class="left">
                 <div style="font-size: 14px; margin: 13px 47px 0px 0px;">COURSE</div>
                 <div style="font-size: 20px; margin-top: 10px;">Professional</div>
-                <img  src="../img/arrow.png" height="60" width="40">
+                <img src="../img/arrow.png" height="60" width="40">
             </div>
             <div class="right">
                 <p style="padding-left: 10px;">
                     Master advanced Python concepts to prepare for professional development!
                 </p>
                 <div class="course-progress">
-                    <div class="course-progress-fill" style="width: 0%;"></div>
+                    <!-- Added ID for JS -->
+                    <div id="professionalProgressFill" class="course-progress-fill"></div>
                 </div>
-                <div class="course-progress-text">0% completed</div>
+                <div id="professionalProgressText" class="course-progress-text">0% completed</div>
             </div>
         </div>
-    </div>
+    </a>
 
+    </div>
+    
     <div id="dashBoard">
         <div class="hex">
 
@@ -193,28 +199,33 @@ document.addEventListener('DOMContentLoaded', () => {
         { id: 3, fillId: 'professionalProgressFill', textId: 'professionalProgressText' }
     ];
 
-    courses.forEach(course => {
-        fetch('/web-fall-project/courses/api/check_course_completion.php', {
-            method: 'POST',
-            credentials: 'same-origin',
-            headers: { 'Content-Type': 'application/x-www-form-urlencoded' },
-            body: `course_id=${course.id}`
-        })
-        .then(res => res.json())
-        .then(data => {
-            if (!data.success) return;
+    fetch('/web-fall-project/courses/api/check_course_completion.php', {
+        method: 'POST',
+        credentials: 'same-origin',
+        headers: { 'Content-Type': 'application/x-www-form-urlencoded' }
+    })
+    .then(res => res.json())
+    .then(data => {
+        if (!data.success) return;
+
+        courses.forEach(course => {
+            const courseData = data.progress[course.id];
+            if (!courseData) return;
+
             const fill = document.getElementById(course.fillId);
             const text = document.getElementById(course.textId);
-            fill.style.width = data.progress.percentage + '%';
-            text.textContent = `${data.progress.completed}/${data.progress.total} completed`;
 
-            if (data.completed) {
+            fill.style.width = courseData.percentage + '%';
+            text.textContent = `${courseData.percentage}% completed`;
+
+            if (courseData.completed_all) {
                 console.log(`🎉 Course ${course.id} completed`);
             }
-        })
-        .catch(err => console.error('Error fetching course progress:', err));
-    });
+        });
+    })
+    .catch(err => console.error('Error fetching course progress:', err));
 });
+
 </script>
 
 </div>
