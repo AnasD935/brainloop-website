@@ -72,34 +72,25 @@ $conn->close();
     <img id="profile" src="/web-fall-project/img/user.png" height="35" width="35" style="margin: 8px 24px 8px 0px;">
 </div>
 <div id="content">
-    <!-- <div id="leftContent">
-
-    </div> -->
 
     <div class="progress">
         <div class="road">
-            <div class="dot">
-
-            </div>
-
+            <div class="dot"></div>
         </div>
         <div class="road">
             <div class="dot">
                 <img src="/web-fall-project/img/lock.png" width="13px" height="16px">
             </div>
-
         </div>
         <div class="road">
             <div class="dot">
                 <img src="/web-fall-project/img/lock.png" width="13px" height="16px">
             </div>
-
         </div>
     </div>
 
     <div id="courseContent">
-    <!-- Beginner -->
-    <a href="../courses/bigener/intro.html" class="course-link">
+        <a href="../courses/bigener/intro.html" class="course-link">
         <div class="course">
             <div class="left">
                 <div style="font-size: 14px; margin: 13px 47px 0px 0px;">COURSE</div>
@@ -114,9 +105,9 @@ $conn->close();
                 <div id="beginnerProgressText" class="course-progress-text">0/0 completed</div>
             </div>
         </div>
-    </a>
+        </a>
 
-    <a href="../courses/intermediate/function.html" class="course-link">
+        <a href="../courses/intermediate/function.html" class="course-link">
         <div class="course">
             <div class="left">
                 <div style="font-size: 14px; margin: 13px 47px 0px 0px;">COURSE</div>
@@ -133,7 +124,7 @@ $conn->close();
                 <div id="intermediateProgressText" class="course-progress-text">0% completed</div>
             </div>
         </div>
-    </a>
+        </a>
 
         <a href="../courses/pro/oop.html" class="course-link">
         <div class="course">
@@ -153,13 +144,11 @@ $conn->close();
                 <div id="professionalProgressText" class="course-progress-text">0% completed</div>
             </div>
         </div>
-    </a>
-
+        </a>
     </div>
     
     <div id="dashBoard">
         <div class="hex">
-
             <!-- Outer hex layers -->
             <div class="skillHex" style="background:gray; width:210px; height:182px;"></div>
             <div class="skillHex" style="background:white; width:205px; height:177px; margin-top:2px;"></div>
@@ -192,42 +181,49 @@ $conn->close();
 
    <script src="script.js"></script>
    <script>
-document.addEventListener('DOMContentLoaded', () => {
-    const courses = [
-        { id: 1, fillId: 'beginnerProgressFill', textId: 'beginnerProgressText' },
-        { id: 2, fillId: 'intermediateProgressFill', textId: 'intermediateProgressText' },
-        { id: 3, fillId: 'professionalProgressFill', textId: 'professionalProgressText' }
-    ];
+    document.addEventListener('DOMContentLoaded', () => {
+        const courses = [
+            { id: 1, fillId: 'beginnerProgressFill', textId: 'beginnerProgressText', linkSelector: '.course-link:nth-child(1)', lockSelector: '.progress .road:nth-child(1) img' },
+            { id: 2, fillId: 'intermediateProgressFill', textId: 'intermediateProgressText', linkSelector: '.course-link:nth-child(2)', lockSelector: '.progress .road:nth-child(2) img' },
+            { id: 3, fillId: 'professionalProgressFill', textId: 'professionalProgressText', linkSelector: '.course-link:nth-child(3)', lockSelector: '.progress .road:nth-child(3) img' }
+        ];
 
-    fetch('/web-fall-project/courses/api/check_course_completion.php', {
-        method: 'POST',
-        credentials: 'same-origin',
-        headers: { 'Content-Type': 'application/x-www-form-urlencoded' }
-    })
-    .then(res => res.json())
-    .then(data => {
-        if (!data.success) return;
+        fetch('/web-fall-project/courses/api/check_course_completion.php', {
+            method: 'POST',
+            credentials: 'same-origin',
+            headers: { 'Content-Type': 'application/x-www-form-urlencoded' }
+        })
+        .then(res => res.json())
+        .then(data => {
+            if (!data.success) return;
 
-        courses.forEach(course => {
-            const courseData = data.progress[course.id];
-            if (!courseData) return;
+            courses.forEach((course, index) => {
+                const courseData = data.progress[course.id];
+                if (!courseData) return;
 
-            const fill = document.getElementById(course.fillId);
-            const text = document.getElementById(course.textId);
+                const fill = document.getElementById(course.fillId);
+                const text = document.getElementById(course.textId);
+                fill.style.width = courseData.percentage + '%';
+                text.textContent = `${courseData.percentage}% completed`;
 
-            fill.style.width = courseData.percentage + '%';
-            text.textContent = `${courseData.percentage}% completed`;
+                // Remove lock only if the **previous course** is completed
+                if (index === 0 || data.progress[courses[index - 1].id].completed_all) {
+                    const lock = document.querySelector(course.lockSelector);
+                    if (lock) lock.style.display = 'none';
 
-            if (courseData.completed_all) {
-                console.log(`🎉 Course ${course.id} completed`);
-            }
-        });
-    })
-    .catch(err => console.error('Error fetching course progress:', err));
-});
-
-</script>
-
+                    // Enable the link
+                    const link = document.querySelector(course.linkSelector);
+                    if (link) link.style.pointerEvents = 'auto';
+                } else {
+                    // Disable the link if previous course not completed
+                    const link = document.querySelector(course.linkSelector);
+                    if (link) link.style.pointerEvents = 'none';
+                }
+            });
+        })
+        .catch(err => console.error('Error fetching course progress:', err));
+    });
+    </script>
 </div>
 </body>
 </html>

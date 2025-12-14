@@ -1,42 +1,58 @@
 <?php
 error_reporting(E_ALL);
 ini_set('display_errors', 1);
-global $conn;
-require 'db.php';
+
 session_start();
+require 'db.php';
 
-$emailError = "";
-$passwordError = "";
+$loginError = "";
 
-if ($_SERVER["REQUEST_METHOD"] == "POST") {
+if ($_SERVER["REQUEST_METHOD"] === "POST") {
 
-    $email = trim($_POST['email']);
-    $password = $_POST['password'];
+    $email    = trim($_POST['login_email'] ?? '');
+    $password = $_POST['login_password'] ?? '';
 
-    // Check if email exists
-    $stmt = $conn->prepare("SELECT id, password, name FROM users WHERE email=?");
+    if ($email === '' || $password === '') {
+        header("Location: wellcome.php?error=1");
+        exit;
+    }
+
+    $stmt = $conn->prepare("
+        SELECT id, password, name, is_subscriber
+        FROM users
+        WHERE email = ?
+        LIMIT 1
+    ");
     $stmt->bind_param("s", $email);
     $stmt->execute();
     $stmt->store_result();
 
-    if ($stmt->num_rows == 1) {
-        // Email exists, check password
-        $stmt->bind_result($id, $hashed_password, $name);
-        $stmt->fetch();
-
-        if (password_verify($password, $hashed_password)) {
-            // Login success
-            $_SESSION['user_id'] = $id;
-            $_SESSION['name'] = $name;
-            header("Location: /web-fall-project/pricing/pricing.html");
-            exit;
-        } else {
-            // Password incorrect
-            $passwordError = "Incorrect password.";
-        }
-    } else {
-        // Email not found
-        $emailError = "Email not found.";
+    // ❌ Email not found
+    if ($stmt->num_rows !== 1) {
+        header("Location: wellcome.php?error=1");
+        exit;
     }
+
+    $stmt->bind_result($id, $hashed_password, $name, $is_subscriber);
+    $stmt->fetch();
+
+    // ❌ Wrong password
+    if (!password_verify($password, $hashed_password)) {
+        header("Location: wellcome.php?error=1");
+        exit;
+    }
+
+    // ✅ LOGIN SUCCESS
+    $_SESSION['user_id']       = $id;
+    $_SESSION['name']          = $name;
+    $_SESSION['is_subscriber'] = (int)$is_subscriber;
+
+    // ✅ ROUTING LOGIC (ALL HERE)
+    if ((int)$is_subscriber === 1) {
+        header("Location: /web-fall-project/main/main.php");
+    } else {
+        header("Location: /web-fall-project/pricing/pricing.html");
+    }
+    exit;
 }
 ?>

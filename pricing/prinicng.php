@@ -20,17 +20,29 @@ if ($duration === null) die("Invalid plan.");
 
 // Handle form submission: this runs only after JS validated the card and called form.submit()
 if ($_SERVER['REQUEST_METHOD'] === 'POST') {
-    // Server-side validation is minimal because JS already validated
+    // Insert payment
     $stmt = $conn->prepare("INSERT INTO payment (user_id, amount, duration_months) VALUES (?, ?, ?)");
     $stmt->bind_param("idi", $user_id, $amount, $duration);
+
     if ($stmt->execute()) {
-        header("Location: success_payment.php");
+        $stmt->close();
+
+        // Update subscriber status
+        $update = $conn->prepare("UPDATE users SET is_subscriber = 1 WHERE id = ?");
+        $update->bind_param("i", $user_id);
+        $update->execute();
+        $update->close();
+
+        $_SESSION['is_subscriber'] = 1;
+        header("Location: /web-fall-project/main/main.php");
         exit();
+
     } else {
         $error = "Database error: " . $conn->error;
     }
 }
 ?>
+
 <!DOCTYPE html>
 <html lang="en">
 <head>

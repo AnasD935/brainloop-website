@@ -382,3 +382,187 @@
 )
 
 [2025-12-14 18:49:50] Success: User 7 completed lesson 27
+[2025-12-14 19:15:44] === New Request ===
+[2025-12-14 19:15:44] POST data: Array
+(
+    [lesson_id] => 1
+    [next_page] => variable.html
+)
+
+[2025-12-14 19:15:44] Success: User 7 completed lesson 1
+[2025-12-14 19:15:47] === New Request ===
+[2025-12-14 19:15:47] POST data: Array
+(
+    [lesson_id] => 2
+    [next_page] => input.html
+)
+
+[2025-12-14 19:15:47] Success: User 7 completed lesson 2
+[2025-12-14 19:15:50] === New Request ===
+[2025-12-14 19:15:50] POST data: Array
+(
+    [lesson_id] => 3
+    [next_page] => if_statment.html
+)
+
+[2025-12-14 19:15:50] Success: User 7 completed lesson 3
+[2025-12-14 19:15:53] === New Request ===
+[2025-12-14 19:15:53] POST data: Array
+(
+    [lesson_id] => 4
+    [next_page] => loops.html
+)
+
+[2025-12-14 19:15:53] Success: User 7 completed lesson 4
+[2025-12-14 19:15:56] === New Request ===
+[2025-12-14 19:15:56] POST data: Array
+(
+    [lesson_id] => 5
+    [next_page] => lists.html
+)
+
+[2025-12-14 19:15:56] Success: User 7 completed lesson 5
+[2025-12-14 19:16:00] === New Request ===
+[2025-12-14 19:16:00] POST data: Array
+(
+    [lesson_id] => 6
+    [next_page] => tuples.html
+)
+
+[2025-12-14 19:16:00] Success: User 7 completed lesson 6
+[2025-12-14 19:16:03] === New Request ===
+[2025-12-14 19:16:03] POST data: Array
+(
+    [lesson_id] => 7
+    [next_page] => dictionary.html
+)
+
+[2025-12-14 19:16:03] Success: User 7 completed lesson 7
+[2025-12-14 19:16:29] === New Request ===
+[2025-12-14 19:16:29] POST data: Array
+(
+    [lesson_id] => 9
+    [next_page] => /web-fall-project/main/main.php
+)
+
+[2025-12-14 19:16:29] Success: User 7 completed lesson 9
+[2025-12-14 19:18:51] === New Request ===
+[2025-12-14 19:18:51] POST data: Array
+(
+    [lesson_id] => 7
+    [next_page] => sets.html
+)
+
+[2025-12-14 19:18:51] Success: User 7 completed lesson 7
+[2025-12-14 19:18:56] === New Request ===
+[2025-12-14 19:18:56] POST data: Array
+(
+    [lesson_id] => 9
+    [next_page] => #
+)
+
+[2025-12-14 19:18:56] Success: User 7 completed lesson 9
+[2025-12-14 19:18:59] === New Request ===
+[2025-12-14 19:18:59] POST data: Array
+(
+    [lesson_id] => 9
+    [next_page] => #
+)
+
+[2025-12-14 19:18:59] Success: User 7 completed lesson 9
+[2025-12-14 19:20:12] === New Request ===
+[2025-12-14 19:20:12] POST data: Array
+(
+    [lesson_id] => 8
+    [next_page] => dictionary.html
+)
+
+[2025-12-14 19:20:12] Success: User 7 completed lesson 8
+[2025-12-14 19:20:17] === New Request ===
+[2025-12-14 19:20:17] POST data: Array
+(
+    [lesson_id] => 9
+    [next_page] => /web-fall-project/main/main.php
+)
+
+[2025-12-14 19:20:17] Success: User 7 completed lesson 9
+[2025-12-14 19:30:49] === New Request ===
+[2025-12-14 19:30:49] POST data: Array
+(
+    [lesson_id] => 9
+    [next_page] => /web-fall-project/main/main.php
+)
+
+[2025-12-14 19:30:49] Success: User 7 completed lesson 9
+[2025-12-14 19:30:54] === New Request ===
+[2025-12-14 19:30:54] POST data: Array
+(
+    [lesson_id] => 10
+    [next_page] => recursion.html
+)
+
+[2025-12-14 19:30:54] Success: User 7 completed lesson 10
+[2025-12-14 19:30:58] === New Request ===
+[2025-12-14 19:30:58] POST data: Array
+(
+    [lesson_id] => 11
+    [next_page] => file.html
+)
+
+[2025-12-14 19:30:58] Success: User 7 completed lesson 11
+[2025-12-14 19:31:02] === New Request ===
+[2025-12-14 19:31:02] POST data: Array
+(
+    [lesson_id] => 12
+    [next_page] => linkedlist.html
+)
+
+[2025-12-14 19:31:02] Success: User 7 completed lesson 12
+[2025-12-14 19:31:05] === New Request ===
+[2025-12-14 19:31:05] POST data: Array
+(
+    [lesson_id] => 13
+    [next_page] => doubly_linked_list.html
+)
+
+[2025-12-14 19:31:05] Success: User 7 completed lesson 13
+[2025-12-14 19:31:08] === New Request ===
+[2025-12-14 19:31:08] POST data: Array
+(
+    [lesson_id] => 14
+    [next_page] => stack.html
+)
+
+[2025-12-14 19:31:08] Success: User 7 completed lesson 14
+[2025-12-14 19:31:11] === New Request ===
+[2025-12-14 19:31:11] POST data: Array
+(
+    [lesson_id] => 15
+    [next_page] => queue.html
+)
+
+[2025-12-14 19:31:11] Success: User 7 completed lesson 15
+[2025-12-14 19:31:14] === New Request ===
+[2025-12-14 19:31:14] POST data: Array
+(
+    [lesson_id] => 16
+    [next_page] => sorting.html
+)
+
+[2025-12-14 19:31:15] Success: User 7 completed lesson 16
+[2025-12-14 19:31:19] === New Request ===
+[2025-12-14 19:31:19] POST data: Array
+(
+    [lesson_id] => 17
+    [next_page] => /web-fall-project/main/main.php
+)
+
+[2025-12-14 19:31:19] Success: User 7 completed lesson 17
+[2025-12-14 21:34:08] === New Request ===
+[2025-12-14 21:34:08] POST data: Array
+(
+    [lesson_id] => 9
+    [next_page] => /web-fall-project/main/main.php
+)
+
+[2025-12-14 21:34:08] Success: User 7 completed lesson 9
