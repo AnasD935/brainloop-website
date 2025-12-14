@@ -23,7 +23,6 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
     // Insert payment
     $stmt = $conn->prepare("INSERT INTO payment (user_id, amount, duration_months) VALUES (?, ?, ?)");
     $stmt->bind_param("idi", $user_id, $amount, $duration);
-<<<<<<< HEAD
 
     if ($stmt->execute()) {
         $stmt->close();
@@ -38,19 +37,6 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
         header("Location: /web-fall-project/main/main.php");
         exit();
 
-=======
-        if ($stmt->execute()) {
-        // Update user's subscription status
-        $updateStmt = $conn->prepare("UPDATE users SET is_subscriber = 1 WHERE id = ?");
-        $updateStmt->bind_param("i", $user_id);
-        if ($updateStmt->execute()) {
-            header("Location: success_payment.php");
-            exit();
-        } else {
-            $error = "Payment processed but failed to update subscription status: " . $conn->error;
-        }
-        $updateStmt->close();
->>>>>>> 274ff9a199eaa30623def0e64f4ef9ada249a1fc
     } else {
         $error = "Payment processing failed: " . $conn->error;
     }
