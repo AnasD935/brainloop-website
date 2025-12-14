@@ -1,281 +1,384 @@
-[2025-12-14 00:06:30] === New Request ===
-[2025-12-14 00:06:30] POST data: Array
-(
-    [lesson_id] => 9
-    [next_page] => #
-)
-
-[2025-12-14 00:06:30] Success: User 8 completed lesson 9
-[2025-12-14 00:06:43] === New Request ===
-[2025-12-14 00:06:43] POST data: Array
-(
-    [lesson_id] => 8
-    [next_page] => sets.html
-)
-
-[2025-12-14 00:06:43] Success: User 8 completed lesson 8
-[2025-12-14 00:09:54] === New Request ===
-[2025-12-14 00:09:54] POST data: Array
-(
-    [lesson_id] => 9
-    [next_page] => #
-)
-
-[2025-12-14 00:09:54] Success: User 8 completed lesson 9
-[2025-12-14 00:09:58] === New Request ===
-[2025-12-14 00:09:58] POST data: Array
-(
-    [lesson_id] => 9
-    [next_page] => #
-)
-
-[2025-12-14 00:09:58] Success: User 8 completed lesson 9
-[2025-12-14 00:11:54] === New Request ===
-[2025-12-14 00:11:54] POST data: Array
-(
-    [lesson_id] => 1
-    [next_page] => variable.html
-)
-
-[2025-12-14 00:11:54] Success: User 8 completed lesson 1
-[2025-12-14 00:12:08] === New Request ===
-[2025-12-14 00:12:08] POST data: Array
+[2025-12-13 23:56:59] === New Request ===
+[2025-12-13 23:56:59] POST data: Array
 (
     [lesson_id] => 2
     [next_page] => input.html
 )
 
-[2025-12-14 00:12:08] Success: User 8 completed lesson 2
-[2025-12-14 00:12:41] === New Request ===
-[2025-12-14 00:12:41] POST data: Array
+[2025-12-13 23:57:00] Success: User 7 completed lesson 2
+[2025-12-13 23:57:05] === New Request ===
+[2025-12-13 23:57:05] POST data: Array
 (
     [lesson_id] => 3
     [next_page] => if_statment.html
 )
 
-[2025-12-14 00:12:41] Success: User 8 completed lesson 3
-[2025-12-14 00:12:44] === New Request ===
-[2025-12-14 00:12:44] POST data: Array
+[2025-12-13 23:57:05] Success: User 7 completed lesson 3
+[2025-12-14 00:54:38] === New Request ===
+[2025-12-14 00:54:38] POST data: Array
+(
+    [lesson_id] => 1
+    [next_page] => variable.html
+)
+
+[2025-12-14 00:54:38] Success: User 7 completed lesson 1
+[2025-12-14 01:10:15] === New Request ===
+[2025-12-14 01:10:15] POST data: Array
 (
     [lesson_id] => 4
     [next_page] => loops.html
 )
 
-[2025-12-14 00:12:44] Success: User 8 completed lesson 4
-[2025-12-14 00:12:46] === New Request ===
-[2025-12-14 00:12:46] POST data: Array
+[2025-12-14 01:10:15] Success: User 7 completed lesson 4
+[2025-12-14 01:21:57] === New Request ===
+[2025-12-14 01:21:57] POST data: Array
 (
     [lesson_id] => 5
     [next_page] => lists.html
 )
 
-[2025-12-14 00:12:46] Success: User 8 completed lesson 5
-[2025-12-14 00:12:48] === New Request ===
-[2025-12-14 00:12:48] POST data: Array
+[2025-12-14 01:21:57] Success: User 7 completed lesson 5
+[2025-12-14 01:22:02] === New Request ===
+[2025-12-14 01:22:02] POST data: Array
 (
     [lesson_id] => 6
     [next_page] => tuples.html
 )
 
-[2025-12-14 00:12:48] Success: User 8 completed lesson 6
-[2025-12-14 00:12:51] === New Request ===
-[2025-12-14 00:12:51] POST data: Array
+[2025-12-14 01:22:02] Success: User 7 completed lesson 6
+[2025-12-14 14:50:03] === New Request ===
+[2025-12-14 14:50:03] POST data: Array
+(
+    [lesson_id] => 1
+    [next_page] => variable.html
+)
+
+[2025-12-14 14:50:04] Success: User 7 completed lesson 1
+[2025-12-14 16:14:19] === New Request ===
+[2025-12-14 16:14:19] POST data: Array
+(
+    [lesson_id] => 10
+    [next_page] => recursion.html
+)
+
+[2025-12-14 16:14:19] Success: User 7 completed lesson 10
+[2025-12-14 16:16:36] === New Request ===
+[2025-12-14 16:16:36] POST data: Array
+(
+    [lesson_id] => 11
+    [next_page] => file.html
+)
+
+[2025-12-14 16:16:36] Success: User 7 completed lesson 11
+[2025-12-14 16:20:08] === New Request ===
+[2025-12-14 16:20:08] POST data: Array
+(
+    [lesson_id] => 12
+    [next_page] => linkedlist.html
+)
+
+[2025-12-14 16:20:08] Success: User 7 completed lesson 12
+[2025-12-14 16:21:43] === New Request ===
+[2025-12-14 16:21:43] POST data: Array
+(
+    [lesson_id] => 13
+    [next_page] => doubly_linked_list.html
+)
+
+[2025-12-14 16:21:43] Success: User 7 completed lesson 13
+[2025-12-14 16:24:37] === New Request ===
+[2025-12-14 16:24:37] POST data: Array
+(
+    [lesson_id] => 14
+    [next_page] => stack.html
+)
+
+[2025-12-14 16:24:37] Success: User 7 completed lesson 14
+[2025-12-14 16:25:48] === New Request ===
+[2025-12-14 16:25:48] POST data: Array
+(
+    [lesson_id] => 15
+    [next_page] => queue.html
+)
+
+[2025-12-14 16:25:48] Success: User 7 completed lesson 15
+[2025-12-14 16:27:27] === New Request ===
+[2025-12-14 16:27:27] POST data: Array
+(
+    [lesson_id] => 15
+    [next_page] => queue.html
+)
+
+[2025-12-14 16:27:27] Success: User 7 completed lesson 15
+[2025-12-14 16:28:24] === New Request ===
+[2025-12-14 16:28:24] POST data: Array
+(
+    [lesson_id] => 15
+    [next_page] => sorting.html
+)
+
+[2025-12-14 16:28:24] Success: User 7 completed lesson 15
+[2025-12-14 16:30:29] === New Request ===
+[2025-12-14 16:30:29] POST data: Array
+(
+    [lesson_id] => 17
+    [next_page] => next_lesson.html
+)
+
+[2025-12-14 16:30:29] Success: User 7 completed lesson 17
+[2025-12-14 16:34:09] === New Request ===
+[2025-12-14 16:34:09] POST data: Array
 (
     [lesson_id] => 7
     [next_page] => dictionary.html
 )
 
-[2025-12-14 00:12:51] Success: User 8 completed lesson 7
-[2025-12-14 00:12:53] === New Request ===
-[2025-12-14 00:12:53] POST data: Array
+[2025-12-14 16:34:10] Success: User 7 completed lesson 7
+[2025-12-14 16:34:13] === New Request ===
+[2025-12-14 16:34:13] POST data: Array
+(
+    [lesson_id] => 8
+    [next_page] => /web-fall-project/main/main.php
+)
+
+[2025-12-14 16:34:13] Success: User 7 completed lesson 8
+[2025-12-14 16:35:35] === New Request ===
+[2025-12-14 16:35:35] POST data: Array
+(
+    [lesson_id] => 17
+    [next_page] => /web-fall-project/main/main.php
+)
+
+[2025-12-14 16:35:35] Success: User 7 completed lesson 17
+[2025-12-14 16:35:52] === New Request ===
+[2025-12-14 16:35:52] POST data: Array
+(
+    [lesson_id] => 15
+    [next_page] => sorting.html
+)
+
+[2025-12-14 16:35:52] Success: User 7 completed lesson 15
+[2025-12-14 16:37:01] === New Request ===
+[2025-12-14 16:37:01] POST data: Array
+(
+    [lesson_id] => 16
+    [next_page] => sorting.html
+)
+
+[2025-12-14 16:37:01] Success: User 7 completed lesson 16
+[2025-12-14 16:37:36] === New Request ===
+[2025-12-14 16:37:36] POST data: Array
+(
+    [lesson_id] => 17
+    [next_page] => /web-fall-project/main/main.php
+)
+
+[2025-12-14 16:37:36] Success: User 7 completed lesson 17
+[2025-12-14 18:01:48] === New Request ===
+[2025-12-14 18:01:48] POST data: Array
+(
+    [lesson_id] => 10
+    [next_page] => oop_constructors.html
+)
+
+[2025-12-14 18:01:48] Success: User 7 completed lesson 10
+[2025-12-14 18:02:26] === New Request ===
+[2025-12-14 18:02:26] POST data: Array
+(
+    [lesson_id] => 18
+    [next_page] => oop_constructors.html
+)
+
+[2025-12-14 18:02:26] Success: User 7 completed lesson 18
+[2025-12-14 18:12:27] === New Request ===
+[2025-12-14 18:12:27] POST data: Array
+(
+    [lesson_id] => 19
+    [next_page] => seter_geter
+)
+
+[2025-12-14 18:12:27] Success: User 7 completed lesson 19
+[2025-12-14 18:12:53] === New Request ===
+[2025-12-14 18:12:53] POST data: Array
+(
+    [lesson_id] => 19
+    [next_page] => seter_geter.html
+)
+
+[2025-12-14 18:12:53] Success: User 7 completed lesson 19
+[2025-12-14 18:16:39] === New Request ===
+[2025-12-14 18:16:39] POST data: Array
+(
+    [lesson_id] => 19
+    [next_page] => seter_geter.html
+)
+
+[2025-12-14 18:16:39] Success: User 7 completed lesson 19
+[2025-12-14 18:17:16] === New Request ===
+[2025-12-14 18:17:16] POST data: Array
+(
+    [lesson_id] => 20
+    [next_page] => method.html
+)
+
+[2025-12-14 18:17:17] Success: User 7 completed lesson 20
+[2025-12-14 18:18:28] === New Request ===
+[2025-12-14 18:18:28] POST data: Array
+(
+    [lesson_id] => 21
+    [next_page] => Destructor.html
+)
+
+[2025-12-14 18:18:28] Success: User 7 completed lesson 21
+[2025-12-14 18:19:11] === New Request ===
+[2025-12-14 18:19:11] POST data: Array
+(
+    [lesson_id] => 21
+    [next_page] => Destructor.html
+)
+
+[2025-12-14 18:19:11] Success: User 7 completed lesson 21
+[2025-12-14 18:20:09] === New Request ===
+[2025-12-14 18:20:09] POST data: Array
+(
+    [lesson_id] => 21
+    [next_page] => Destructor.html
+)
+
+[2025-12-14 18:20:09] Success: User 7 completed lesson 21
+[2025-12-14 18:23:24] === New Request ===
+[2025-12-14 18:23:24] POST data: Array
+(
+    [lesson_id] => 20
+    [next_page] => method.html
+)
+
+[2025-12-14 18:23:24] Success: User 7 completed lesson 20
+[2025-12-14 18:23:37] === New Request ===
+[2025-12-14 18:23:37] POST data: Array
+(
+    [lesson_id] => 21
+    [next_page] => method.html
+)
+
+[2025-12-14 18:23:37] Success: User 7 completed lesson 21
+[2025-12-14 18:25:04] === New Request ===
+[2025-12-14 18:25:04] POST data: Array
+(
+    [lesson_id] => 21
+    [next_page] => method.html
+)
+
+[2025-12-14 18:25:04] Success: User 7 completed lesson 21
+[2025-12-14 18:25:14] === New Request ===
+[2025-12-14 18:25:14] POST data: Array
+(
+    [lesson_id] => 20
+    [next_page] => method.html
+)
+
+[2025-12-14 18:25:14] Success: User 7 completed lesson 20
+[2025-12-14 18:25:17] === New Request ===
+[2025-12-14 18:25:17] POST data: Array
+(
+    [lesson_id] => 21
+    [next_page] => Destructor.html
+)
+
+[2025-12-14 18:25:17] Success: User 7 completed lesson 21
+[2025-12-14 18:26:43] === New Request ===
+[2025-12-14 18:26:43] POST data: Array
+(
+    [lesson_id] => 22
+    [next_page] => Inheritance.html
+)
+
+[2025-12-14 18:26:43] Success: User 7 completed lesson 22
+[2025-12-14 18:29:02] === New Request ===
+[2025-12-14 18:29:02] POST data: Array
+(
+    [lesson_id] => 23
+    [next_page] => Polymorphism.html
+)
+
+[2025-12-14 18:29:02] Success: User 7 completed lesson 23
+[2025-12-14 18:30:20] === New Request ===
+[2025-12-14 18:30:20] POST data: Array
+(
+    [lesson_id] => 24
+    [next_page] => encapsulation.html
+)
+
+[2025-12-14 18:30:20] Success: User 7 completed lesson 24
+[2025-12-14 18:32:49] === New Request ===
+[2025-12-14 18:32:49] POST data: Array
+(
+    [lesson_id] => 25
+    [next_page] => /web-fall-project/main/main.php
+)
+
+[2025-12-14 18:32:49] Success: User 7 completed lesson 25
+[2025-12-14 18:41:29] === New Request ===
+[2025-12-14 18:41:29] POST data: Array
+(
+    [lesson_id] => 24
+    [next_page] => encapsulation.html
+)
+
+[2025-12-14 18:41:29] Success: User 7 completed lesson 24
+[2025-12-14 18:41:39] === New Request ===
+[2025-12-14 18:41:39] POST data: Array
+(
+    [lesson_id] => 25
+    [next_page] => solid.html
+)
+
+[2025-12-14 18:41:39] Success: User 7 completed lesson 25
+[2025-12-14 18:41:43] === New Request ===
+[2025-12-14 18:41:43] POST data: Array
+(
+    [lesson_id] => 26
+    [next_page] => unit_test.html
+)
+
+[2025-12-14 18:41:43] Success: User 7 completed lesson 26
+[2025-12-14 18:41:47] === New Request ===
+[2025-12-14 18:41:47] POST data: Array
+(
+    [lesson_id] => 27
+    [next_page] => /web-fall-project/main/main.php
+)
+
+[2025-12-14 18:41:47] Success: User 7 completed lesson 27
+[2025-12-14 18:42:16] === New Request ===
+[2025-12-14 18:42:16] POST data: Array
+(
+    [lesson_id] => 8
+    [next_page] => /web-fall-project/main/main.php
+)
+
+[2025-12-14 18:42:16] Success: User 7 completed lesson 8
+[2025-12-14 18:43:24] === New Request ===
+[2025-12-14 18:43:24] POST data: Array
 (
     [lesson_id] => 9
-    [next_page] => #
+    [next_page] => /web-fall-project/main/main.php
 )
 
-[2025-12-14 00:12:53] Success: User 8 completed lesson 9
-[2025-12-14 00:12:55] === New Request ===
-[2025-12-14 00:12:55] POST data: Array
+[2025-12-14 18:43:24] Success: User 7 completed lesson 9
+[2025-12-14 18:44:08] === New Request ===
+[2025-12-14 18:44:08] POST data: Array
 (
-    [lesson_id] => 9
-    [next_page] => #
+    [lesson_id] => 17
+    [next_page] => /web-fall-project/main/main.php
 )
 
-[2025-12-14 00:12:55] Success: User 8 completed lesson 9
-[2025-12-14 00:12:57] === New Request ===
-[2025-12-14 00:12:57] POST data: Array
+[2025-12-14 18:44:08] Success: User 7 completed lesson 17
+[2025-12-14 18:49:50] === New Request ===
+[2025-12-14 18:49:50] POST data: Array
 (
-    [lesson_id] => 9
-    [next_page] => #
+    [lesson_id] => 27
+    [next_page] => /web-fall-project/main/main.php
 )
 
-[2025-12-14 00:12:57] Success: User 8 completed lesson 9
-[2025-12-14 00:13:15] === New Request ===
-[2025-12-14 00:13:15] POST data: Array
-(
-    [lesson_id] => 2
-    [next_page] => input.html
-)
-
-[2025-12-14 00:13:15] Success: User 8 completed lesson 2
-[2025-12-14 00:13:20] === New Request ===
-[2025-12-14 00:13:20] POST data: Array
-(
-    [lesson_id] => 1
-    [next_page] => variable.html
-)
-
-[2025-12-14 00:13:20] Success: User 8 completed lesson 1
-[2025-12-14 00:15:10] === New Request ===
-[2025-12-14 00:15:10] POST data: Array
-(
-    [lesson_id] => 1
-    [next_page] => variable.html
-)
-
-[2025-12-14 00:15:10] Success: User 8 completed lesson 1
-[2025-12-14 00:15:30] === New Request ===
-[2025-12-14 00:15:30] POST data: Array
-(
-    [lesson_id] => 1
-    [next_page] => variable.html
-)
-
-[2025-12-14 00:15:30] Success: User 8 completed lesson 1
-[2025-12-14 00:16:03] === New Request ===
-[2025-12-14 00:16:03] POST data: Array
-(
-    [lesson_id] => 1
-    [next_page] => variable.html
-)
-
-[2025-12-14 00:16:03] Success: User 8 completed lesson 1
-[2025-12-14 00:16:48] === New Request ===
-[2025-12-14 00:16:48] POST data: Array
-(
-    [lesson_id] => 1
-    [next_page] => variable.html
-)
-
-[2025-12-14 00:16:48] Success: User 8 completed lesson 1
-[2025-12-14 00:18:26] === New Request ===
-[2025-12-14 00:18:26] POST data: Array
-(
-    [lesson_id] => 1
-    [next_page] => variable.html
-)
-
-[2025-12-14 00:18:26] Success: User 8 completed lesson 1
-[2025-12-14 00:22:04] === New Request ===
-[2025-12-14 00:22:04] POST data: Array
-(
-    [lesson_id] => 1
-    [next_page] => variable.html
-)
-
-[2025-12-14 00:22:04] Attempting to mark lesson 1 as completed for user 8
-[2025-12-14 00:22:04] Lesson completion recorded. Rows affected: 1, Is new record: Yes
-[2025-12-14 00:22:04] Checking if this completion unlocks the next course...
-[2025-12-14 00:22:04] Current course ID: 1
-[2025-12-14 00:22:04] Total lessons in course 1: 9
-[2025-12-14 00:22:04] User 8 has completed 9 out of 9 lessons in course 1
-[2025-12-14 00:22:04] User 8 has completed all 9 lessons in course 1
-[2025-12-14 00:22:04] Next course ID to unlock: 2
-[2025-12-14 00:22:04] Next course 2 is ready to be unlocked for user 8
-[2025-12-14 00:22:04] Success: User 8 completed lesson 1. Next page: variable.html
-[2025-12-14 00:23:54] === New Request ===
-[2025-12-14 00:23:54] POST data: Array
-(
-    [lesson_id] => 1
-    [next_page] => variable.html
-)
-
-[2025-12-14 00:23:54] Attempting to mark lesson 1 as completed for user 8
-[2025-12-14 00:23:54] Lesson completion recorded. Rows affected: 1, Is new record: Yes
-[2025-12-14 00:23:54] Checking if this completion unlocks the next course...
-[2025-12-14 00:23:54] Current course ID: 1
-[2025-12-14 00:23:54] Total lessons in course 1: 9
-[2025-12-14 00:23:54] User 8 has completed 9 out of 9 lessons in course 1
-[2025-12-14 00:23:54] User 8 has completed all 9 lessons in course 1
-[2025-12-14 00:23:54] Next course ID to unlock: 2
-[2025-12-14 00:23:54] Error: Unknown column 'unlocked' in 'field list'
-[2025-12-14 00:25:58] === New Request ===
-[2025-12-14 00:25:58] POST data: Array
-(
-    [lesson_id] => 1
-    [next_page] => variable.html
-)
-
-[2025-12-14 00:25:58] Error: Unknown column 'status' in 'field list'
-[2025-12-14 00:26:01] === New Request ===
-[2025-12-14 00:26:01] POST data: Array
-(
-    [lesson_id] => 1
-    [next_page] => variable.html
-)
-
-[2025-12-14 00:26:01] Error: Unknown column 'status' in 'field list'
-[2025-12-14 00:26:36] === New Request ===
-[2025-12-14 00:26:36] POST data: Array
-(
-    [lesson_id] => 1
-    [next_page] => variable.html
-)
-
-[2025-12-14 00:26:36] Error: Unknown column 'status' in 'field list'
-[2025-12-14 00:27:33] === New Request ===
-[2025-12-14 00:27:33] POST data: Array
-(
-    [lesson_id] => 1
-    [next_page] => variable.html
-)
-
-[2025-12-14 00:27:33] Error: Unknown column 'status' in 'field list'
-[2025-12-14 00:28:28] === New Request ===
-[2025-12-14 00:28:28] POST data: Array
-(
-    [lesson_id] => 1
-    [next_page] => variable.html
-)
-
-[2025-12-14 00:28:28] Attempting to mark lesson 1 as completed for user 8
-[2025-12-14 00:28:28] Lesson completion recorded. Rows affected: 2, Is new record: No
-[2025-12-14 00:28:28] Checking if this completion unlocks the next course...
-[2025-12-14 00:28:28] Current course ID: 1
-[2025-12-14 00:28:28] Total lessons in course 1: 9
-[2025-12-14 00:28:28] User 8 has completed 9 out of 9 lessons in course 1
-[2025-12-14 00:28:28] User 8 has completed all 9 lessons in course 1
-[2025-12-14 00:28:28] Next course ID to unlock: 2
-[2025-12-14 00:28:28] Error: Unknown column 'unlocked' in 'field list'
-[2025-12-14 00:29:32] === New Request ===
-[2025-12-14 00:29:32] POST data: Array
-(
-    [lesson_id] => 1
-    [next_page] => variable.html
-)
-
-[2025-12-14 00:29:32] Attempting to mark lesson 1 as completed for user 8
-[2025-12-14 00:29:32] Lesson completion recorded. Rows affected: 1, Is new record: Yes
-[2025-12-14 00:29:32] Checking if this completion unlocks the next course...
-[2025-12-14 00:29:32] Current course ID: 1
-[2025-12-14 00:29:32] Total lessons in course 1: 9
-[2025-12-14 00:29:32] User 8 has completed 9 out of 9 lessons in course 1
-[2025-12-14 00:29:32] User 8 has completed all 9 lessons in course 1
-[2025-12-14 00:29:32] Next course ID to unlock: 2
-[2025-12-14 00:29:32] Error: Unknown column 'unlocked' in 'field list'
-[2025-12-14 00:33:40] === New Request ===
-[2025-12-14 00:33:40] POST data: Array
-(
-    [lesson_id] => 1
-    [next_page] => variable.html
-)
-
-[2025-12-14 00:33:40] Attempting to mark lesson 1 as completed for user 8
-[2025-12-14 00:33:40] Lesson completion recorded. Rows affected: 1, Is new record: Yes
-[2025-12-14 00:33:40] Checking if this completion unlocks the next course...
-[2025-12-14 00:33:40] Current course ID: 1
-[2025-12-14 00:33:40] Total lessons in course 1: 9
-[2025-12-14 00:33:40] User 8 has completed 9 out of 9 lessons in course 1
-[2025-12-14 00:33:40] User 8 has completed all 9 lessons in course 1
-[2025-12-14 00:33:40] Next course ID to unlock: 2
-[2025-12-14 00:33:40] Error: Unknown column 'unlocked' in 'field list'
+[2025-12-14 18:49:50] Success: User 7 completed lesson 27

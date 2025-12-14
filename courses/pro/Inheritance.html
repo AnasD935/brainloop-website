@@ -198,7 +198,7 @@ class Car:
 
         <div class="lesson-nav">
             <a href="destructor.html" class="prev-btn">◀ Previous Lesson</a>
-            <a class="prev-btn"><img src="../../img/correct%20icon.png" height="25"> Complete</a>
+            <a id="completeBtn" class="prev-btn"><img src="../../img/correct%20icon.png" height="25"> Complete</a>
             <a href="polymorphism.html" class="next-btn">Next ▶</a>
         </div>
 
@@ -222,5 +222,60 @@ class Car:
 </footer>
 
 <script src="../../lesson/chat-widget.js"></script>
+<script>
+document.addEventListener('DOMContentLoaded', function () {
+    const completeBtn = document.getElementById('completeBtn');
+    if (!completeBtn) return;
+
+    completeBtn.addEventListener('click', async function (e) {
+        e.preventDefault();
+
+        const button = this;
+        button.disabled = true;
+        button.innerHTML =
+            '<img src="../../img/loading.gif" height="25" width="25"> Processing...';
+
+        // ✅ Course 2 – Lesson 1 (Functions)
+        const lessonId = 23;
+        const nextPage = 'Polymorphism.html';
+
+        try {
+            const response = await fetch(
+                '/web-fall-project/courses/api/lesson_complete.php',
+                {
+                    method: 'POST',
+                    headers: {
+                        'Content-Type': 'application/x-www-form-urlencoded',
+                    },
+                    credentials: 'same-origin',
+                    body:
+                        `lesson_id=${lessonId}` +
+                        `&next_page=${encodeURIComponent(nextPage)}`
+                }
+            );
+
+            const text = await response.text();
+            console.log('Response:', text);
+
+            const data = JSON.parse(text);
+
+            if (data.status === 'success') {
+                alert('Lesson completed successfully!');
+                window.location.href = data.redirect;
+            } else {
+                throw new Error(data.message || 'Failed to complete lesson');
+            }
+        } catch (err) {
+            console.error(err);
+            alert('Error: ' + err.message);
+        } finally {
+            button.disabled = false;
+            button.innerHTML =
+                '<img src="../../img/correct%20icon.png" height="25" width="25"> Complete';
+        }
+    });
+});
+</script>
+
 </body>
 </html>
