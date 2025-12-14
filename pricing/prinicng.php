@@ -23,11 +23,19 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
     // Server-side validation is minimal because JS already validated
     $stmt = $conn->prepare("INSERT INTO payment (user_id, amount, duration_months) VALUES (?, ?, ?)");
     $stmt->bind_param("idi", $user_id, $amount, $duration);
-    if ($stmt->execute()) {
-        header("Location: success_payment.php");
-        exit();
+        if ($stmt->execute()) {
+        // Update user's subscription status
+        $updateStmt = $conn->prepare("UPDATE users SET is_subscriber = 1 WHERE id = ?");
+        $updateStmt->bind_param("i", $user_id);
+        if ($updateStmt->execute()) {
+            header("Location: success_payment.php");
+            exit();
+        } else {
+            $error = "Payment processed but failed to update subscription status: " . $conn->error;
+        }
+        $updateStmt->close();
     } else {
-        $error = "Database error: " . $conn->error;
+        $error = "Payment processing failed: " . $conn->error;
     }
 }
 ?>

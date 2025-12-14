@@ -1261,3 +1261,1275 @@
 [21:41:34] Final response: {"syntax_fundamentals":98,"control_flow_logic":25,"data_structures":16,"oop_design":96,"algorithms_complexity":24,"debugging_problem_solving":7}
 [21:41:34] ===== END =====
 
+[00:02:07] ===== New Request =====
+[00:02:07] Using FIXED user_id = 8
+[00:02:07] Total rows in user_skills = 2
+[00:02:07] ROW: {"user_id":"3","syntax_fundamentals":"17","control_flow_logic":"24","data_structures":"65","oop_design":"23","algorithms_complexity":"99","debugging_problem_solving":"32"}
+[00:02:07] ROW: {"user_id":"6","syntax_fundamentals":"98","control_flow_logic":"25","data_structures":"16","oop_design":"96","algorithms_complexity":"24","debugging_problem_solving":"7"}
+[00:02:07] SQL = SELECT * FROM user_matrix WHERE user_id = 8
+[00:02:07] Rows for user_id=3: 0
+[00:02:07] No row for user_id=3… Trying fallback…
+[00:02:07] Fallback row used: {"user_id":"3","syntax_fundamentals":"17","control_flow_logic":"24","data_structures":"65","oop_design":"23","algorithms_complexity":"99","debugging_problem_solving":"32"}
+[00:02:07] Final response: {"syntax_fundamentals":17,"control_flow_logic":24,"data_structures":65,"oop_design":23,"algorithms_complexity":99,"debugging_problem_solving":32}
+[00:02:07] ===== END =====
+
+[00:02:09] ===== New Request =====
+[00:02:09] Using FIXED user_id = 8
+[00:02:09] Total rows in user_skills = 2
+[00:02:09] ROW: {"user_id":"3","syntax_fundamentals":"17","control_flow_logic":"24","data_structures":"65","oop_design":"23","algorithms_complexity":"99","debugging_problem_solving":"32"}
+[00:02:09] ROW: {"user_id":"6","syntax_fundamentals":"98","control_flow_logic":"25","data_structures":"16","oop_design":"96","algorithms_complexity":"24","debugging_problem_solving":"7"}
+[00:02:09] SQL = SELECT * FROM user_matrix WHERE user_id = 8
+[00:02:09] Rows for user_id=3: 0
+[00:02:09] No row for user_id=3… Trying fallback…
+[00:02:09] Fallback row used: {"user_id":"3","syntax_fundamentals":"17","control_flow_logic":"24","data_structures":"65","oop_design":"23","algorithms_complexity":"99","debugging_problem_solving":"32"}
+[00:02:09] Final response: {"syntax_fundamentals":17,"control_flow_logic":24,"data_structures":65,"oop_design":23,"algorithms_complexity":99,"debugging_problem_solving":32}
+[00:02:09] ===== END =====
+
+[00:02:33] ===== New Request =====
+[00:02:33] Using FIXED user_id = 8
+[00:02:33] Total rows in user_skills = 2
+[00:02:33] ROW: {"user_id":"3","syntax_fundamentals":"17","control_flow_logic":"24","data_structures":"65","oop_design":"23","algorithms_complexity":"99","debugging_problem_solving":"32"}
+[00:02:33] ROW: {"user_id":"6","syntax_fundamentals":"98","control_flow_logic":"25","data_structures":"16","oop_design":"96","algorithms_complexity":"24","debugging_problem_solving":"7"}
+[00:02:33] SQL = SELECT * FROM user_matrix WHERE user_id = 8
+[00:02:33] Rows for user_id=3: 0
+[00:02:33] No row for user_id=3… Trying fallback…
+[00:02:33] Fallback row used: {"user_id":"3","syntax_fundamentals":"17","control_flow_logic":"24","data_structures":"65","oop_design":"23","algorithms_complexity":"99","debugging_problem_solving":"32"}
+[00:02:33] Final response: {"syntax_fundamentals":17,"control_flow_logic":24,"data_structures":65,"oop_design":23,"algorithms_complexity":99,"debugging_problem_solving":32}
+[00:02:33] ===== END =====
+
+[00:02:33] ===== New Request =====
+[00:02:33] Using FIXED user_id = 8
+[00:02:33] Total rows in user_skills = 2
+[00:02:33] ROW: {"user_id":"3","syntax_fundamentals":"17","control_flow_logic":"24","data_structures":"65","oop_design":"23","algorithms_complexity":"99","debugging_problem_solving":"32"}
+[00:02:33] ROW: {"user_id":"6","syntax_fundamentals":"98","control_flow_logic":"25","data_structures":"16","oop_design":"96","algorithms_complexity":"24","debugging_problem_solving":"7"}
+[00:02:33] SQL = SELECT * FROM user_matrix WHERE user_id = 8
+[00:02:33] Rows for user_id=3: 0
+[00:02:33] No row for user_id=3… Trying fallback…
+[00:02:34] Fallback row used: {"user_id":"3","syntax_fundamentals":"17","control_flow_logic":"24","data_structures":"65","oop_design":"23","algorithms_complexity":"99","debugging_problem_solving":"32"}
+[00:02:34] Final response: {"syntax_fundamentals":17,"control_flow_logic":24,"data_structures":65,"oop_design":23,"algorithms_complexity":99,"debugging_problem_solving":32}
+[00:02:34] ===== END =====
+
+[00:02:34] ===== New Request =====
+[00:02:34] Using FIXED user_id = 8
+[00:02:34] Total rows in user_skills = 2
+[00:02:34] ROW: {"user_id":"3","syntax_fundamentals":"17","control_flow_logic":"24","data_structures":"65","oop_design":"23","algorithms_complexity":"99","debugging_problem_solving":"32"}
+[00:02:34] ROW: {"user_id":"6","syntax_fundamentals":"98","control_flow_logic":"25","data_structures":"16","oop_design":"96","algorithms_complexity":"24","debugging_problem_solving":"7"}
+[00:02:34] SQL = SELECT * FROM user_matrix WHERE user_id = 8
+[00:02:34] Rows for user_id=3: 0
+[00:02:34] No row for user_id=3… Trying fallback…
+[00:02:34] Fallback row used: {"user_id":"3","syntax_fundamentals":"17","control_flow_logic":"24","data_structures":"65","oop_design":"23","algorithms_complexity":"99","debugging_problem_solving":"32"}
+[00:02:34] Final response: {"syntax_fundamentals":17,"control_flow_logic":24,"data_structures":65,"oop_design":23,"algorithms_complexity":99,"debugging_problem_solving":32}
+[00:02:34] ===== END =====
+
+[00:02:35] ===== New Request =====
+[00:02:35] Using FIXED user_id = 8
+[00:02:35] Total rows in user_skills = 2
+[00:02:35] ROW: {"user_id":"3","syntax_fundamentals":"17","control_flow_logic":"24","data_structures":"65","oop_design":"23","algorithms_complexity":"99","debugging_problem_solving":"32"}
+[00:02:35] ROW: {"user_id":"6","syntax_fundamentals":"98","control_flow_logic":"25","data_structures":"16","oop_design":"96","algorithms_complexity":"24","debugging_problem_solving":"7"}
+[00:02:35] SQL = SELECT * FROM user_matrix WHERE user_id = 8
+[00:02:35] Rows for user_id=3: 0
+[00:02:35] No row for user_id=3… Trying fallback…
+[00:02:35] Fallback row used: {"user_id":"3","syntax_fundamentals":"17","control_flow_logic":"24","data_structures":"65","oop_design":"23","algorithms_complexity":"99","debugging_problem_solving":"32"}
+[00:02:35] Final response: {"syntax_fundamentals":17,"control_flow_logic":24,"data_structures":65,"oop_design":23,"algorithms_complexity":99,"debugging_problem_solving":32}
+[00:02:35] ===== END =====
+
+[00:02:35] ===== New Request =====
+[00:02:35] Using FIXED user_id = 8
+[00:02:35] Total rows in user_skills = 2
+[00:02:35] ROW: {"user_id":"3","syntax_fundamentals":"17","control_flow_logic":"24","data_structures":"65","oop_design":"23","algorithms_complexity":"99","debugging_problem_solving":"32"}
+[00:02:35] ROW: {"user_id":"6","syntax_fundamentals":"98","control_flow_logic":"25","data_structures":"16","oop_design":"96","algorithms_complexity":"24","debugging_problem_solving":"7"}
+[00:02:35] SQL = SELECT * FROM user_matrix WHERE user_id = 8
+[00:02:35] Rows for user_id=3: 0
+[00:02:35] No row for user_id=3… Trying fallback…
+[00:02:35] Fallback row used: {"user_id":"3","syntax_fundamentals":"17","control_flow_logic":"24","data_structures":"65","oop_design":"23","algorithms_complexity":"99","debugging_problem_solving":"32"}
+[00:02:35] Final response: {"syntax_fundamentals":17,"control_flow_logic":24,"data_structures":65,"oop_design":23,"algorithms_complexity":99,"debugging_problem_solving":32}
+[00:02:35] ===== END =====
+
+[00:02:35] ===== New Request =====
+[00:02:35] Using FIXED user_id = 8
+[00:02:35] Total rows in user_skills = 2
+[00:02:35] ROW: {"user_id":"3","syntax_fundamentals":"17","control_flow_logic":"24","data_structures":"65","oop_design":"23","algorithms_complexity":"99","debugging_problem_solving":"32"}
+[00:02:35] ROW: {"user_id":"6","syntax_fundamentals":"98","control_flow_logic":"25","data_structures":"16","oop_design":"96","algorithms_complexity":"24","debugging_problem_solving":"7"}
+[00:02:35] SQL = SELECT * FROM user_matrix WHERE user_id = 8
+[00:02:35] Rows for user_id=3: 0
+[00:02:35] No row for user_id=3… Trying fallback…
+[00:02:35] Fallback row used: {"user_id":"3","syntax_fundamentals":"17","control_flow_logic":"24","data_structures":"65","oop_design":"23","algorithms_complexity":"99","debugging_problem_solving":"32"}
+[00:02:35] Final response: {"syntax_fundamentals":17,"control_flow_logic":24,"data_structures":65,"oop_design":23,"algorithms_complexity":99,"debugging_problem_solving":32}
+[00:02:35] ===== END =====
+
+[00:02:35] ===== New Request =====
+[00:02:35] Using FIXED user_id = 8
+[00:02:35] Total rows in user_skills = 2
+[00:02:35] ROW: {"user_id":"3","syntax_fundamentals":"17","control_flow_logic":"24","data_structures":"65","oop_design":"23","algorithms_complexity":"99","debugging_problem_solving":"32"}
+[00:02:35] ROW: {"user_id":"6","syntax_fundamentals":"98","control_flow_logic":"25","data_structures":"16","oop_design":"96","algorithms_complexity":"24","debugging_problem_solving":"7"}
+[00:02:35] SQL = SELECT * FROM user_matrix WHERE user_id = 8
+[00:02:35] Rows for user_id=3: 0
+[00:02:35] No row for user_id=3… Trying fallback…
+[00:02:35] Fallback row used: {"user_id":"3","syntax_fundamentals":"17","control_flow_logic":"24","data_structures":"65","oop_design":"23","algorithms_complexity":"99","debugging_problem_solving":"32"}
+[00:02:35] Final response: {"syntax_fundamentals":17,"control_flow_logic":24,"data_structures":65,"oop_design":23,"algorithms_complexity":99,"debugging_problem_solving":32}
+[00:02:35] ===== END =====
+
+[00:02:35] ===== New Request =====
+[00:02:35] Using FIXED user_id = 8
+[00:02:35] Total rows in user_skills = 2
+[00:02:35] ROW: {"user_id":"3","syntax_fundamentals":"17","control_flow_logic":"24","data_structures":"65","oop_design":"23","algorithms_complexity":"99","debugging_problem_solving":"32"}
+[00:02:35] ROW: {"user_id":"6","syntax_fundamentals":"98","control_flow_logic":"25","data_structures":"16","oop_design":"96","algorithms_complexity":"24","debugging_problem_solving":"7"}
+[00:02:35] SQL = SELECT * FROM user_matrix WHERE user_id = 8
+[00:02:35] Rows for user_id=3: 0
+[00:02:35] No row for user_id=3… Trying fallback…
+[00:02:35] Fallback row used: {"user_id":"3","syntax_fundamentals":"17","control_flow_logic":"24","data_structures":"65","oop_design":"23","algorithms_complexity":"99","debugging_problem_solving":"32"}
+[00:02:35] Final response: {"syntax_fundamentals":17,"control_flow_logic":24,"data_structures":65,"oop_design":23,"algorithms_complexity":99,"debugging_problem_solving":32}
+[00:02:35] ===== END =====
+
+[00:02:35] ===== New Request =====
+[00:02:35] Using FIXED user_id = 8
+[00:02:35] Total rows in user_skills = 2
+[00:02:35] ROW: {"user_id":"3","syntax_fundamentals":"17","control_flow_logic":"24","data_structures":"65","oop_design":"23","algorithms_complexity":"99","debugging_problem_solving":"32"}
+[00:02:35] ROW: {"user_id":"6","syntax_fundamentals":"98","control_flow_logic":"25","data_structures":"16","oop_design":"96","algorithms_complexity":"24","debugging_problem_solving":"7"}
+[00:02:35] SQL = SELECT * FROM user_matrix WHERE user_id = 8
+[00:02:35] Rows for user_id=3: 0
+[00:02:35] No row for user_id=3… Trying fallback…
+[00:02:35] Fallback row used: {"user_id":"3","syntax_fundamentals":"17","control_flow_logic":"24","data_structures":"65","oop_design":"23","algorithms_complexity":"99","debugging_problem_solving":"32"}
+[00:02:35] Final response: {"syntax_fundamentals":17,"control_flow_logic":24,"data_structures":65,"oop_design":23,"algorithms_complexity":99,"debugging_problem_solving":32}
+[00:02:35] ===== END =====
+
+[00:02:36] ===== New Request =====
+[00:02:36] Using FIXED user_id = 8
+[00:02:36] Total rows in user_skills = 2
+[00:02:36] ROW: {"user_id":"3","syntax_fundamentals":"17","control_flow_logic":"24","data_structures":"65","oop_design":"23","algorithms_complexity":"99","debugging_problem_solving":"32"}
+[00:02:36] ROW: {"user_id":"6","syntax_fundamentals":"98","control_flow_logic":"25","data_structures":"16","oop_design":"96","algorithms_complexity":"24","debugging_problem_solving":"7"}
+[00:02:36] SQL = SELECT * FROM user_matrix WHERE user_id = 8
+[00:02:36] Rows for user_id=3: 0
+[00:02:36] No row for user_id=3… Trying fallback…
+[00:02:36] Fallback row used: {"user_id":"3","syntax_fundamentals":"17","control_flow_logic":"24","data_structures":"65","oop_design":"23","algorithms_complexity":"99","debugging_problem_solving":"32"}
+[00:02:36] Final response: {"syntax_fundamentals":17,"control_flow_logic":24,"data_structures":65,"oop_design":23,"algorithms_complexity":99,"debugging_problem_solving":32}
+[00:02:36] ===== END =====
+
+[00:02:36] ===== New Request =====
+[00:02:36] Using FIXED user_id = 8
+[00:02:36] Total rows in user_skills = 2
+[00:02:36] ROW: {"user_id":"3","syntax_fundamentals":"17","control_flow_logic":"24","data_structures":"65","oop_design":"23","algorithms_complexity":"99","debugging_problem_solving":"32"}
+[00:02:36] ROW: {"user_id":"6","syntax_fundamentals":"98","control_flow_logic":"25","data_structures":"16","oop_design":"96","algorithms_complexity":"24","debugging_problem_solving":"7"}
+[00:02:36] SQL = SELECT * FROM user_matrix WHERE user_id = 8
+[00:02:36] Rows for user_id=3: 0
+[00:02:36] No row for user_id=3… Trying fallback…
+[00:02:36] Fallback row used: {"user_id":"3","syntax_fundamentals":"17","control_flow_logic":"24","data_structures":"65","oop_design":"23","algorithms_complexity":"99","debugging_problem_solving":"32"}
+[00:02:36] Final response: {"syntax_fundamentals":17,"control_flow_logic":24,"data_structures":65,"oop_design":23,"algorithms_complexity":99,"debugging_problem_solving":32}
+[00:02:36] ===== END =====
+
+[00:02:36] ===== New Request =====
+[00:02:36] Using FIXED user_id = 8
+[00:02:36] Total rows in user_skills = 2
+[00:02:36] ROW: {"user_id":"3","syntax_fundamentals":"17","control_flow_logic":"24","data_structures":"65","oop_design":"23","algorithms_complexity":"99","debugging_problem_solving":"32"}
+[00:02:36] ROW: {"user_id":"6","syntax_fundamentals":"98","control_flow_logic":"25","data_structures":"16","oop_design":"96","algorithms_complexity":"24","debugging_problem_solving":"7"}
+[00:02:36] SQL = SELECT * FROM user_matrix WHERE user_id = 8
+[00:02:36] Rows for user_id=3: 0
+[00:02:36] No row for user_id=3… Trying fallback…
+[00:02:36] Fallback row used: {"user_id":"3","syntax_fundamentals":"17","control_flow_logic":"24","data_structures":"65","oop_design":"23","algorithms_complexity":"99","debugging_problem_solving":"32"}
+[00:02:36] Final response: {"syntax_fundamentals":17,"control_flow_logic":24,"data_structures":65,"oop_design":23,"algorithms_complexity":99,"debugging_problem_solving":32}
+[00:02:36] ===== END =====
+
+[00:03:06] ===== New Request =====
+[00:03:06] Using FIXED user_id = 8
+[00:03:06] Total rows in user_skills = 2
+[00:03:06] ROW: {"user_id":"3","syntax_fundamentals":"17","control_flow_logic":"24","data_structures":"65","oop_design":"23","algorithms_complexity":"99","debugging_problem_solving":"32"}
+[00:03:06] ROW: {"user_id":"6","syntax_fundamentals":"98","control_flow_logic":"25","data_structures":"16","oop_design":"96","algorithms_complexity":"24","debugging_problem_solving":"7"}
+[00:03:06] SQL = SELECT * FROM user_matrix WHERE user_id = 8
+[00:03:06] Rows for user_id=3: 0
+[00:03:06] No row for user_id=3… Trying fallback…
+[00:03:06] Fallback row used: {"user_id":"3","syntax_fundamentals":"17","control_flow_logic":"24","data_structures":"65","oop_design":"23","algorithms_complexity":"99","debugging_problem_solving":"32"}
+[00:03:07] Final response: {"syntax_fundamentals":17,"control_flow_logic":24,"data_structures":65,"oop_design":23,"algorithms_complexity":99,"debugging_problem_solving":32}
+[00:03:07] ===== END =====
+
+[00:03:36] ===== New Request =====
+[00:03:36] Using FIXED user_id = 8
+[00:03:36] Total rows in user_skills = 2
+[00:03:36] ROW: {"user_id":"3","syntax_fundamentals":"17","control_flow_logic":"24","data_structures":"65","oop_design":"23","algorithms_complexity":"99","debugging_problem_solving":"32"}
+[00:03:36] ROW: {"user_id":"6","syntax_fundamentals":"98","control_flow_logic":"25","data_structures":"16","oop_design":"96","algorithms_complexity":"24","debugging_problem_solving":"7"}
+[00:03:36] SQL = SELECT * FROM user_matrix WHERE user_id = 8
+[00:03:36] Rows for user_id=3: 0
+[00:03:36] No row for user_id=3… Trying fallback…
+[00:03:36] Fallback row used: {"user_id":"3","syntax_fundamentals":"17","control_flow_logic":"24","data_structures":"65","oop_design":"23","algorithms_complexity":"99","debugging_problem_solving":"32"}
+[00:03:36] Final response: {"syntax_fundamentals":17,"control_flow_logic":24,"data_structures":65,"oop_design":23,"algorithms_complexity":99,"debugging_problem_solving":32}
+[00:03:36] ===== END =====
+
+[00:04:06] ===== New Request =====
+[00:04:06] Using FIXED user_id = 8
+[00:04:06] Total rows in user_skills = 2
+[00:04:06] ROW: {"user_id":"3","syntax_fundamentals":"17","control_flow_logic":"24","data_structures":"65","oop_design":"23","algorithms_complexity":"99","debugging_problem_solving":"32"}
+[00:04:06] ROW: {"user_id":"6","syntax_fundamentals":"98","control_flow_logic":"25","data_structures":"16","oop_design":"96","algorithms_complexity":"24","debugging_problem_solving":"7"}
+[00:04:06] SQL = SELECT * FROM user_matrix WHERE user_id = 8
+[00:04:06] Rows for user_id=3: 0
+[00:04:06] No row for user_id=3… Trying fallback…
+[00:04:06] Fallback row used: {"user_id":"3","syntax_fundamentals":"17","control_flow_logic":"24","data_structures":"65","oop_design":"23","algorithms_complexity":"99","debugging_problem_solving":"32"}
+[00:04:06] Final response: {"syntax_fundamentals":17,"control_flow_logic":24,"data_structures":65,"oop_design":23,"algorithms_complexity":99,"debugging_problem_solving":32}
+[00:04:06] ===== END =====
+
+[00:04:36] ===== New Request =====
+[00:04:36] Using FIXED user_id = 8
+[00:04:36] Total rows in user_skills = 2
+[00:04:36] ROW: {"user_id":"3","syntax_fundamentals":"17","control_flow_logic":"24","data_structures":"65","oop_design":"23","algorithms_complexity":"99","debugging_problem_solving":"32"}
+[00:04:36] ROW: {"user_id":"6","syntax_fundamentals":"98","control_flow_logic":"25","data_structures":"16","oop_design":"96","algorithms_complexity":"24","debugging_problem_solving":"7"}
+[00:04:36] SQL = SELECT * FROM user_matrix WHERE user_id = 8
+[00:04:36] Rows for user_id=3: 0
+[00:04:36] No row for user_id=3… Trying fallback…
+[00:04:36] Fallback row used: {"user_id":"3","syntax_fundamentals":"17","control_flow_logic":"24","data_structures":"65","oop_design":"23","algorithms_complexity":"99","debugging_problem_solving":"32"}
+[00:04:36] Final response: {"syntax_fundamentals":17,"control_flow_logic":24,"data_structures":65,"oop_design":23,"algorithms_complexity":99,"debugging_problem_solving":32}
+[00:04:36] ===== END =====
+
+[00:05:06] ===== New Request =====
+[00:05:06] Using FIXED user_id = 8
+[00:05:06] Total rows in user_skills = 2
+[00:05:06] ROW: {"user_id":"3","syntax_fundamentals":"17","control_flow_logic":"24","data_structures":"65","oop_design":"23","algorithms_complexity":"99","debugging_problem_solving":"32"}
+[00:05:06] ROW: {"user_id":"6","syntax_fundamentals":"98","control_flow_logic":"25","data_structures":"16","oop_design":"96","algorithms_complexity":"24","debugging_problem_solving":"7"}
+[00:05:06] SQL = SELECT * FROM user_matrix WHERE user_id = 8
+[00:05:06] Rows for user_id=3: 0
+[00:05:06] No row for user_id=3… Trying fallback…
+[00:05:06] Fallback row used: {"user_id":"3","syntax_fundamentals":"17","control_flow_logic":"24","data_structures":"65","oop_design":"23","algorithms_complexity":"99","debugging_problem_solving":"32"}
+[00:05:06] Final response: {"syntax_fundamentals":17,"control_flow_logic":24,"data_structures":65,"oop_design":23,"algorithms_complexity":99,"debugging_problem_solving":32}
+[00:05:06] ===== END =====
+
+[00:05:36] ===== New Request =====
+[00:05:36] Using FIXED user_id = 8
+[00:05:36] Total rows in user_skills = 2
+[00:05:36] ROW: {"user_id":"3","syntax_fundamentals":"17","control_flow_logic":"24","data_structures":"65","oop_design":"23","algorithms_complexity":"99","debugging_problem_solving":"32"}
+[00:05:36] ROW: {"user_id":"6","syntax_fundamentals":"98","control_flow_logic":"25","data_structures":"16","oop_design":"96","algorithms_complexity":"24","debugging_problem_solving":"7"}
+[00:05:36] SQL = SELECT * FROM user_matrix WHERE user_id = 8
+[00:05:36] Rows for user_id=3: 0
+[00:05:36] No row for user_id=3… Trying fallback…
+[00:05:36] Fallback row used: {"user_id":"3","syntax_fundamentals":"17","control_flow_logic":"24","data_structures":"65","oop_design":"23","algorithms_complexity":"99","debugging_problem_solving":"32"}
+[00:05:36] Final response: {"syntax_fundamentals":17,"control_flow_logic":24,"data_structures":65,"oop_design":23,"algorithms_complexity":99,"debugging_problem_solving":32}
+[00:05:36] ===== END =====
+
+[00:06:08] ===== New Request =====
+[00:06:08] Using FIXED user_id = 8
+[00:06:08] Total rows in user_skills = 2
+[00:06:08] ROW: {"user_id":"3","syntax_fundamentals":"17","control_flow_logic":"24","data_structures":"65","oop_design":"23","algorithms_complexity":"99","debugging_problem_solving":"32"}
+[00:06:08] ROW: {"user_id":"6","syntax_fundamentals":"98","control_flow_logic":"25","data_structures":"16","oop_design":"96","algorithms_complexity":"24","debugging_problem_solving":"7"}
+[00:06:08] SQL = SELECT * FROM user_matrix WHERE user_id = 8
+[00:06:08] Rows for user_id=3: 0
+[00:06:08] No row for user_id=3… Trying fallback…
+[00:06:08] Fallback row used: {"user_id":"3","syntax_fundamentals":"17","control_flow_logic":"24","data_structures":"65","oop_design":"23","algorithms_complexity":"99","debugging_problem_solving":"32"}
+[00:06:08] Final response: {"syntax_fundamentals":17,"control_flow_logic":24,"data_structures":65,"oop_design":23,"algorithms_complexity":99,"debugging_problem_solving":32}
+[00:06:08] ===== END =====
+
+[00:06:45] ===== New Request =====
+[00:06:45] Using FIXED user_id = 8
+[00:06:45] Total rows in user_skills = 2
+[00:06:45] ROW: {"user_id":"3","syntax_fundamentals":"17","control_flow_logic":"24","data_structures":"65","oop_design":"23","algorithms_complexity":"99","debugging_problem_solving":"32"}
+[00:06:45] ROW: {"user_id":"6","syntax_fundamentals":"98","control_flow_logic":"25","data_structures":"16","oop_design":"96","algorithms_complexity":"24","debugging_problem_solving":"7"}
+[00:06:45] SQL = SELECT * FROM user_matrix WHERE user_id = 8
+[00:06:45] Rows for user_id=3: 0
+[00:06:45] No row for user_id=3… Trying fallback…
+[00:06:45] Fallback row used: {"user_id":"3","syntax_fundamentals":"17","control_flow_logic":"24","data_structures":"65","oop_design":"23","algorithms_complexity":"99","debugging_problem_solving":"32"}
+[00:06:45] Final response: {"syntax_fundamentals":17,"control_flow_logic":24,"data_structures":65,"oop_design":23,"algorithms_complexity":99,"debugging_problem_solving":32}
+[00:06:45] ===== END =====
+
+[00:07:06] ===== New Request =====
+[00:07:06] Using FIXED user_id = 8
+[00:07:06] Total rows in user_skills = 2
+[00:07:06] ROW: {"user_id":"3","syntax_fundamentals":"17","control_flow_logic":"24","data_structures":"65","oop_design":"23","algorithms_complexity":"99","debugging_problem_solving":"32"}
+[00:07:06] ROW: {"user_id":"6","syntax_fundamentals":"98","control_flow_logic":"25","data_structures":"16","oop_design":"96","algorithms_complexity":"24","debugging_problem_solving":"7"}
+[00:07:06] SQL = SELECT * FROM user_matrix WHERE user_id = 8
+[00:07:06] Rows for user_id=3: 0
+[00:07:06] No row for user_id=3… Trying fallback…
+[00:07:06] Fallback row used: {"user_id":"3","syntax_fundamentals":"17","control_flow_logic":"24","data_structures":"65","oop_design":"23","algorithms_complexity":"99","debugging_problem_solving":"32"}
+[00:07:06] Final response: {"syntax_fundamentals":17,"control_flow_logic":24,"data_structures":65,"oop_design":23,"algorithms_complexity":99,"debugging_problem_solving":32}
+[00:07:06] ===== END =====
+
+[00:07:36] ===== New Request =====
+[00:07:36] Using FIXED user_id = 8
+[00:07:36] Total rows in user_skills = 2
+[00:07:36] ROW: {"user_id":"3","syntax_fundamentals":"17","control_flow_logic":"24","data_structures":"65","oop_design":"23","algorithms_complexity":"99","debugging_problem_solving":"32"}
+[00:07:36] ROW: {"user_id":"6","syntax_fundamentals":"98","control_flow_logic":"25","data_structures":"16","oop_design":"96","algorithms_complexity":"24","debugging_problem_solving":"7"}
+[00:07:36] SQL = SELECT * FROM user_matrix WHERE user_id = 8
+[00:07:36] Rows for user_id=3: 0
+[00:07:36] No row for user_id=3… Trying fallback…
+[00:07:36] Fallback row used: {"user_id":"3","syntax_fundamentals":"17","control_flow_logic":"24","data_structures":"65","oop_design":"23","algorithms_complexity":"99","debugging_problem_solving":"32"}
+[00:07:36] Final response: {"syntax_fundamentals":17,"control_flow_logic":24,"data_structures":65,"oop_design":23,"algorithms_complexity":99,"debugging_problem_solving":32}
+[00:07:36] ===== END =====
+
+[00:08:06] ===== New Request =====
+[00:08:06] Using FIXED user_id = 8
+[00:08:06] Total rows in user_skills = 2
+[00:08:06] ROW: {"user_id":"3","syntax_fundamentals":"17","control_flow_logic":"24","data_structures":"65","oop_design":"23","algorithms_complexity":"99","debugging_problem_solving":"32"}
+[00:08:06] ROW: {"user_id":"6","syntax_fundamentals":"98","control_flow_logic":"25","data_structures":"16","oop_design":"96","algorithms_complexity":"24","debugging_problem_solving":"7"}
+[00:08:06] SQL = SELECT * FROM user_matrix WHERE user_id = 8
+[00:08:06] Rows for user_id=3: 0
+[00:08:06] No row for user_id=3… Trying fallback…
+[00:08:06] Fallback row used: {"user_id":"3","syntax_fundamentals":"17","control_flow_logic":"24","data_structures":"65","oop_design":"23","algorithms_complexity":"99","debugging_problem_solving":"32"}
+[00:08:06] Final response: {"syntax_fundamentals":17,"control_flow_logic":24,"data_structures":65,"oop_design":23,"algorithms_complexity":99,"debugging_problem_solving":32}
+[00:08:06] ===== END =====
+
+[00:08:36] ===== New Request =====
+[00:08:36] Using FIXED user_id = 8
+[00:08:36] Total rows in user_skills = 2
+[00:08:36] ROW: {"user_id":"3","syntax_fundamentals":"17","control_flow_logic":"24","data_structures":"65","oop_design":"23","algorithms_complexity":"99","debugging_problem_solving":"32"}
+[00:08:36] ROW: {"user_id":"6","syntax_fundamentals":"98","control_flow_logic":"25","data_structures":"16","oop_design":"96","algorithms_complexity":"24","debugging_problem_solving":"7"}
+[00:08:36] SQL = SELECT * FROM user_matrix WHERE user_id = 8
+[00:08:36] Rows for user_id=3: 0
+[00:08:36] No row for user_id=3… Trying fallback…
+[00:08:36] Fallback row used: {"user_id":"3","syntax_fundamentals":"17","control_flow_logic":"24","data_structures":"65","oop_design":"23","algorithms_complexity":"99","debugging_problem_solving":"32"}
+[00:08:36] Final response: {"syntax_fundamentals":17,"control_flow_logic":24,"data_structures":65,"oop_design":23,"algorithms_complexity":99,"debugging_problem_solving":32}
+[00:08:36] ===== END =====
+
+[00:09:06] ===== New Request =====
+[00:09:06] Using FIXED user_id = 8
+[00:09:06] Total rows in user_skills = 2
+[00:09:06] ROW: {"user_id":"3","syntax_fundamentals":"17","control_flow_logic":"24","data_structures":"65","oop_design":"23","algorithms_complexity":"99","debugging_problem_solving":"32"}
+[00:09:06] ROW: {"user_id":"6","syntax_fundamentals":"98","control_flow_logic":"25","data_structures":"16","oop_design":"96","algorithms_complexity":"24","debugging_problem_solving":"7"}
+[00:09:06] SQL = SELECT * FROM user_matrix WHERE user_id = 8
+[00:09:06] Rows for user_id=3: 0
+[00:09:06] No row for user_id=3… Trying fallback…
+[00:09:06] Fallback row used: {"user_id":"3","syntax_fundamentals":"17","control_flow_logic":"24","data_structures":"65","oop_design":"23","algorithms_complexity":"99","debugging_problem_solving":"32"}
+[00:09:06] Final response: {"syntax_fundamentals":17,"control_flow_logic":24,"data_structures":65,"oop_design":23,"algorithms_complexity":99,"debugging_problem_solving":32}
+[00:09:06] ===== END =====
+
+[00:10:07] ===== New Request =====
+[00:10:07] Using FIXED user_id = 8
+[00:10:08] Total rows in user_skills = 2
+[00:10:08] ROW: {"user_id":"3","syntax_fundamentals":"17","control_flow_logic":"24","data_structures":"65","oop_design":"23","algorithms_complexity":"99","debugging_problem_solving":"32"}
+[00:10:08] ROW: {"user_id":"6","syntax_fundamentals":"98","control_flow_logic":"25","data_structures":"16","oop_design":"96","algorithms_complexity":"24","debugging_problem_solving":"7"}
+[00:10:08] SQL = SELECT * FROM user_matrix WHERE user_id = 8
+[00:10:08] Rows for user_id=3: 0
+[00:10:08] No row for user_id=3… Trying fallback…
+[00:10:08] Fallback row used: {"user_id":"3","syntax_fundamentals":"17","control_flow_logic":"24","data_structures":"65","oop_design":"23","algorithms_complexity":"99","debugging_problem_solving":"32"}
+[00:10:08] Final response: {"syntax_fundamentals":17,"control_flow_logic":24,"data_structures":65,"oop_design":23,"algorithms_complexity":99,"debugging_problem_solving":32}
+[00:10:08] ===== END =====
+
+[00:11:08] ===== New Request =====
+[00:11:08] Using FIXED user_id = 8
+[00:11:08] Total rows in user_skills = 2
+[00:11:08] ROW: {"user_id":"3","syntax_fundamentals":"17","control_flow_logic":"24","data_structures":"65","oop_design":"23","algorithms_complexity":"99","debugging_problem_solving":"32"}
+[00:11:08] ROW: {"user_id":"6","syntax_fundamentals":"98","control_flow_logic":"25","data_structures":"16","oop_design":"96","algorithms_complexity":"24","debugging_problem_solving":"7"}
+[00:11:08] SQL = SELECT * FROM user_matrix WHERE user_id = 8
+[00:11:08] Rows for user_id=3: 0
+[00:11:08] No row for user_id=3… Trying fallback…
+[00:11:08] Fallback row used: {"user_id":"3","syntax_fundamentals":"17","control_flow_logic":"24","data_structures":"65","oop_design":"23","algorithms_complexity":"99","debugging_problem_solving":"32"}
+[00:11:08] Final response: {"syntax_fundamentals":17,"control_flow_logic":24,"data_structures":65,"oop_design":23,"algorithms_complexity":99,"debugging_problem_solving":32}
+[00:11:08] ===== END =====
+
+[00:11:36] ===== New Request =====
+[00:11:36] Using FIXED user_id = 8
+[00:11:36] Total rows in user_skills = 2
+[00:11:36] ROW: {"user_id":"3","syntax_fundamentals":"17","control_flow_logic":"24","data_structures":"65","oop_design":"23","algorithms_complexity":"99","debugging_problem_solving":"32"}
+[00:11:36] ROW: {"user_id":"6","syntax_fundamentals":"98","control_flow_logic":"25","data_structures":"16","oop_design":"96","algorithms_complexity":"24","debugging_problem_solving":"7"}
+[00:11:36] SQL = SELECT * FROM user_matrix WHERE user_id = 8
+[00:11:36] Rows for user_id=3: 0
+[00:11:36] No row for user_id=3… Trying fallback…
+[00:11:36] Fallback row used: {"user_id":"3","syntax_fundamentals":"17","control_flow_logic":"24","data_structures":"65","oop_design":"23","algorithms_complexity":"99","debugging_problem_solving":"32"}
+[00:11:36] Final response: {"syntax_fundamentals":17,"control_flow_logic":24,"data_structures":65,"oop_design":23,"algorithms_complexity":99,"debugging_problem_solving":32}
+[00:11:36] ===== END =====
+
+[00:11:46] ===== New Request =====
+[00:11:46] Using FIXED user_id = 8
+[00:11:46] Total rows in user_skills = 2
+[00:11:46] ROW: {"user_id":"3","syntax_fundamentals":"17","control_flow_logic":"24","data_structures":"65","oop_design":"23","algorithms_complexity":"99","debugging_problem_solving":"32"}
+[00:11:46] ROW: {"user_id":"6","syntax_fundamentals":"98","control_flow_logic":"25","data_structures":"16","oop_design":"96","algorithms_complexity":"24","debugging_problem_solving":"7"}
+[00:11:46] SQL = SELECT * FROM user_matrix WHERE user_id = 8
+[00:11:46] Rows for user_id=3: 0
+[00:11:46] No row for user_id=3… Trying fallback…
+[00:11:46] Fallback row used: {"user_id":"3","syntax_fundamentals":"17","control_flow_logic":"24","data_structures":"65","oop_design":"23","algorithms_complexity":"99","debugging_problem_solving":"32"}
+[00:11:46] Final response: {"syntax_fundamentals":17,"control_flow_logic":24,"data_structures":65,"oop_design":23,"algorithms_complexity":99,"debugging_problem_solving":32}
+[00:11:46] ===== END =====
+
+[00:12:16] ===== New Request =====
+[00:12:16] Using FIXED user_id = 8
+[00:12:16] Total rows in user_skills = 2
+[00:12:16] ROW: {"user_id":"3","syntax_fundamentals":"17","control_flow_logic":"24","data_structures":"65","oop_design":"23","algorithms_complexity":"99","debugging_problem_solving":"32"}
+[00:12:16] ROW: {"user_id":"6","syntax_fundamentals":"98","control_flow_logic":"25","data_structures":"16","oop_design":"96","algorithms_complexity":"24","debugging_problem_solving":"7"}
+[00:12:16] SQL = SELECT * FROM user_matrix WHERE user_id = 8
+[00:12:16] Rows for user_id=3: 0
+[00:12:16] No row for user_id=3… Trying fallback…
+[00:12:16] Fallback row used: {"user_id":"3","syntax_fundamentals":"17","control_flow_logic":"24","data_structures":"65","oop_design":"23","algorithms_complexity":"99","debugging_problem_solving":"32"}
+[00:12:16] Final response: {"syntax_fundamentals":17,"control_flow_logic":24,"data_structures":65,"oop_design":23,"algorithms_complexity":99,"debugging_problem_solving":32}
+[00:12:16] ===== END =====
+
+[00:12:46] ===== New Request =====
+[00:12:46] Using FIXED user_id = 8
+[00:12:46] Total rows in user_skills = 2
+[00:12:46] ROW: {"user_id":"3","syntax_fundamentals":"17","control_flow_logic":"24","data_structures":"65","oop_design":"23","algorithms_complexity":"99","debugging_problem_solving":"32"}
+[00:12:46] ROW: {"user_id":"6","syntax_fundamentals":"98","control_flow_logic":"25","data_structures":"16","oop_design":"96","algorithms_complexity":"24","debugging_problem_solving":"7"}
+[00:12:46] SQL = SELECT * FROM user_matrix WHERE user_id = 8
+[00:12:46] Rows for user_id=3: 0
+[00:12:46] No row for user_id=3… Trying fallback…
+[00:12:46] Fallback row used: {"user_id":"3","syntax_fundamentals":"17","control_flow_logic":"24","data_structures":"65","oop_design":"23","algorithms_complexity":"99","debugging_problem_solving":"32"}
+[00:12:46] Final response: {"syntax_fundamentals":17,"control_flow_logic":24,"data_structures":65,"oop_design":23,"algorithms_complexity":99,"debugging_problem_solving":32}
+[00:12:46] ===== END =====
+
+[00:13:16] ===== New Request =====
+[00:13:16] Using FIXED user_id = 8
+[00:13:16] Total rows in user_skills = 2
+[00:13:16] ROW: {"user_id":"3","syntax_fundamentals":"17","control_flow_logic":"24","data_structures":"65","oop_design":"23","algorithms_complexity":"99","debugging_problem_solving":"32"}
+[00:13:16] ROW: {"user_id":"6","syntax_fundamentals":"98","control_flow_logic":"25","data_structures":"16","oop_design":"96","algorithms_complexity":"24","debugging_problem_solving":"7"}
+[00:13:16] SQL = SELECT * FROM user_matrix WHERE user_id = 8
+[00:13:16] Rows for user_id=3: 0
+[00:13:16] No row for user_id=3… Trying fallback…
+[00:13:16] Fallback row used: {"user_id":"3","syntax_fundamentals":"17","control_flow_logic":"24","data_structures":"65","oop_design":"23","algorithms_complexity":"99","debugging_problem_solving":"32"}
+[00:13:16] Final response: {"syntax_fundamentals":17,"control_flow_logic":24,"data_structures":65,"oop_design":23,"algorithms_complexity":99,"debugging_problem_solving":32}
+[00:13:16] ===== END =====
+
+[00:13:46] ===== New Request =====
+[00:13:46] Using FIXED user_id = 8
+[00:13:46] Total rows in user_skills = 2
+[00:13:46] ROW: {"user_id":"3","syntax_fundamentals":"17","control_flow_logic":"24","data_structures":"65","oop_design":"23","algorithms_complexity":"99","debugging_problem_solving":"32"}
+[00:13:46] ROW: {"user_id":"6","syntax_fundamentals":"98","control_flow_logic":"25","data_structures":"16","oop_design":"96","algorithms_complexity":"24","debugging_problem_solving":"7"}
+[00:13:46] SQL = SELECT * FROM user_matrix WHERE user_id = 8
+[00:13:46] Rows for user_id=3: 0
+[00:13:46] No row for user_id=3… Trying fallback…
+[00:13:46] Fallback row used: {"user_id":"3","syntax_fundamentals":"17","control_flow_logic":"24","data_structures":"65","oop_design":"23","algorithms_complexity":"99","debugging_problem_solving":"32"}
+[00:13:46] Final response: {"syntax_fundamentals":17,"control_flow_logic":24,"data_structures":65,"oop_design":23,"algorithms_complexity":99,"debugging_problem_solving":32}
+[00:13:46] ===== END =====
+
+[00:14:16] ===== New Request =====
+[00:14:16] Using FIXED user_id = 8
+[00:14:16] Total rows in user_skills = 2
+[00:14:16] ROW: {"user_id":"3","syntax_fundamentals":"17","control_flow_logic":"24","data_structures":"65","oop_design":"23","algorithms_complexity":"99","debugging_problem_solving":"32"}
+[00:14:16] ROW: {"user_id":"6","syntax_fundamentals":"98","control_flow_logic":"25","data_structures":"16","oop_design":"96","algorithms_complexity":"24","debugging_problem_solving":"7"}
+[00:14:16] SQL = SELECT * FROM user_matrix WHERE user_id = 8
+[00:14:16] Rows for user_id=3: 0
+[00:14:16] No row for user_id=3… Trying fallback…
+[00:14:16] Fallback row used: {"user_id":"3","syntax_fundamentals":"17","control_flow_logic":"24","data_structures":"65","oop_design":"23","algorithms_complexity":"99","debugging_problem_solving":"32"}
+[00:14:16] Final response: {"syntax_fundamentals":17,"control_flow_logic":24,"data_structures":65,"oop_design":23,"algorithms_complexity":99,"debugging_problem_solving":32}
+[00:14:16] ===== END =====
+
+[00:14:46] ===== New Request =====
+[00:14:46] Using FIXED user_id = 8
+[00:14:46] Total rows in user_skills = 2
+[00:14:46] ROW: {"user_id":"3","syntax_fundamentals":"17","control_flow_logic":"24","data_structures":"65","oop_design":"23","algorithms_complexity":"99","debugging_problem_solving":"32"}
+[00:14:46] ROW: {"user_id":"6","syntax_fundamentals":"98","control_flow_logic":"25","data_structures":"16","oop_design":"96","algorithms_complexity":"24","debugging_problem_solving":"7"}
+[00:14:46] SQL = SELECT * FROM user_matrix WHERE user_id = 8
+[00:14:46] Rows for user_id=3: 0
+[00:14:46] No row for user_id=3… Trying fallback…
+[00:14:46] Fallback row used: {"user_id":"3","syntax_fundamentals":"17","control_flow_logic":"24","data_structures":"65","oop_design":"23","algorithms_complexity":"99","debugging_problem_solving":"32"}
+[00:14:46] Final response: {"syntax_fundamentals":17,"control_flow_logic":24,"data_structures":65,"oop_design":23,"algorithms_complexity":99,"debugging_problem_solving":32}
+[00:14:46] ===== END =====
+
+[00:15:16] ===== New Request =====
+[00:15:16] Using FIXED user_id = 8
+[00:15:16] Total rows in user_skills = 2
+[00:15:16] ROW: {"user_id":"3","syntax_fundamentals":"17","control_flow_logic":"24","data_structures":"65","oop_design":"23","algorithms_complexity":"99","debugging_problem_solving":"32"}
+[00:15:16] ROW: {"user_id":"6","syntax_fundamentals":"98","control_flow_logic":"25","data_structures":"16","oop_design":"96","algorithms_complexity":"24","debugging_problem_solving":"7"}
+[00:15:16] SQL = SELECT * FROM user_matrix WHERE user_id = 8
+[00:15:16] Rows for user_id=3: 0
+[00:15:16] No row for user_id=3… Trying fallback…
+[00:15:16] Fallback row used: {"user_id":"3","syntax_fundamentals":"17","control_flow_logic":"24","data_structures":"65","oop_design":"23","algorithms_complexity":"99","debugging_problem_solving":"32"}
+[00:15:16] Final response: {"syntax_fundamentals":17,"control_flow_logic":24,"data_structures":65,"oop_design":23,"algorithms_complexity":99,"debugging_problem_solving":32}
+[00:15:16] ===== END =====
+
+[00:15:46] ===== New Request =====
+[00:15:46] Using FIXED user_id = 8
+[00:15:46] Total rows in user_skills = 2
+[00:15:46] ROW: {"user_id":"3","syntax_fundamentals":"17","control_flow_logic":"24","data_structures":"65","oop_design":"23","algorithms_complexity":"99","debugging_problem_solving":"32"}
+[00:15:46] ROW: {"user_id":"6","syntax_fundamentals":"98","control_flow_logic":"25","data_structures":"16","oop_design":"96","algorithms_complexity":"24","debugging_problem_solving":"7"}
+[00:15:46] SQL = SELECT * FROM user_matrix WHERE user_id = 8
+[00:15:46] Rows for user_id=3: 0
+[00:15:46] No row for user_id=3… Trying fallback…
+[00:15:46] Fallback row used: {"user_id":"3","syntax_fundamentals":"17","control_flow_logic":"24","data_structures":"65","oop_design":"23","algorithms_complexity":"99","debugging_problem_solving":"32"}
+[00:15:46] Final response: {"syntax_fundamentals":17,"control_flow_logic":24,"data_structures":65,"oop_design":23,"algorithms_complexity":99,"debugging_problem_solving":32}
+[00:15:46] ===== END =====
+
+[00:16:16] ===== New Request =====
+[00:16:16] Using FIXED user_id = 8
+[00:16:16] Total rows in user_skills = 2
+[00:16:16] ROW: {"user_id":"3","syntax_fundamentals":"17","control_flow_logic":"24","data_structures":"65","oop_design":"23","algorithms_complexity":"99","debugging_problem_solving":"32"}
+[00:16:16] ROW: {"user_id":"6","syntax_fundamentals":"98","control_flow_logic":"25","data_structures":"16","oop_design":"96","algorithms_complexity":"24","debugging_problem_solving":"7"}
+[00:16:16] SQL = SELECT * FROM user_matrix WHERE user_id = 8
+[00:16:16] Rows for user_id=3: 0
+[00:16:16] No row for user_id=3… Trying fallback…
+[00:16:16] Fallback row used: {"user_id":"3","syntax_fundamentals":"17","control_flow_logic":"24","data_structures":"65","oop_design":"23","algorithms_complexity":"99","debugging_problem_solving":"32"}
+[00:16:16] Final response: {"syntax_fundamentals":17,"control_flow_logic":24,"data_structures":65,"oop_design":23,"algorithms_complexity":99,"debugging_problem_solving":32}
+[00:16:16] ===== END =====
+
+[00:16:46] ===== New Request =====
+[00:16:47] Using FIXED user_id = 8
+[00:16:47] Total rows in user_skills = 2
+[00:16:47] ROW: {"user_id":"3","syntax_fundamentals":"17","control_flow_logic":"24","data_structures":"65","oop_design":"23","algorithms_complexity":"99","debugging_problem_solving":"32"}
+[00:16:47] ROW: {"user_id":"6","syntax_fundamentals":"98","control_flow_logic":"25","data_structures":"16","oop_design":"96","algorithms_complexity":"24","debugging_problem_solving":"7"}
+[00:16:47] SQL = SELECT * FROM user_matrix WHERE user_id = 8
+[00:16:47] Rows for user_id=3: 0
+[00:16:47] No row for user_id=3… Trying fallback…
+[00:16:47] Fallback row used: {"user_id":"3","syntax_fundamentals":"17","control_flow_logic":"24","data_structures":"65","oop_design":"23","algorithms_complexity":"99","debugging_problem_solving":"32"}
+[00:16:47] Final response: {"syntax_fundamentals":17,"control_flow_logic":24,"data_structures":65,"oop_design":23,"algorithms_complexity":99,"debugging_problem_solving":32}
+[00:16:47] ===== END =====
+
+[00:17:16] ===== New Request =====
+[00:17:16] Using FIXED user_id = 8
+[00:17:16] Total rows in user_skills = 2
+[00:17:16] ROW: {"user_id":"3","syntax_fundamentals":"17","control_flow_logic":"24","data_structures":"65","oop_design":"23","algorithms_complexity":"99","debugging_problem_solving":"32"}
+[00:17:16] ROW: {"user_id":"6","syntax_fundamentals":"98","control_flow_logic":"25","data_structures":"16","oop_design":"96","algorithms_complexity":"24","debugging_problem_solving":"7"}
+[00:17:16] SQL = SELECT * FROM user_matrix WHERE user_id = 8
+[00:17:16] Rows for user_id=3: 0
+[00:17:16] No row for user_id=3… Trying fallback…
+[00:17:16] Fallback row used: {"user_id":"3","syntax_fundamentals":"17","control_flow_logic":"24","data_structures":"65","oop_design":"23","algorithms_complexity":"99","debugging_problem_solving":"32"}
+[00:17:16] Final response: {"syntax_fundamentals":17,"control_flow_logic":24,"data_structures":65,"oop_design":23,"algorithms_complexity":99,"debugging_problem_solving":32}
+[00:17:16] ===== END =====
+
+[00:17:46] ===== New Request =====
+[00:17:46] Using FIXED user_id = 8
+[00:17:46] Total rows in user_skills = 2
+[00:17:46] ROW: {"user_id":"3","syntax_fundamentals":"17","control_flow_logic":"24","data_structures":"65","oop_design":"23","algorithms_complexity":"99","debugging_problem_solving":"32"}
+[00:17:46] ROW: {"user_id":"6","syntax_fundamentals":"98","control_flow_logic":"25","data_structures":"16","oop_design":"96","algorithms_complexity":"24","debugging_problem_solving":"7"}
+[00:17:46] SQL = SELECT * FROM user_matrix WHERE user_id = 8
+[00:17:46] Rows for user_id=3: 0
+[00:17:46] No row for user_id=3… Trying fallback…
+[00:17:46] Fallback row used: {"user_id":"3","syntax_fundamentals":"17","control_flow_logic":"24","data_structures":"65","oop_design":"23","algorithms_complexity":"99","debugging_problem_solving":"32"}
+[00:17:46] Final response: {"syntax_fundamentals":17,"control_flow_logic":24,"data_structures":65,"oop_design":23,"algorithms_complexity":99,"debugging_problem_solving":32}
+[00:17:46] ===== END =====
+
+[00:18:21] ===== New Request =====
+[00:18:21] Using FIXED user_id = 8
+[00:18:21] Total rows in user_skills = 2
+[00:18:21] ROW: {"user_id":"3","syntax_fundamentals":"17","control_flow_logic":"24","data_structures":"65","oop_design":"23","algorithms_complexity":"99","debugging_problem_solving":"32"}
+[00:18:21] ROW: {"user_id":"6","syntax_fundamentals":"98","control_flow_logic":"25","data_structures":"16","oop_design":"96","algorithms_complexity":"24","debugging_problem_solving":"7"}
+[00:18:21] SQL = SELECT * FROM user_matrix WHERE user_id = 8
+[00:18:21] Rows for user_id=3: 0
+[00:18:21] No row for user_id=3… Trying fallback…
+[00:18:21] Fallback row used: {"user_id":"3","syntax_fundamentals":"17","control_flow_logic":"24","data_structures":"65","oop_design":"23","algorithms_complexity":"99","debugging_problem_solving":"32"}
+[00:18:21] Final response: {"syntax_fundamentals":17,"control_flow_logic":24,"data_structures":65,"oop_design":23,"algorithms_complexity":99,"debugging_problem_solving":32}
+[00:18:21] ===== END =====
+
+[00:18:46] ===== New Request =====
+[00:18:46] Using FIXED user_id = 8
+[00:18:46] Total rows in user_skills = 2
+[00:18:46] ROW: {"user_id":"3","syntax_fundamentals":"17","control_flow_logic":"24","data_structures":"65","oop_design":"23","algorithms_complexity":"99","debugging_problem_solving":"32"}
+[00:18:46] ROW: {"user_id":"6","syntax_fundamentals":"98","control_flow_logic":"25","data_structures":"16","oop_design":"96","algorithms_complexity":"24","debugging_problem_solving":"7"}
+[00:18:46] SQL = SELECT * FROM user_matrix WHERE user_id = 8
+[00:18:46] Rows for user_id=3: 0
+[00:18:46] No row for user_id=3… Trying fallback…
+[00:18:46] Fallback row used: {"user_id":"3","syntax_fundamentals":"17","control_flow_logic":"24","data_structures":"65","oop_design":"23","algorithms_complexity":"99","debugging_problem_solving":"32"}
+[00:18:46] Final response: {"syntax_fundamentals":17,"control_flow_logic":24,"data_structures":65,"oop_design":23,"algorithms_complexity":99,"debugging_problem_solving":32}
+[00:18:46] ===== END =====
+
+[00:19:16] ===== New Request =====
+[00:19:16] Using FIXED user_id = 8
+[00:19:16] Total rows in user_skills = 2
+[00:19:16] ROW: {"user_id":"3","syntax_fundamentals":"17","control_flow_logic":"24","data_structures":"65","oop_design":"23","algorithms_complexity":"99","debugging_problem_solving":"32"}
+[00:19:16] ROW: {"user_id":"6","syntax_fundamentals":"98","control_flow_logic":"25","data_structures":"16","oop_design":"96","algorithms_complexity":"24","debugging_problem_solving":"7"}
+[00:19:16] SQL = SELECT * FROM user_matrix WHERE user_id = 8
+[00:19:17] Rows for user_id=3: 0
+[00:19:17] No row for user_id=3… Trying fallback…
+[00:19:17] Fallback row used: {"user_id":"3","syntax_fundamentals":"17","control_flow_logic":"24","data_structures":"65","oop_design":"23","algorithms_complexity":"99","debugging_problem_solving":"32"}
+[00:19:17] Final response: {"syntax_fundamentals":17,"control_flow_logic":24,"data_structures":65,"oop_design":23,"algorithms_complexity":99,"debugging_problem_solving":32}
+[00:19:17] ===== END =====
+
+[00:20:07] ===== New Request =====
+[00:20:07] Using FIXED user_id = 8
+[00:20:07] Total rows in user_skills = 2
+[00:20:07] ROW: {"user_id":"3","syntax_fundamentals":"17","control_flow_logic":"24","data_structures":"65","oop_design":"23","algorithms_complexity":"99","debugging_problem_solving":"32"}
+[00:20:07] ROW: {"user_id":"6","syntax_fundamentals":"98","control_flow_logic":"25","data_structures":"16","oop_design":"96","algorithms_complexity":"24","debugging_problem_solving":"7"}
+[00:20:07] SQL = SELECT * FROM user_matrix WHERE user_id = 8
+[00:20:07] Rows for user_id=3: 0
+[00:20:07] No row for user_id=3… Trying fallback…
+[00:20:07] Fallback row used: {"user_id":"3","syntax_fundamentals":"17","control_flow_logic":"24","data_structures":"65","oop_design":"23","algorithms_complexity":"99","debugging_problem_solving":"32"}
+[00:20:07] Final response: {"syntax_fundamentals":17,"control_flow_logic":24,"data_structures":65,"oop_design":23,"algorithms_complexity":99,"debugging_problem_solving":32}
+[00:20:07] ===== END =====
+
+[00:21:07] ===== New Request =====
+[00:21:07] Using FIXED user_id = 8
+[00:21:07] Total rows in user_skills = 2
+[00:21:07] ROW: {"user_id":"3","syntax_fundamentals":"17","control_flow_logic":"24","data_structures":"65","oop_design":"23","algorithms_complexity":"99","debugging_problem_solving":"32"}
+[00:21:07] ROW: {"user_id":"6","syntax_fundamentals":"98","control_flow_logic":"25","data_structures":"16","oop_design":"96","algorithms_complexity":"24","debugging_problem_solving":"7"}
+[00:21:07] SQL = SELECT * FROM user_matrix WHERE user_id = 8
+[00:21:07] Rows for user_id=3: 0
+[00:21:07] No row for user_id=3… Trying fallback…
+[00:21:07] Fallback row used: {"user_id":"3","syntax_fundamentals":"17","control_flow_logic":"24","data_structures":"65","oop_design":"23","algorithms_complexity":"99","debugging_problem_solving":"32"}
+[00:21:07] Final response: {"syntax_fundamentals":17,"control_flow_logic":24,"data_structures":65,"oop_design":23,"algorithms_complexity":99,"debugging_problem_solving":32}
+[00:21:07] ===== END =====
+
+[00:22:07] ===== New Request =====
+[00:22:07] Using FIXED user_id = 8
+[00:22:07] Total rows in user_skills = 2
+[00:22:07] ROW: {"user_id":"3","syntax_fundamentals":"17","control_flow_logic":"24","data_structures":"65","oop_design":"23","algorithms_complexity":"99","debugging_problem_solving":"32"}
+[00:22:07] ROW: {"user_id":"6","syntax_fundamentals":"98","control_flow_logic":"25","data_structures":"16","oop_design":"96","algorithms_complexity":"24","debugging_problem_solving":"7"}
+[00:22:07] SQL = SELECT * FROM user_matrix WHERE user_id = 8
+[00:22:07] Rows for user_id=3: 0
+[00:22:07] No row for user_id=3… Trying fallback…
+[00:22:07] Fallback row used: {"user_id":"3","syntax_fundamentals":"17","control_flow_logic":"24","data_structures":"65","oop_design":"23","algorithms_complexity":"99","debugging_problem_solving":"32"}
+[00:22:07] Final response: {"syntax_fundamentals":17,"control_flow_logic":24,"data_structures":65,"oop_design":23,"algorithms_complexity":99,"debugging_problem_solving":32}
+[00:22:07] ===== END =====
+
+[00:23:08] ===== New Request =====
+[00:23:08] Using FIXED user_id = 8
+[00:23:08] Total rows in user_skills = 2
+[00:23:08] ROW: {"user_id":"3","syntax_fundamentals":"17","control_flow_logic":"24","data_structures":"65","oop_design":"23","algorithms_complexity":"99","debugging_problem_solving":"32"}
+[00:23:08] ROW: {"user_id":"6","syntax_fundamentals":"98","control_flow_logic":"25","data_structures":"16","oop_design":"96","algorithms_complexity":"24","debugging_problem_solving":"7"}
+[00:23:08] SQL = SELECT * FROM user_matrix WHERE user_id = 8
+[00:23:08] Rows for user_id=3: 0
+[00:23:08] No row for user_id=3… Trying fallback…
+[00:23:08] Fallback row used: {"user_id":"3","syntax_fundamentals":"17","control_flow_logic":"24","data_structures":"65","oop_design":"23","algorithms_complexity":"99","debugging_problem_solving":"32"}
+[00:23:08] Final response: {"syntax_fundamentals":17,"control_flow_logic":24,"data_structures":65,"oop_design":23,"algorithms_complexity":99,"debugging_problem_solving":32}
+[00:23:08] ===== END =====
+
+[00:24:08] ===== New Request =====
+[00:24:08] Using FIXED user_id = 8
+[00:24:08] Total rows in user_skills = 2
+[00:24:08] ROW: {"user_id":"3","syntax_fundamentals":"17","control_flow_logic":"24","data_structures":"65","oop_design":"23","algorithms_complexity":"99","debugging_problem_solving":"32"}
+[00:24:08] ROW: {"user_id":"6","syntax_fundamentals":"98","control_flow_logic":"25","data_structures":"16","oop_design":"96","algorithms_complexity":"24","debugging_problem_solving":"7"}
+[00:24:08] SQL = SELECT * FROM user_matrix WHERE user_id = 8
+[00:24:08] Rows for user_id=3: 0
+[00:24:08] No row for user_id=3… Trying fallback…
+[00:24:08] Fallback row used: {"user_id":"3","syntax_fundamentals":"17","control_flow_logic":"24","data_structures":"65","oop_design":"23","algorithms_complexity":"99","debugging_problem_solving":"32"}
+[00:24:08] Final response: {"syntax_fundamentals":17,"control_flow_logic":24,"data_structures":65,"oop_design":23,"algorithms_complexity":99,"debugging_problem_solving":32}
+[00:24:08] ===== END =====
+
+[00:25:07] ===== New Request =====
+[00:25:07] Using FIXED user_id = 8
+[00:25:07] Total rows in user_skills = 2
+[00:25:07] ROW: {"user_id":"3","syntax_fundamentals":"17","control_flow_logic":"24","data_structures":"65","oop_design":"23","algorithms_complexity":"99","debugging_problem_solving":"32"}
+[00:25:07] ROW: {"user_id":"6","syntax_fundamentals":"98","control_flow_logic":"25","data_structures":"16","oop_design":"96","algorithms_complexity":"24","debugging_problem_solving":"7"}
+[00:25:07] SQL = SELECT * FROM user_matrix WHERE user_id = 8
+[00:25:07] Rows for user_id=3: 0
+[00:25:07] No row for user_id=3… Trying fallback…
+[00:25:07] Fallback row used: {"user_id":"3","syntax_fundamentals":"17","control_flow_logic":"24","data_structures":"65","oop_design":"23","algorithms_complexity":"99","debugging_problem_solving":"32"}
+[00:25:07] Final response: {"syntax_fundamentals":17,"control_flow_logic":24,"data_structures":65,"oop_design":23,"algorithms_complexity":99,"debugging_problem_solving":32}
+[00:25:07] ===== END =====
+
+[00:26:07] ===== New Request =====
+[00:26:07] Using FIXED user_id = 8
+[00:26:07] Total rows in user_skills = 2
+[00:26:07] ROW: {"user_id":"3","syntax_fundamentals":"17","control_flow_logic":"24","data_structures":"65","oop_design":"23","algorithms_complexity":"99","debugging_problem_solving":"32"}
+[00:26:07] ROW: {"user_id":"6","syntax_fundamentals":"98","control_flow_logic":"25","data_structures":"16","oop_design":"96","algorithms_complexity":"24","debugging_problem_solving":"7"}
+[00:26:07] SQL = SELECT * FROM user_matrix WHERE user_id = 8
+[00:26:07] Rows for user_id=3: 0
+[00:26:08] No row for user_id=3… Trying fallback…
+[00:26:08] Fallback row used: {"user_id":"3","syntax_fundamentals":"17","control_flow_logic":"24","data_structures":"65","oop_design":"23","algorithms_complexity":"99","debugging_problem_solving":"32"}
+[00:26:08] Final response: {"syntax_fundamentals":17,"control_flow_logic":24,"data_structures":65,"oop_design":23,"algorithms_complexity":99,"debugging_problem_solving":32}
+[00:26:08] ===== END =====
+
+[00:27:07] ===== New Request =====
+[00:27:07] Using FIXED user_id = 8
+[00:27:07] Total rows in user_skills = 2
+[00:27:07] ROW: {"user_id":"3","syntax_fundamentals":"17","control_flow_logic":"24","data_structures":"65","oop_design":"23","algorithms_complexity":"99","debugging_problem_solving":"32"}
+[00:27:07] ROW: {"user_id":"6","syntax_fundamentals":"98","control_flow_logic":"25","data_structures":"16","oop_design":"96","algorithms_complexity":"24","debugging_problem_solving":"7"}
+[00:27:07] SQL = SELECT * FROM user_matrix WHERE user_id = 8
+[00:27:07] Rows for user_id=3: 0
+[00:27:07] No row for user_id=3… Trying fallback…
+[00:27:07] Fallback row used: {"user_id":"3","syntax_fundamentals":"17","control_flow_logic":"24","data_structures":"65","oop_design":"23","algorithms_complexity":"99","debugging_problem_solving":"32"}
+[00:27:07] Final response: {"syntax_fundamentals":17,"control_flow_logic":24,"data_structures":65,"oop_design":23,"algorithms_complexity":99,"debugging_problem_solving":32}
+[00:27:07] ===== END =====
+
+[00:28:08] ===== New Request =====
+[00:28:08] Using FIXED user_id = 8
+[00:28:08] Total rows in user_skills = 2
+[00:28:08] ROW: {"user_id":"3","syntax_fundamentals":"17","control_flow_logic":"24","data_structures":"65","oop_design":"23","algorithms_complexity":"99","debugging_problem_solving":"32"}
+[00:28:08] ROW: {"user_id":"6","syntax_fundamentals":"98","control_flow_logic":"25","data_structures":"16","oop_design":"96","algorithms_complexity":"24","debugging_problem_solving":"7"}
+[00:28:08] SQL = SELECT * FROM user_matrix WHERE user_id = 8
+[00:28:08] Rows for user_id=3: 0
+[00:28:08] No row for user_id=3… Trying fallback…
+[00:28:08] Fallback row used: {"user_id":"3","syntax_fundamentals":"17","control_flow_logic":"24","data_structures":"65","oop_design":"23","algorithms_complexity":"99","debugging_problem_solving":"32"}
+[00:28:08] Final response: {"syntax_fundamentals":17,"control_flow_logic":24,"data_structures":65,"oop_design":23,"algorithms_complexity":99,"debugging_problem_solving":32}
+[00:28:08] ===== END =====
+
+[00:29:08] ===== New Request =====
+[00:29:08] Using FIXED user_id = 8
+[00:29:08] Total rows in user_skills = 2
+[00:29:08] ROW: {"user_id":"3","syntax_fundamentals":"17","control_flow_logic":"24","data_structures":"65","oop_design":"23","algorithms_complexity":"99","debugging_problem_solving":"32"}
+[00:29:08] ROW: {"user_id":"6","syntax_fundamentals":"98","control_flow_logic":"25","data_structures":"16","oop_design":"96","algorithms_complexity":"24","debugging_problem_solving":"7"}
+[00:29:08] SQL = SELECT * FROM user_matrix WHERE user_id = 8
+[00:29:08] Rows for user_id=3: 0
+[00:29:08] No row for user_id=3… Trying fallback…
+[00:29:08] Fallback row used: {"user_id":"3","syntax_fundamentals":"17","control_flow_logic":"24","data_structures":"65","oop_design":"23","algorithms_complexity":"99","debugging_problem_solving":"32"}
+[00:29:08] Final response: {"syntax_fundamentals":17,"control_flow_logic":24,"data_structures":65,"oop_design":23,"algorithms_complexity":99,"debugging_problem_solving":32}
+[00:29:08] ===== END =====
+
+[00:30:07] ===== New Request =====
+[00:30:07] Using FIXED user_id = 8
+[00:30:07] Total rows in user_skills = 2
+[00:30:07] ROW: {"user_id":"3","syntax_fundamentals":"17","control_flow_logic":"24","data_structures":"65","oop_design":"23","algorithms_complexity":"99","debugging_problem_solving":"32"}
+[00:30:07] ROW: {"user_id":"6","syntax_fundamentals":"98","control_flow_logic":"25","data_structures":"16","oop_design":"96","algorithms_complexity":"24","debugging_problem_solving":"7"}
+[00:30:07] SQL = SELECT * FROM user_matrix WHERE user_id = 8
+[00:30:07] Rows for user_id=3: 0
+[00:30:07] No row for user_id=3… Trying fallback…
+[00:30:07] Fallback row used: {"user_id":"3","syntax_fundamentals":"17","control_flow_logic":"24","data_structures":"65","oop_design":"23","algorithms_complexity":"99","debugging_problem_solving":"32"}
+[00:30:07] Final response: {"syntax_fundamentals":17,"control_flow_logic":24,"data_structures":65,"oop_design":23,"algorithms_complexity":99,"debugging_problem_solving":32}
+[00:30:07] ===== END =====
+
+[00:31:07] ===== New Request =====
+[00:31:07] Using FIXED user_id = 8
+[00:31:07] Total rows in user_skills = 2
+[00:31:07] ROW: {"user_id":"3","syntax_fundamentals":"17","control_flow_logic":"24","data_structures":"65","oop_design":"23","algorithms_complexity":"99","debugging_problem_solving":"32"}
+[00:31:07] ROW: {"user_id":"6","syntax_fundamentals":"98","control_flow_logic":"25","data_structures":"16","oop_design":"96","algorithms_complexity":"24","debugging_problem_solving":"7"}
+[00:31:07] SQL = SELECT * FROM user_matrix WHERE user_id = 8
+[00:31:07] Rows for user_id=3: 0
+[00:31:07] No row for user_id=3… Trying fallback…
+[00:31:07] Fallback row used: {"user_id":"3","syntax_fundamentals":"17","control_flow_logic":"24","data_structures":"65","oop_design":"23","algorithms_complexity":"99","debugging_problem_solving":"32"}
+[00:31:07] Final response: {"syntax_fundamentals":17,"control_flow_logic":24,"data_structures":65,"oop_design":23,"algorithms_complexity":99,"debugging_problem_solving":32}
+[00:31:07] ===== END =====
+
+[00:32:08] ===== New Request =====
+[00:32:08] Using FIXED user_id = 8
+[00:32:08] Total rows in user_skills = 2
+[00:32:08] ROW: {"user_id":"3","syntax_fundamentals":"17","control_flow_logic":"24","data_structures":"65","oop_design":"23","algorithms_complexity":"99","debugging_problem_solving":"32"}
+[00:32:08] ROW: {"user_id":"6","syntax_fundamentals":"98","control_flow_logic":"25","data_structures":"16","oop_design":"96","algorithms_complexity":"24","debugging_problem_solving":"7"}
+[00:32:08] SQL = SELECT * FROM user_matrix WHERE user_id = 8
+[00:32:08] Rows for user_id=3: 0
+[00:32:08] No row for user_id=3… Trying fallback…
+[00:32:08] Fallback row used: {"user_id":"3","syntax_fundamentals":"17","control_flow_logic":"24","data_structures":"65","oop_design":"23","algorithms_complexity":"99","debugging_problem_solving":"32"}
+[00:32:08] Final response: {"syntax_fundamentals":17,"control_flow_logic":24,"data_structures":65,"oop_design":23,"algorithms_complexity":99,"debugging_problem_solving":32}
+[00:32:08] ===== END =====
+
+[00:33:08] ===== New Request =====
+[00:33:08] Using FIXED user_id = 8
+[00:33:08] Total rows in user_skills = 2
+[00:33:08] ROW: {"user_id":"3","syntax_fundamentals":"17","control_flow_logic":"24","data_structures":"65","oop_design":"23","algorithms_complexity":"99","debugging_problem_solving":"32"}
+[00:33:08] ROW: {"user_id":"6","syntax_fundamentals":"98","control_flow_logic":"25","data_structures":"16","oop_design":"96","algorithms_complexity":"24","debugging_problem_solving":"7"}
+[00:33:08] SQL = SELECT * FROM user_matrix WHERE user_id = 8
+[00:33:08] Rows for user_id=3: 0
+[00:33:08] No row for user_id=3… Trying fallback…
+[00:33:08] Fallback row used: {"user_id":"3","syntax_fundamentals":"17","control_flow_logic":"24","data_structures":"65","oop_design":"23","algorithms_complexity":"99","debugging_problem_solving":"32"}
+[00:33:08] Final response: {"syntax_fundamentals":17,"control_flow_logic":24,"data_structures":65,"oop_design":23,"algorithms_complexity":99,"debugging_problem_solving":32}
+[00:33:08] ===== END =====
+
+[00:34:07] ===== New Request =====
+[00:34:07] Using FIXED user_id = 8
+[00:34:07] Total rows in user_skills = 2
+[00:34:07] ROW: {"user_id":"3","syntax_fundamentals":"17","control_flow_logic":"24","data_structures":"65","oop_design":"23","algorithms_complexity":"99","debugging_problem_solving":"32"}
+[00:34:07] ROW: {"user_id":"6","syntax_fundamentals":"98","control_flow_logic":"25","data_structures":"16","oop_design":"96","algorithms_complexity":"24","debugging_problem_solving":"7"}
+[00:34:07] SQL = SELECT * FROM user_matrix WHERE user_id = 8
+[00:34:08] Rows for user_id=3: 0
+[00:34:08] No row for user_id=3… Trying fallback…
+[00:34:08] Fallback row used: {"user_id":"3","syntax_fundamentals":"17","control_flow_logic":"24","data_structures":"65","oop_design":"23","algorithms_complexity":"99","debugging_problem_solving":"32"}
+[00:34:08] Final response: {"syntax_fundamentals":17,"control_flow_logic":24,"data_structures":65,"oop_design":23,"algorithms_complexity":99,"debugging_problem_solving":32}
+[00:34:08] ===== END =====
+
+[00:35:07] ===== New Request =====
+[00:35:07] Using FIXED user_id = 8
+[00:35:07] Total rows in user_skills = 2
+[00:35:07] ROW: {"user_id":"3","syntax_fundamentals":"17","control_flow_logic":"24","data_structures":"65","oop_design":"23","algorithms_complexity":"99","debugging_problem_solving":"32"}
+[00:35:07] ROW: {"user_id":"6","syntax_fundamentals":"98","control_flow_logic":"25","data_structures":"16","oop_design":"96","algorithms_complexity":"24","debugging_problem_solving":"7"}
+[00:35:07] SQL = SELECT * FROM user_matrix WHERE user_id = 8
+[00:35:07] Rows for user_id=3: 0
+[00:35:07] No row for user_id=3… Trying fallback…
+[00:35:07] Fallback row used: {"user_id":"3","syntax_fundamentals":"17","control_flow_logic":"24","data_structures":"65","oop_design":"23","algorithms_complexity":"99","debugging_problem_solving":"32"}
+[00:35:07] Final response: {"syntax_fundamentals":17,"control_flow_logic":24,"data_structures":65,"oop_design":23,"algorithms_complexity":99,"debugging_problem_solving":32}
+[00:35:07] ===== END =====
+
+[00:36:07] ===== New Request =====
+[00:36:08] Using FIXED user_id = 8
+[00:36:08] Total rows in user_skills = 2
+[00:36:08] ROW: {"user_id":"3","syntax_fundamentals":"17","control_flow_logic":"24","data_structures":"65","oop_design":"23","algorithms_complexity":"99","debugging_problem_solving":"32"}
+[00:36:08] ROW: {"user_id":"6","syntax_fundamentals":"98","control_flow_logic":"25","data_structures":"16","oop_design":"96","algorithms_complexity":"24","debugging_problem_solving":"7"}
+[00:36:08] SQL = SELECT * FROM user_matrix WHERE user_id = 8
+[00:36:08] Rows for user_id=3: 0
+[00:36:08] No row for user_id=3… Trying fallback…
+[00:36:08] Fallback row used: {"user_id":"3","syntax_fundamentals":"17","control_flow_logic":"24","data_structures":"65","oop_design":"23","algorithms_complexity":"99","debugging_problem_solving":"32"}
+[00:36:08] Final response: {"syntax_fundamentals":17,"control_flow_logic":24,"data_structures":65,"oop_design":23,"algorithms_complexity":99,"debugging_problem_solving":32}
+[00:36:08] ===== END =====
+
+[00:37:07] ===== New Request =====
+[00:37:07] Using FIXED user_id = 8
+[00:37:07] Total rows in user_skills = 2
+[00:37:07] ROW: {"user_id":"3","syntax_fundamentals":"17","control_flow_logic":"24","data_structures":"65","oop_design":"23","algorithms_complexity":"99","debugging_problem_solving":"32"}
+[00:37:07] ROW: {"user_id":"6","syntax_fundamentals":"98","control_flow_logic":"25","data_structures":"16","oop_design":"96","algorithms_complexity":"24","debugging_problem_solving":"7"}
+[00:37:07] SQL = SELECT * FROM user_matrix WHERE user_id = 8
+[00:37:07] Rows for user_id=3: 0
+[00:37:07] No row for user_id=3… Trying fallback…
+[00:37:07] Fallback row used: {"user_id":"3","syntax_fundamentals":"17","control_flow_logic":"24","data_structures":"65","oop_design":"23","algorithms_complexity":"99","debugging_problem_solving":"32"}
+[00:37:07] Final response: {"syntax_fundamentals":17,"control_flow_logic":24,"data_structures":65,"oop_design":23,"algorithms_complexity":99,"debugging_problem_solving":32}
+[00:37:08] ===== END =====
+
+[00:38:07] ===== New Request =====
+[00:38:07] Using FIXED user_id = 8
+[00:38:07] Total rows in user_skills = 2
+[00:38:07] ROW: {"user_id":"3","syntax_fundamentals":"17","control_flow_logic":"24","data_structures":"65","oop_design":"23","algorithms_complexity":"99","debugging_problem_solving":"32"}
+[00:38:07] ROW: {"user_id":"6","syntax_fundamentals":"98","control_flow_logic":"25","data_structures":"16","oop_design":"96","algorithms_complexity":"24","debugging_problem_solving":"7"}
+[00:38:08] SQL = SELECT * FROM user_matrix WHERE user_id = 8
+[00:38:08] Rows for user_id=3: 0
+[00:38:08] No row for user_id=3… Trying fallback…
+[00:38:08] Fallback row used: {"user_id":"3","syntax_fundamentals":"17","control_flow_logic":"24","data_structures":"65","oop_design":"23","algorithms_complexity":"99","debugging_problem_solving":"32"}
+[00:38:08] Final response: {"syntax_fundamentals":17,"control_flow_logic":24,"data_structures":65,"oop_design":23,"algorithms_complexity":99,"debugging_problem_solving":32}
+[00:38:08] ===== END =====
+
+[00:39:07] ===== New Request =====
+[00:39:07] Using FIXED user_id = 8
+[00:39:07] Total rows in user_skills = 2
+[00:39:08] ROW: {"user_id":"3","syntax_fundamentals":"17","control_flow_logic":"24","data_structures":"65","oop_design":"23","algorithms_complexity":"99","debugging_problem_solving":"32"}
+[00:39:08] ROW: {"user_id":"6","syntax_fundamentals":"98","control_flow_logic":"25","data_structures":"16","oop_design":"96","algorithms_complexity":"24","debugging_problem_solving":"7"}
+[00:39:08] SQL = SELECT * FROM user_matrix WHERE user_id = 8
+[00:39:08] Rows for user_id=3: 0
+[00:39:08] No row for user_id=3… Trying fallback…
+[00:39:08] Fallback row used: {"user_id":"3","syntax_fundamentals":"17","control_flow_logic":"24","data_structures":"65","oop_design":"23","algorithms_complexity":"99","debugging_problem_solving":"32"}
+[00:39:08] Final response: {"syntax_fundamentals":17,"control_flow_logic":24,"data_structures":65,"oop_design":23,"algorithms_complexity":99,"debugging_problem_solving":32}
+[00:39:08] ===== END =====
+
+[00:40:07] ===== New Request =====
+[00:40:07] Using FIXED user_id = 8
+[00:40:07] Total rows in user_skills = 2
+[00:40:07] ROW: {"user_id":"3","syntax_fundamentals":"17","control_flow_logic":"24","data_structures":"65","oop_design":"23","algorithms_complexity":"99","debugging_problem_solving":"32"}
+[00:40:07] ROW: {"user_id":"6","syntax_fundamentals":"98","control_flow_logic":"25","data_structures":"16","oop_design":"96","algorithms_complexity":"24","debugging_problem_solving":"7"}
+[00:40:07] SQL = SELECT * FROM user_matrix WHERE user_id = 8
+[00:40:07] Rows for user_id=3: 0
+[00:40:07] No row for user_id=3… Trying fallback…
+[00:40:07] Fallback row used: {"user_id":"3","syntax_fundamentals":"17","control_flow_logic":"24","data_structures":"65","oop_design":"23","algorithms_complexity":"99","debugging_problem_solving":"32"}
+[00:40:07] Final response: {"syntax_fundamentals":17,"control_flow_logic":24,"data_structures":65,"oop_design":23,"algorithms_complexity":99,"debugging_problem_solving":32}
+[00:40:07] ===== END =====
+
+[00:41:07] ===== New Request =====
+[00:41:07] Using FIXED user_id = 8
+[00:41:08] Total rows in user_skills = 2
+[00:41:08] ROW: {"user_id":"3","syntax_fundamentals":"17","control_flow_logic":"24","data_structures":"65","oop_design":"23","algorithms_complexity":"99","debugging_problem_solving":"32"}
+[00:41:08] ROW: {"user_id":"6","syntax_fundamentals":"98","control_flow_logic":"25","data_structures":"16","oop_design":"96","algorithms_complexity":"24","debugging_problem_solving":"7"}
+[00:41:08] SQL = SELECT * FROM user_matrix WHERE user_id = 8
+[00:41:08] Rows for user_id=3: 0
+[00:41:08] No row for user_id=3… Trying fallback…
+[00:41:08] Fallback row used: {"user_id":"3","syntax_fundamentals":"17","control_flow_logic":"24","data_structures":"65","oop_design":"23","algorithms_complexity":"99","debugging_problem_solving":"32"}
+[00:41:08] Final response: {"syntax_fundamentals":17,"control_flow_logic":24,"data_structures":65,"oop_design":23,"algorithms_complexity":99,"debugging_problem_solving":32}
+[00:41:08] ===== END =====
+
+[00:42:08] ===== New Request =====
+[00:42:08] Using FIXED user_id = 8
+[00:42:08] Total rows in user_skills = 2
+[00:42:08] ROW: {"user_id":"3","syntax_fundamentals":"17","control_flow_logic":"24","data_structures":"65","oop_design":"23","algorithms_complexity":"99","debugging_problem_solving":"32"}
+[00:42:08] ROW: {"user_id":"6","syntax_fundamentals":"98","control_flow_logic":"25","data_structures":"16","oop_design":"96","algorithms_complexity":"24","debugging_problem_solving":"7"}
+[00:42:08] SQL = SELECT * FROM user_matrix WHERE user_id = 8
+[00:42:08] Rows for user_id=3: 0
+[00:42:08] No row for user_id=3… Trying fallback…
+[00:42:08] Fallback row used: {"user_id":"3","syntax_fundamentals":"17","control_flow_logic":"24","data_structures":"65","oop_design":"23","algorithms_complexity":"99","debugging_problem_solving":"32"}
+[00:42:08] Final response: {"syntax_fundamentals":17,"control_flow_logic":24,"data_structures":65,"oop_design":23,"algorithms_complexity":99,"debugging_problem_solving":32}
+[00:42:08] ===== END =====
+
+[00:43:07] ===== New Request =====
+[00:43:07] Using FIXED user_id = 8
+[00:43:07] Total rows in user_skills = 2
+[00:43:07] ROW: {"user_id":"3","syntax_fundamentals":"17","control_flow_logic":"24","data_structures":"65","oop_design":"23","algorithms_complexity":"99","debugging_problem_solving":"32"}
+[00:43:08] ROW: {"user_id":"6","syntax_fundamentals":"98","control_flow_logic":"25","data_structures":"16","oop_design":"96","algorithms_complexity":"24","debugging_problem_solving":"7"}
+[00:43:08] SQL = SELECT * FROM user_matrix WHERE user_id = 8
+[00:43:08] Rows for user_id=3: 0
+[00:43:08] No row for user_id=3… Trying fallback…
+[00:43:08] Fallback row used: {"user_id":"3","syntax_fundamentals":"17","control_flow_logic":"24","data_structures":"65","oop_design":"23","algorithms_complexity":"99","debugging_problem_solving":"32"}
+[00:43:08] Final response: {"syntax_fundamentals":17,"control_flow_logic":24,"data_structures":65,"oop_design":23,"algorithms_complexity":99,"debugging_problem_solving":32}
+[00:43:08] ===== END =====
+
+[00:44:07] ===== New Request =====
+[00:44:07] Using FIXED user_id = 8
+[00:44:07] Total rows in user_skills = 2
+[00:44:07] ROW: {"user_id":"3","syntax_fundamentals":"17","control_flow_logic":"24","data_structures":"65","oop_design":"23","algorithms_complexity":"99","debugging_problem_solving":"32"}
+[00:44:08] ROW: {"user_id":"6","syntax_fundamentals":"98","control_flow_logic":"25","data_structures":"16","oop_design":"96","algorithms_complexity":"24","debugging_problem_solving":"7"}
+[00:44:08] SQL = SELECT * FROM user_matrix WHERE user_id = 8
+[00:44:08] Rows for user_id=3: 0
+[00:44:08] No row for user_id=3… Trying fallback…
+[00:44:08] Fallback row used: {"user_id":"3","syntax_fundamentals":"17","control_flow_logic":"24","data_structures":"65","oop_design":"23","algorithms_complexity":"99","debugging_problem_solving":"32"}
+[00:44:08] Final response: {"syntax_fundamentals":17,"control_flow_logic":24,"data_structures":65,"oop_design":23,"algorithms_complexity":99,"debugging_problem_solving":32}
+[00:44:08] ===== END =====
+
+[00:45:07] ===== New Request =====
+[00:45:07] Using FIXED user_id = 8
+[00:45:07] Total rows in user_skills = 2
+[00:45:07] ROW: {"user_id":"3","syntax_fundamentals":"17","control_flow_logic":"24","data_structures":"65","oop_design":"23","algorithms_complexity":"99","debugging_problem_solving":"32"}
+[00:45:08] ROW: {"user_id":"6","syntax_fundamentals":"98","control_flow_logic":"25","data_structures":"16","oop_design":"96","algorithms_complexity":"24","debugging_problem_solving":"7"}
+[00:45:08] SQL = SELECT * FROM user_matrix WHERE user_id = 8
+[00:45:08] Rows for user_id=3: 0
+[00:45:08] No row for user_id=3… Trying fallback…
+[00:45:08] Fallback row used: {"user_id":"3","syntax_fundamentals":"17","control_flow_logic":"24","data_structures":"65","oop_design":"23","algorithms_complexity":"99","debugging_problem_solving":"32"}
+[00:45:08] Final response: {"syntax_fundamentals":17,"control_flow_logic":24,"data_structures":65,"oop_design":23,"algorithms_complexity":99,"debugging_problem_solving":32}
+[00:45:08] ===== END =====
+
+[00:46:07] ===== New Request =====
+[00:46:07] Using FIXED user_id = 8
+[00:46:07] Total rows in user_skills = 2
+[00:46:07] ROW: {"user_id":"3","syntax_fundamentals":"17","control_flow_logic":"24","data_structures":"65","oop_design":"23","algorithms_complexity":"99","debugging_problem_solving":"32"}
+[00:46:08] ROW: {"user_id":"6","syntax_fundamentals":"98","control_flow_logic":"25","data_structures":"16","oop_design":"96","algorithms_complexity":"24","debugging_problem_solving":"7"}
+[00:46:08] SQL = SELECT * FROM user_matrix WHERE user_id = 8
+[00:46:08] Rows for user_id=3: 0
+[00:46:08] No row for user_id=3… Trying fallback…
+[00:46:08] Fallback row used: {"user_id":"3","syntax_fundamentals":"17","control_flow_logic":"24","data_structures":"65","oop_design":"23","algorithms_complexity":"99","debugging_problem_solving":"32"}
+[00:46:08] Final response: {"syntax_fundamentals":17,"control_flow_logic":24,"data_structures":65,"oop_design":23,"algorithms_complexity":99,"debugging_problem_solving":32}
+[00:46:08] ===== END =====
+
+[00:47:07] ===== New Request =====
+[00:47:07] Using FIXED user_id = 8
+[00:47:07] Total rows in user_skills = 2
+[00:47:07] ROW: {"user_id":"3","syntax_fundamentals":"17","control_flow_logic":"24","data_structures":"65","oop_design":"23","algorithms_complexity":"99","debugging_problem_solving":"32"}
+[00:47:07] ROW: {"user_id":"6","syntax_fundamentals":"98","control_flow_logic":"25","data_structures":"16","oop_design":"96","algorithms_complexity":"24","debugging_problem_solving":"7"}
+[00:47:07] SQL = SELECT * FROM user_matrix WHERE user_id = 8
+[00:47:07] Rows for user_id=3: 0
+[00:47:07] No row for user_id=3… Trying fallback…
+[00:47:07] Fallback row used: {"user_id":"3","syntax_fundamentals":"17","control_flow_logic":"24","data_structures":"65","oop_design":"23","algorithms_complexity":"99","debugging_problem_solving":"32"}
+[00:47:08] Final response: {"syntax_fundamentals":17,"control_flow_logic":24,"data_structures":65,"oop_design":23,"algorithms_complexity":99,"debugging_problem_solving":32}
+[00:47:08] ===== END =====
+
+[00:48:08] ===== New Request =====
+[00:48:08] Using FIXED user_id = 8
+[00:48:08] Total rows in user_skills = 2
+[00:48:08] ROW: {"user_id":"3","syntax_fundamentals":"17","control_flow_logic":"24","data_structures":"65","oop_design":"23","algorithms_complexity":"99","debugging_problem_solving":"32"}
+[00:48:08] ROW: {"user_id":"6","syntax_fundamentals":"98","control_flow_logic":"25","data_structures":"16","oop_design":"96","algorithms_complexity":"24","debugging_problem_solving":"7"}
+[00:48:08] SQL = SELECT * FROM user_matrix WHERE user_id = 8
+[00:48:08] Rows for user_id=3: 0
+[00:48:08] No row for user_id=3… Trying fallback…
+[00:48:08] Fallback row used: {"user_id":"3","syntax_fundamentals":"17","control_flow_logic":"24","data_structures":"65","oop_design":"23","algorithms_complexity":"99","debugging_problem_solving":"32"}
+[00:48:08] Final response: {"syntax_fundamentals":17,"control_flow_logic":24,"data_structures":65,"oop_design":23,"algorithms_complexity":99,"debugging_problem_solving":32}
+[00:48:08] ===== END =====
+
+[00:49:07] ===== New Request =====
+[00:49:07] Using FIXED user_id = 8
+[00:49:07] Total rows in user_skills = 2
+[00:49:07] ROW: {"user_id":"3","syntax_fundamentals":"17","control_flow_logic":"24","data_structures":"65","oop_design":"23","algorithms_complexity":"99","debugging_problem_solving":"32"}
+[00:49:07] ROW: {"user_id":"6","syntax_fundamentals":"98","control_flow_logic":"25","data_structures":"16","oop_design":"96","algorithms_complexity":"24","debugging_problem_solving":"7"}
+[00:49:07] SQL = SELECT * FROM user_matrix WHERE user_id = 8
+[00:49:07] Rows for user_id=3: 0
+[00:49:07] No row for user_id=3… Trying fallback…
+[00:49:08] Fallback row used: {"user_id":"3","syntax_fundamentals":"17","control_flow_logic":"24","data_structures":"65","oop_design":"23","algorithms_complexity":"99","debugging_problem_solving":"32"}
+[00:49:08] Final response: {"syntax_fundamentals":17,"control_flow_logic":24,"data_structures":65,"oop_design":23,"algorithms_complexity":99,"debugging_problem_solving":32}
+[00:49:08] ===== END =====
+
+[00:50:07] ===== New Request =====
+[00:50:07] Using FIXED user_id = 8
+[00:50:07] Total rows in user_skills = 2
+[00:50:07] ROW: {"user_id":"3","syntax_fundamentals":"17","control_flow_logic":"24","data_structures":"65","oop_design":"23","algorithms_complexity":"99","debugging_problem_solving":"32"}
+[00:50:07] ROW: {"user_id":"6","syntax_fundamentals":"98","control_flow_logic":"25","data_structures":"16","oop_design":"96","algorithms_complexity":"24","debugging_problem_solving":"7"}
+[00:50:07] SQL = SELECT * FROM user_matrix WHERE user_id = 8
+[00:50:08] Rows for user_id=3: 0
+[00:50:08] No row for user_id=3… Trying fallback…
+[00:50:08] Fallback row used: {"user_id":"3","syntax_fundamentals":"17","control_flow_logic":"24","data_structures":"65","oop_design":"23","algorithms_complexity":"99","debugging_problem_solving":"32"}
+[00:50:08] Final response: {"syntax_fundamentals":17,"control_flow_logic":24,"data_structures":65,"oop_design":23,"algorithms_complexity":99,"debugging_problem_solving":32}
+[00:50:08] ===== END =====
+
+[00:51:07] ===== New Request =====
+[00:51:07] Using FIXED user_id = 8
+[00:51:07] Total rows in user_skills = 2
+[00:51:07] ROW: {"user_id":"3","syntax_fundamentals":"17","control_flow_logic":"24","data_structures":"65","oop_design":"23","algorithms_complexity":"99","debugging_problem_solving":"32"}
+[00:51:07] ROW: {"user_id":"6","syntax_fundamentals":"98","control_flow_logic":"25","data_structures":"16","oop_design":"96","algorithms_complexity":"24","debugging_problem_solving":"7"}
+[00:51:07] SQL = SELECT * FROM user_matrix WHERE user_id = 8
+[00:51:07] Rows for user_id=3: 0
+[00:51:08] No row for user_id=3… Trying fallback…
+[00:51:08] Fallback row used: {"user_id":"3","syntax_fundamentals":"17","control_flow_logic":"24","data_structures":"65","oop_design":"23","algorithms_complexity":"99","debugging_problem_solving":"32"}
+[00:51:08] Final response: {"syntax_fundamentals":17,"control_flow_logic":24,"data_structures":65,"oop_design":23,"algorithms_complexity":99,"debugging_problem_solving":32}
+[00:51:08] ===== END =====
+
+[00:52:07] ===== New Request =====
+[00:52:08] Using FIXED user_id = 8
+[00:52:08] Total rows in user_skills = 2
+[00:52:08] ROW: {"user_id":"3","syntax_fundamentals":"17","control_flow_logic":"24","data_structures":"65","oop_design":"23","algorithms_complexity":"99","debugging_problem_solving":"32"}
+[00:52:08] ROW: {"user_id":"6","syntax_fundamentals":"98","control_flow_logic":"25","data_structures":"16","oop_design":"96","algorithms_complexity":"24","debugging_problem_solving":"7"}
+[00:52:08] SQL = SELECT * FROM user_matrix WHERE user_id = 8
+[00:52:08] Rows for user_id=3: 0
+[00:52:08] No row for user_id=3… Trying fallback…
+[00:52:08] Fallback row used: {"user_id":"3","syntax_fundamentals":"17","control_flow_logic":"24","data_structures":"65","oop_design":"23","algorithms_complexity":"99","debugging_problem_solving":"32"}
+[00:52:08] Final response: {"syntax_fundamentals":17,"control_flow_logic":24,"data_structures":65,"oop_design":23,"algorithms_complexity":99,"debugging_problem_solving":32}
+[00:52:08] ===== END =====
+
+[00:53:07] ===== New Request =====
+[00:53:07] Using FIXED user_id = 8
+[00:53:07] Total rows in user_skills = 2
+[00:53:08] ROW: {"user_id":"3","syntax_fundamentals":"17","control_flow_logic":"24","data_structures":"65","oop_design":"23","algorithms_complexity":"99","debugging_problem_solving":"32"}
+[00:53:08] ROW: {"user_id":"6","syntax_fundamentals":"98","control_flow_logic":"25","data_structures":"16","oop_design":"96","algorithms_complexity":"24","debugging_problem_solving":"7"}
+[00:53:08] SQL = SELECT * FROM user_matrix WHERE user_id = 8
+[00:53:08] Rows for user_id=3: 0
+[00:53:08] No row for user_id=3… Trying fallback…
+[00:53:08] Fallback row used: {"user_id":"3","syntax_fundamentals":"17","control_flow_logic":"24","data_structures":"65","oop_design":"23","algorithms_complexity":"99","debugging_problem_solving":"32"}
+[00:53:08] Final response: {"syntax_fundamentals":17,"control_flow_logic":24,"data_structures":65,"oop_design":23,"algorithms_complexity":99,"debugging_problem_solving":32}
+[00:53:08] ===== END =====
+
+[00:54:07] ===== New Request =====
+[00:54:07] Using FIXED user_id = 8
+[00:54:07] Total rows in user_skills = 2
+[00:54:07] ROW: {"user_id":"3","syntax_fundamentals":"17","control_flow_logic":"24","data_structures":"65","oop_design":"23","algorithms_complexity":"99","debugging_problem_solving":"32"}
+[00:54:08] ROW: {"user_id":"6","syntax_fundamentals":"98","control_flow_logic":"25","data_structures":"16","oop_design":"96","algorithms_complexity":"24","debugging_problem_solving":"7"}
+[00:54:08] SQL = SELECT * FROM user_matrix WHERE user_id = 8
+[00:54:08] Rows for user_id=3: 0
+[00:54:08] No row for user_id=3… Trying fallback…
+[00:54:08] Fallback row used: {"user_id":"3","syntax_fundamentals":"17","control_flow_logic":"24","data_structures":"65","oop_design":"23","algorithms_complexity":"99","debugging_problem_solving":"32"}
+[00:54:08] Final response: {"syntax_fundamentals":17,"control_flow_logic":24,"data_structures":65,"oop_design":23,"algorithms_complexity":99,"debugging_problem_solving":32}
+[00:54:08] ===== END =====
+
+[00:55:07] ===== New Request =====
+[00:55:07] Using FIXED user_id = 8
+[00:55:07] Total rows in user_skills = 2
+[00:55:07] ROW: {"user_id":"3","syntax_fundamentals":"17","control_flow_logic":"24","data_structures":"65","oop_design":"23","algorithms_complexity":"99","debugging_problem_solving":"32"}
+[00:55:07] ROW: {"user_id":"6","syntax_fundamentals":"98","control_flow_logic":"25","data_structures":"16","oop_design":"96","algorithms_complexity":"24","debugging_problem_solving":"7"}
+[00:55:07] SQL = SELECT * FROM user_matrix WHERE user_id = 8
+[00:55:07] Rows for user_id=3: 0
+[00:55:07] No row for user_id=3… Trying fallback…
+[00:55:07] Fallback row used: {"user_id":"3","syntax_fundamentals":"17","control_flow_logic":"24","data_structures":"65","oop_design":"23","algorithms_complexity":"99","debugging_problem_solving":"32"}
+[00:55:07] Final response: {"syntax_fundamentals":17,"control_flow_logic":24,"data_structures":65,"oop_design":23,"algorithms_complexity":99,"debugging_problem_solving":32}
+[00:55:07] ===== END =====
+
+[00:56:07] ===== New Request =====
+[00:56:07] Using FIXED user_id = 8
+[00:56:07] Total rows in user_skills = 2
+[00:56:07] ROW: {"user_id":"3","syntax_fundamentals":"17","control_flow_logic":"24","data_structures":"65","oop_design":"23","algorithms_complexity":"99","debugging_problem_solving":"32"}
+[00:56:07] ROW: {"user_id":"6","syntax_fundamentals":"98","control_flow_logic":"25","data_structures":"16","oop_design":"96","algorithms_complexity":"24","debugging_problem_solving":"7"}
+[00:56:07] SQL = SELECT * FROM user_matrix WHERE user_id = 8
+[00:56:07] Rows for user_id=3: 0
+[00:56:07] No row for user_id=3… Trying fallback…
+[00:56:07] Fallback row used: {"user_id":"3","syntax_fundamentals":"17","control_flow_logic":"24","data_structures":"65","oop_design":"23","algorithms_complexity":"99","debugging_problem_solving":"32"}
+[00:56:08] Final response: {"syntax_fundamentals":17,"control_flow_logic":24,"data_structures":65,"oop_design":23,"algorithms_complexity":99,"debugging_problem_solving":32}
+[00:56:08] ===== END =====
+
+[00:57:07] ===== New Request =====
+[00:57:07] Using FIXED user_id = 8
+[00:57:07] Total rows in user_skills = 2
+[00:57:07] ROW: {"user_id":"3","syntax_fundamentals":"17","control_flow_logic":"24","data_structures":"65","oop_design":"23","algorithms_complexity":"99","debugging_problem_solving":"32"}
+[00:57:07] ROW: {"user_id":"6","syntax_fundamentals":"98","control_flow_logic":"25","data_structures":"16","oop_design":"96","algorithms_complexity":"24","debugging_problem_solving":"7"}
+[00:57:07] SQL = SELECT * FROM user_matrix WHERE user_id = 8
+[00:57:07] Rows for user_id=3: 0
+[00:57:07] No row for user_id=3… Trying fallback…
+[00:57:07] Fallback row used: {"user_id":"3","syntax_fundamentals":"17","control_flow_logic":"24","data_structures":"65","oop_design":"23","algorithms_complexity":"99","debugging_problem_solving":"32"}
+[00:57:07] Final response: {"syntax_fundamentals":17,"control_flow_logic":24,"data_structures":65,"oop_design":23,"algorithms_complexity":99,"debugging_problem_solving":32}
+[00:57:07] ===== END =====
+
+[00:58:07] ===== New Request =====
+[00:58:07] Using FIXED user_id = 8
+[00:58:07] Total rows in user_skills = 2
+[00:58:07] ROW: {"user_id":"3","syntax_fundamentals":"17","control_flow_logic":"24","data_structures":"65","oop_design":"23","algorithms_complexity":"99","debugging_problem_solving":"32"}
+[00:58:07] ROW: {"user_id":"6","syntax_fundamentals":"98","control_flow_logic":"25","data_structures":"16","oop_design":"96","algorithms_complexity":"24","debugging_problem_solving":"7"}
+[00:58:07] SQL = SELECT * FROM user_matrix WHERE user_id = 8
+[00:58:07] Rows for user_id=3: 0
+[00:58:07] No row for user_id=3… Trying fallback…
+[00:58:07] Fallback row used: {"user_id":"3","syntax_fundamentals":"17","control_flow_logic":"24","data_structures":"65","oop_design":"23","algorithms_complexity":"99","debugging_problem_solving":"32"}
+[00:58:08] Final response: {"syntax_fundamentals":17,"control_flow_logic":24,"data_structures":65,"oop_design":23,"algorithms_complexity":99,"debugging_problem_solving":32}
+[00:58:08] ===== END =====
+
+[00:59:07] ===== New Request =====
+[00:59:07] Using FIXED user_id = 8
+[00:59:07] Total rows in user_skills = 2
+[00:59:07] ROW: {"user_id":"3","syntax_fundamentals":"17","control_flow_logic":"24","data_structures":"65","oop_design":"23","algorithms_complexity":"99","debugging_problem_solving":"32"}
+[00:59:07] ROW: {"user_id":"6","syntax_fundamentals":"98","control_flow_logic":"25","data_structures":"16","oop_design":"96","algorithms_complexity":"24","debugging_problem_solving":"7"}
+[00:59:07] SQL = SELECT * FROM user_matrix WHERE user_id = 8
+[00:59:07] Rows for user_id=3: 0
+[00:59:08] No row for user_id=3… Trying fallback…
+[00:59:08] Fallback row used: {"user_id":"3","syntax_fundamentals":"17","control_flow_logic":"24","data_structures":"65","oop_design":"23","algorithms_complexity":"99","debugging_problem_solving":"32"}
+[00:59:08] Final response: {"syntax_fundamentals":17,"control_flow_logic":24,"data_structures":65,"oop_design":23,"algorithms_complexity":99,"debugging_problem_solving":32}
+[00:59:08] ===== END =====
+
+[01:00:07] ===== New Request =====
+[01:00:07] Using FIXED user_id = 8
+[01:00:07] Total rows in user_skills = 2
+[01:00:07] ROW: {"user_id":"3","syntax_fundamentals":"17","control_flow_logic":"24","data_structures":"65","oop_design":"23","algorithms_complexity":"99","debugging_problem_solving":"32"}
+[01:00:07] ROW: {"user_id":"6","syntax_fundamentals":"98","control_flow_logic":"25","data_structures":"16","oop_design":"96","algorithms_complexity":"24","debugging_problem_solving":"7"}
+[01:00:07] SQL = SELECT * FROM user_matrix WHERE user_id = 8
+[01:00:07] Rows for user_id=3: 0
+[01:00:07] No row for user_id=3… Trying fallback…
+[01:00:08] Fallback row used: {"user_id":"3","syntax_fundamentals":"17","control_flow_logic":"24","data_structures":"65","oop_design":"23","algorithms_complexity":"99","debugging_problem_solving":"32"}
+[01:00:08] Final response: {"syntax_fundamentals":17,"control_flow_logic":24,"data_structures":65,"oop_design":23,"algorithms_complexity":99,"debugging_problem_solving":32}
+[01:00:08] ===== END =====
+
+[01:01:07] ===== New Request =====
+[01:01:07] Using FIXED user_id = 8
+[01:01:07] Total rows in user_skills = 2
+[01:01:07] ROW: {"user_id":"3","syntax_fundamentals":"17","control_flow_logic":"24","data_structures":"65","oop_design":"23","algorithms_complexity":"99","debugging_problem_solving":"32"}
+[01:01:07] ROW: {"user_id":"6","syntax_fundamentals":"98","control_flow_logic":"25","data_structures":"16","oop_design":"96","algorithms_complexity":"24","debugging_problem_solving":"7"}
+[01:01:07] SQL = SELECT * FROM user_matrix WHERE user_id = 8
+[01:01:07] Rows for user_id=3: 0
+[01:01:07] No row for user_id=3… Trying fallback…
+[01:01:07] Fallback row used: {"user_id":"3","syntax_fundamentals":"17","control_flow_logic":"24","data_structures":"65","oop_design":"23","algorithms_complexity":"99","debugging_problem_solving":"32"}
+[01:01:07] Final response: {"syntax_fundamentals":17,"control_flow_logic":24,"data_structures":65,"oop_design":23,"algorithms_complexity":99,"debugging_problem_solving":32}
+[01:01:07] ===== END =====
+
+[01:02:07] ===== New Request =====
+[01:02:07] Using FIXED user_id = 8
+[01:02:07] Total rows in user_skills = 2
+[01:02:07] ROW: {"user_id":"3","syntax_fundamentals":"17","control_flow_logic":"24","data_structures":"65","oop_design":"23","algorithms_complexity":"99","debugging_problem_solving":"32"}
+[01:02:08] ROW: {"user_id":"6","syntax_fundamentals":"98","control_flow_logic":"25","data_structures":"16","oop_design":"96","algorithms_complexity":"24","debugging_problem_solving":"7"}
+[01:02:08] SQL = SELECT * FROM user_matrix WHERE user_id = 8
+[01:02:08] Rows for user_id=3: 0
+[01:02:08] No row for user_id=3… Trying fallback…
+[01:02:08] Fallback row used: {"user_id":"3","syntax_fundamentals":"17","control_flow_logic":"24","data_structures":"65","oop_design":"23","algorithms_complexity":"99","debugging_problem_solving":"32"}
+[01:02:08] Final response: {"syntax_fundamentals":17,"control_flow_logic":24,"data_structures":65,"oop_design":23,"algorithms_complexity":99,"debugging_problem_solving":32}
+[01:02:08] ===== END =====
+
+[01:03:07] ===== New Request =====
+[01:03:07] Using FIXED user_id = 8
+[01:03:07] Total rows in user_skills = 2
+[01:03:07] ROW: {"user_id":"3","syntax_fundamentals":"17","control_flow_logic":"24","data_structures":"65","oop_design":"23","algorithms_complexity":"99","debugging_problem_solving":"32"}
+[01:03:07] ROW: {"user_id":"6","syntax_fundamentals":"98","control_flow_logic":"25","data_structures":"16","oop_design":"96","algorithms_complexity":"24","debugging_problem_solving":"7"}
+[01:03:07] SQL = SELECT * FROM user_matrix WHERE user_id = 8
+[01:03:07] Rows for user_id=3: 0
+[01:03:07] No row for user_id=3… Trying fallback…
+[01:03:07] Fallback row used: {"user_id":"3","syntax_fundamentals":"17","control_flow_logic":"24","data_structures":"65","oop_design":"23","algorithms_complexity":"99","debugging_problem_solving":"32"}
+[01:03:07] Final response: {"syntax_fundamentals":17,"control_flow_logic":24,"data_structures":65,"oop_design":23,"algorithms_complexity":99,"debugging_problem_solving":32}
+[01:03:08] ===== END =====
+
+[01:04:07] ===== New Request =====
+[01:04:07] Using FIXED user_id = 8
+[01:04:07] Total rows in user_skills = 2
+[01:04:07] ROW: {"user_id":"3","syntax_fundamentals":"17","control_flow_logic":"24","data_structures":"65","oop_design":"23","algorithms_complexity":"99","debugging_problem_solving":"32"}
+[01:04:07] ROW: {"user_id":"6","syntax_fundamentals":"98","control_flow_logic":"25","data_structures":"16","oop_design":"96","algorithms_complexity":"24","debugging_problem_solving":"7"}
+[01:04:07] SQL = SELECT * FROM user_matrix WHERE user_id = 8
+[01:04:07] Rows for user_id=3: 0
+[01:04:07] No row for user_id=3… Trying fallback…
+[01:04:07] Fallback row used: {"user_id":"3","syntax_fundamentals":"17","control_flow_logic":"24","data_structures":"65","oop_design":"23","algorithms_complexity":"99","debugging_problem_solving":"32"}
+[01:04:07] Final response: {"syntax_fundamentals":17,"control_flow_logic":24,"data_structures":65,"oop_design":23,"algorithms_complexity":99,"debugging_problem_solving":32}
+[01:04:07] ===== END =====
+
+[01:05:07] ===== New Request =====
+[01:05:07] Using FIXED user_id = 8
+[01:05:07] Total rows in user_skills = 2
+[01:05:07] ROW: {"user_id":"3","syntax_fundamentals":"17","control_flow_logic":"24","data_structures":"65","oop_design":"23","algorithms_complexity":"99","debugging_problem_solving":"32"}
+[01:05:07] ROW: {"user_id":"6","syntax_fundamentals":"98","control_flow_logic":"25","data_structures":"16","oop_design":"96","algorithms_complexity":"24","debugging_problem_solving":"7"}
+[01:05:07] SQL = SELECT * FROM user_matrix WHERE user_id = 8
+[01:05:07] Rows for user_id=3: 0
+[01:05:07] No row for user_id=3… Trying fallback…
+[01:05:08] Fallback row used: {"user_id":"3","syntax_fundamentals":"17","control_flow_logic":"24","data_structures":"65","oop_design":"23","algorithms_complexity":"99","debugging_problem_solving":"32"}
+[01:05:08] Final response: {"syntax_fundamentals":17,"control_flow_logic":24,"data_structures":65,"oop_design":23,"algorithms_complexity":99,"debugging_problem_solving":32}
+[01:05:08] ===== END =====
+
+[01:06:07] ===== New Request =====
+[01:06:07] Using FIXED user_id = 8
+[01:06:07] Total rows in user_skills = 2
+[01:06:07] ROW: {"user_id":"3","syntax_fundamentals":"17","control_flow_logic":"24","data_structures":"65","oop_design":"23","algorithms_complexity":"99","debugging_problem_solving":"32"}
+[01:06:07] ROW: {"user_id":"6","syntax_fundamentals":"98","control_flow_logic":"25","data_structures":"16","oop_design":"96","algorithms_complexity":"24","debugging_problem_solving":"7"}
+[01:06:07] SQL = SELECT * FROM user_matrix WHERE user_id = 8
+[01:06:07] Rows for user_id=3: 0
+[01:06:07] No row for user_id=3… Trying fallback…
+[01:06:07] Fallback row used: {"user_id":"3","syntax_fundamentals":"17","control_flow_logic":"24","data_structures":"65","oop_design":"23","algorithms_complexity":"99","debugging_problem_solving":"32"}
+[01:06:08] Final response: {"syntax_fundamentals":17,"control_flow_logic":24,"data_structures":65,"oop_design":23,"algorithms_complexity":99,"debugging_problem_solving":32}
+[01:06:08] ===== END =====
+
+[01:07:08] ===== New Request =====
+[01:07:08] Using FIXED user_id = 8
+[01:07:08] Total rows in user_skills = 2
+[01:07:08] ROW: {"user_id":"3","syntax_fundamentals":"17","control_flow_logic":"24","data_structures":"65","oop_design":"23","algorithms_complexity":"99","debugging_problem_solving":"32"}
+[01:07:08] ROW: {"user_id":"6","syntax_fundamentals":"98","control_flow_logic":"25","data_structures":"16","oop_design":"96","algorithms_complexity":"24","debugging_problem_solving":"7"}
+[01:07:08] SQL = SELECT * FROM user_matrix WHERE user_id = 8
+[01:07:08] Rows for user_id=3: 0
+[01:07:08] No row for user_id=3… Trying fallback…
+[01:07:08] Fallback row used: {"user_id":"3","syntax_fundamentals":"17","control_flow_logic":"24","data_structures":"65","oop_design":"23","algorithms_complexity":"99","debugging_problem_solving":"32"}
+[01:07:08] Final response: {"syntax_fundamentals":17,"control_flow_logic":24,"data_structures":65,"oop_design":23,"algorithms_complexity":99,"debugging_problem_solving":32}
+[01:07:08] ===== END =====
+
+[01:08:07] ===== New Request =====
+[01:08:07] Using FIXED user_id = 8
+[01:08:07] Total rows in user_skills = 2
+[01:08:07] ROW: {"user_id":"3","syntax_fundamentals":"17","control_flow_logic":"24","data_structures":"65","oop_design":"23","algorithms_complexity":"99","debugging_problem_solving":"32"}
+[01:08:07] ROW: {"user_id":"6","syntax_fundamentals":"98","control_flow_logic":"25","data_structures":"16","oop_design":"96","algorithms_complexity":"24","debugging_problem_solving":"7"}
+[01:08:07] SQL = SELECT * FROM user_matrix WHERE user_id = 8
+[01:08:07] Rows for user_id=3: 0
+[01:08:07] No row for user_id=3… Trying fallback…
+[01:08:07] Fallback row used: {"user_id":"3","syntax_fundamentals":"17","control_flow_logic":"24","data_structures":"65","oop_design":"23","algorithms_complexity":"99","debugging_problem_solving":"32"}
+[01:08:07] Final response: {"syntax_fundamentals":17,"control_flow_logic":24,"data_structures":65,"oop_design":23,"algorithms_complexity":99,"debugging_problem_solving":32}
+[01:08:07] ===== END =====
+
+[01:09:07] ===== New Request =====
+[01:09:07] Using FIXED user_id = 8
+[01:09:07] Total rows in user_skills = 2
+[01:09:07] ROW: {"user_id":"3","syntax_fundamentals":"17","control_flow_logic":"24","data_structures":"65","oop_design":"23","algorithms_complexity":"99","debugging_problem_solving":"32"}
+[01:09:07] ROW: {"user_id":"6","syntax_fundamentals":"98","control_flow_logic":"25","data_structures":"16","oop_design":"96","algorithms_complexity":"24","debugging_problem_solving":"7"}
+[01:09:07] SQL = SELECT * FROM user_matrix WHERE user_id = 8
+[01:09:07] Rows for user_id=3: 0
+[01:09:07] No row for user_id=3… Trying fallback…
+[01:09:07] Fallback row used: {"user_id":"3","syntax_fundamentals":"17","control_flow_logic":"24","data_structures":"65","oop_design":"23","algorithms_complexity":"99","debugging_problem_solving":"32"}
+[01:09:07] Final response: {"syntax_fundamentals":17,"control_flow_logic":24,"data_structures":65,"oop_design":23,"algorithms_complexity":99,"debugging_problem_solving":32}
+[01:09:07] ===== END =====
+
+[01:10:07] ===== New Request =====
+[01:10:07] Using FIXED user_id = 8
+[01:10:07] Total rows in user_skills = 2
+[01:10:07] ROW: {"user_id":"3","syntax_fundamentals":"17","control_flow_logic":"24","data_structures":"65","oop_design":"23","algorithms_complexity":"99","debugging_problem_solving":"32"}
+[01:10:07] ROW: {"user_id":"6","syntax_fundamentals":"98","control_flow_logic":"25","data_structures":"16","oop_design":"96","algorithms_complexity":"24","debugging_problem_solving":"7"}
+[01:10:07] SQL = SELECT * FROM user_matrix WHERE user_id = 8
+[01:10:07] Rows for user_id=3: 0
+[01:10:07] No row for user_id=3… Trying fallback…
+[01:10:07] Fallback row used: {"user_id":"3","syntax_fundamentals":"17","control_flow_logic":"24","data_structures":"65","oop_design":"23","algorithms_complexity":"99","debugging_problem_solving":"32"}
+[01:10:07] Final response: {"syntax_fundamentals":17,"control_flow_logic":24,"data_structures":65,"oop_design":23,"algorithms_complexity":99,"debugging_problem_solving":32}
+[01:10:07] ===== END =====
+
+[01:11:07] ===== New Request =====
+[01:11:07] Using FIXED user_id = 8
+[01:11:07] Total rows in user_skills = 2
+[01:11:07] ROW: {"user_id":"3","syntax_fundamentals":"17","control_flow_logic":"24","data_structures":"65","oop_design":"23","algorithms_complexity":"99","debugging_problem_solving":"32"}
+[01:11:07] ROW: {"user_id":"6","syntax_fundamentals":"98","control_flow_logic":"25","data_structures":"16","oop_design":"96","algorithms_complexity":"24","debugging_problem_solving":"7"}
+[01:11:07] SQL = SELECT * FROM user_matrix WHERE user_id = 8
+[01:11:07] Rows for user_id=3: 0
+[01:11:07] No row for user_id=3… Trying fallback…
+[01:11:07] Fallback row used: {"user_id":"3","syntax_fundamentals":"17","control_flow_logic":"24","data_structures":"65","oop_design":"23","algorithms_complexity":"99","debugging_problem_solving":"32"}
+[01:11:08] Final response: {"syntax_fundamentals":17,"control_flow_logic":24,"data_structures":65,"oop_design":23,"algorithms_complexity":99,"debugging_problem_solving":32}
+[01:11:08] ===== END =====
+
+[01:12:07] ===== New Request =====
+[01:12:07] Using FIXED user_id = 8
+[01:12:07] Total rows in user_skills = 2
+[01:12:07] ROW: {"user_id":"3","syntax_fundamentals":"17","control_flow_logic":"24","data_structures":"65","oop_design":"23","algorithms_complexity":"99","debugging_problem_solving":"32"}
+[01:12:07] ROW: {"user_id":"6","syntax_fundamentals":"98","control_flow_logic":"25","data_structures":"16","oop_design":"96","algorithms_complexity":"24","debugging_problem_solving":"7"}
+[01:12:07] SQL = SELECT * FROM user_matrix WHERE user_id = 8
+[01:12:07] Rows for user_id=3: 0
+[01:12:07] No row for user_id=3… Trying fallback…
+[01:12:07] Fallback row used: {"user_id":"3","syntax_fundamentals":"17","control_flow_logic":"24","data_structures":"65","oop_design":"23","algorithms_complexity":"99","debugging_problem_solving":"32"}
+[01:12:08] Final response: {"syntax_fundamentals":17,"control_flow_logic":24,"data_structures":65,"oop_design":23,"algorithms_complexity":99,"debugging_problem_solving":32}
+[01:12:08] ===== END =====
+
+[01:13:07] ===== New Request =====
+[01:13:07] Using FIXED user_id = 8
+[01:13:07] Total rows in user_skills = 2
+[01:13:07] ROW: {"user_id":"3","syntax_fundamentals":"17","control_flow_logic":"24","data_structures":"65","oop_design":"23","algorithms_complexity":"99","debugging_problem_solving":"32"}
+[01:13:07] ROW: {"user_id":"6","syntax_fundamentals":"98","control_flow_logic":"25","data_structures":"16","oop_design":"96","algorithms_complexity":"24","debugging_problem_solving":"7"}
+[01:13:07] SQL = SELECT * FROM user_matrix WHERE user_id = 8
+[01:13:07] Rows for user_id=3: 0
+[01:13:07] No row for user_id=3… Trying fallback…
+[01:13:07] Fallback row used: {"user_id":"3","syntax_fundamentals":"17","control_flow_logic":"24","data_structures":"65","oop_design":"23","algorithms_complexity":"99","debugging_problem_solving":"32"}
+[01:13:07] Final response: {"syntax_fundamentals":17,"control_flow_logic":24,"data_structures":65,"oop_design":23,"algorithms_complexity":99,"debugging_problem_solving":32}
+[01:13:07] ===== END =====
+
+[01:14:08] ===== New Request =====
+[01:14:08] Using FIXED user_id = 8
+[01:14:08] Total rows in user_skills = 2
+[01:14:08] ROW: {"user_id":"3","syntax_fundamentals":"17","control_flow_logic":"24","data_structures":"65","oop_design":"23","algorithms_complexity":"99","debugging_problem_solving":"32"}
+[01:14:08] ROW: {"user_id":"6","syntax_fundamentals":"98","control_flow_logic":"25","data_structures":"16","oop_design":"96","algorithms_complexity":"24","debugging_problem_solving":"7"}
+[01:14:08] SQL = SELECT * FROM user_matrix WHERE user_id = 8
+[01:14:08] Rows for user_id=3: 0
+[01:14:08] No row for user_id=3… Trying fallback…
+[01:14:08] Fallback row used: {"user_id":"3","syntax_fundamentals":"17","control_flow_logic":"24","data_structures":"65","oop_design":"23","algorithms_complexity":"99","debugging_problem_solving":"32"}
+[01:14:08] Final response: {"syntax_fundamentals":17,"control_flow_logic":24,"data_structures":65,"oop_design":23,"algorithms_complexity":99,"debugging_problem_solving":32}
+[01:14:08] ===== END =====
+
+[01:15:07] ===== New Request =====
+[01:15:07] Using FIXED user_id = 8
+[01:15:07] Total rows in user_skills = 2
+[01:15:07] ROW: {"user_id":"3","syntax_fundamentals":"17","control_flow_logic":"24","data_structures":"65","oop_design":"23","algorithms_complexity":"99","debugging_problem_solving":"32"}
+[01:15:07] ROW: {"user_id":"6","syntax_fundamentals":"98","control_flow_logic":"25","data_structures":"16","oop_design":"96","algorithms_complexity":"24","debugging_problem_solving":"7"}
+[01:15:07] SQL = SELECT * FROM user_matrix WHERE user_id = 8
+[01:15:07] Rows for user_id=3: 0
+[01:15:07] No row for user_id=3… Trying fallback…
+[01:15:07] Fallback row used: {"user_id":"3","syntax_fundamentals":"17","control_flow_logic":"24","data_structures":"65","oop_design":"23","algorithms_complexity":"99","debugging_problem_solving":"32"}
+[01:15:07] Final response: {"syntax_fundamentals":17,"control_flow_logic":24,"data_structures":65,"oop_design":23,"algorithms_complexity":99,"debugging_problem_solving":32}
+[01:15:07] ===== END =====
+
+[01:16:07] ===== New Request =====
+[01:16:07] Using FIXED user_id = 8
+[01:16:07] Total rows in user_skills = 2
+[01:16:07] ROW: {"user_id":"3","syntax_fundamentals":"17","control_flow_logic":"24","data_structures":"65","oop_design":"23","algorithms_complexity":"99","debugging_problem_solving":"32"}
+[01:16:07] ROW: {"user_id":"6","syntax_fundamentals":"98","control_flow_logic":"25","data_structures":"16","oop_design":"96","algorithms_complexity":"24","debugging_problem_solving":"7"}
+[01:16:07] SQL = SELECT * FROM user_matrix WHERE user_id = 8
+[01:16:07] Rows for user_id=3: 0
+[01:16:07] No row for user_id=3… Trying fallback…
+[01:16:07] Fallback row used: {"user_id":"3","syntax_fundamentals":"17","control_flow_logic":"24","data_structures":"65","oop_design":"23","algorithms_complexity":"99","debugging_problem_solving":"32"}
+[01:16:07] Final response: {"syntax_fundamentals":17,"control_flow_logic":24,"data_structures":65,"oop_design":23,"algorithms_complexity":99,"debugging_problem_solving":32}
+[01:16:07] ===== END =====
+
+[01:17:07] ===== New Request =====
+[01:17:07] Using FIXED user_id = 8
+[01:17:07] Total rows in user_skills = 2
+[01:17:07] ROW: {"user_id":"3","syntax_fundamentals":"17","control_flow_logic":"24","data_structures":"65","oop_design":"23","algorithms_complexity":"99","debugging_problem_solving":"32"}
+[01:17:07] ROW: {"user_id":"6","syntax_fundamentals":"98","control_flow_logic":"25","data_structures":"16","oop_design":"96","algorithms_complexity":"24","debugging_problem_solving":"7"}
+[01:17:07] SQL = SELECT * FROM user_matrix WHERE user_id = 8
+[01:17:07] Rows for user_id=3: 0
+[01:17:07] No row for user_id=3… Trying fallback…
+[01:17:07] Fallback row used: {"user_id":"3","syntax_fundamentals":"17","control_flow_logic":"24","data_structures":"65","oop_design":"23","algorithms_complexity":"99","debugging_problem_solving":"32"}
+[01:17:07] Final response: {"syntax_fundamentals":17,"control_flow_logic":24,"data_structures":65,"oop_design":23,"algorithms_complexity":99,"debugging_problem_solving":32}
+[01:17:07] ===== END =====
+
+[01:18:08] ===== New Request =====
+[01:18:08] Using FIXED user_id = 8
+[01:18:08] Total rows in user_skills = 2
+[01:18:08] ROW: {"user_id":"3","syntax_fundamentals":"17","control_flow_logic":"24","data_structures":"65","oop_design":"23","algorithms_complexity":"99","debugging_problem_solving":"32"}
+[01:18:08] ROW: {"user_id":"6","syntax_fundamentals":"98","control_flow_logic":"25","data_structures":"16","oop_design":"96","algorithms_complexity":"24","debugging_problem_solving":"7"}
+[01:18:08] SQL = SELECT * FROM user_matrix WHERE user_id = 8
+[01:18:08] Rows for user_id=3: 0
+[01:18:08] No row for user_id=3… Trying fallback…
+[01:18:08] Fallback row used: {"user_id":"3","syntax_fundamentals":"17","control_flow_logic":"24","data_structures":"65","oop_design":"23","algorithms_complexity":"99","debugging_problem_solving":"32"}
+[01:18:08] Final response: {"syntax_fundamentals":17,"control_flow_logic":24,"data_structures":65,"oop_design":23,"algorithms_complexity":99,"debugging_problem_solving":32}
+[01:18:08] ===== END =====
+
+[20:51:32] ===== New Request =====
+[20:51:32] Using FIXED user_id = 8
+[20:51:32] Total rows in user_skills = 2
+[20:51:32] ROW: {"user_id":"3","syntax_fundamentals":"17","control_flow_logic":"24","data_structures":"65","oop_design":"23","algorithms_complexity":"99","debugging_problem_solving":"32"}
+[20:51:32] ROW: {"user_id":"6","syntax_fundamentals":"98","control_flow_logic":"25","data_structures":"16","oop_design":"96","algorithms_complexity":"24","debugging_problem_solving":"7"}
+[20:51:32] SQL = SELECT * FROM user_matrix WHERE user_id = 8
+[20:51:32] Rows for user_id=3: 0
+[20:51:32] No row for user_id=3… Trying fallback…
+[20:51:32] Fallback row used: {"user_id":"3","syntax_fundamentals":"17","control_flow_logic":"24","data_structures":"65","oop_design":"23","algorithms_complexity":"99","debugging_problem_solving":"32"}
+[20:51:32] Final response: {"syntax_fundamentals":17,"control_flow_logic":24,"data_structures":65,"oop_design":23,"algorithms_complexity":99,"debugging_problem_solving":32}
+[20:51:32] ===== END =====
+

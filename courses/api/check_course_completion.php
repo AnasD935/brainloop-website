@@ -69,7 +69,7 @@ try {
         ? 'All lessons completed! Course marked as completed.' 
         : 'Not all lessons are completed yet.';
 
-    // Only update course completion if all lessons are done
+    // Ensure the course is marked as completed in user_courses
     if ($all_lessons_completed) {
         $stmt = $conn->prepare("
             INSERT INTO user_courses (user_id, course_id, status, completed_at)
@@ -89,6 +89,64 @@ try {
             throw new Exception("Execute failed: " . $stmt->error);
         }
         $stmt->close();
+        
+        // Get the next course in sequence
+        $nextCourseStmt = $conn->prepare("
+            SELECT c2.id, c2.is_free, c2.title as next_course_title
+            FROM courses c1
+            JOIN courses c2 ON c2.course_order = c1.course_order + 1
+            WHERE c1.id = ?
+            LIMIT 1
+        ");
+        
+        if ($nextCourseStmt) {
+            $nextCourseStmt->bind_param("i", $course_id);
+            if ($nextCourseStmt->execute()) {
+                $nextCourse = $nextCourseStmt->get_result()->fetch_assoc();
+                if ($nextCourse) {
+                    $nextCourseId = $nextCourse['id'];
+                    $isFree = (bool)$nextCourse['is_free'];
+                    $nextCourseTitle = $nextCourse['next_course_title'];
+                    
+                    // Check if user is subscribed (from users table)
+                    $subCheck = $conn->prepare("SELECT is_subscribed FROM users WHERE id = ?");
+                    $isSubscribed = false;
+                    
+                    if ($subCheck) {
+                        $subCheck->bind_param("i", $user_id);
+                        if ($subCheck->execute()) {
+                            $result = $subCheck->get_result();
+                            if ($row = $result->fetch_assoc()) {
+                                $isSubscribed = (bool)$row['is_subscribed'];
+                            }
+                        }
+                        $subCheck->close();
+                    }
+                    
+                    // Only unlock if course is free or user is subscribed
+                    if ($isFree || $isSubscribed) {
+                        $unlockStmt = $conn->prepare("
+                            INSERT INTO user_courses (user_id, course_id, status)
+                            VALUES (?, ?, 'in_progress')
+                            ON DUPLICATE KEY UPDATE status = 'in_progress'
+                        ");
+                        
+                        if ($unlockStmt) {
+                            $unlockStmt->bind_param("ii", $user_id, $nextCourseId);
+                            if (!$unlockStmt->execute()) {
+                                error_log("Failed to unlock course $nextCourseId: " . $unlockStmt->error);
+                            } else {
+                                error_log("Successfully unlocked course $nextCourseId ($nextCourseTitle) for user $user_id");
+                            }
+                            $unlockStmt->close();
+                        }
+                    } else {
+                        error_log("Course $nextCourseId ($nextCourseTitle) requires subscription. User $user_id is not subscribed.");
+                    }
+                }
+            }
+            $nextCourseStmt->close();
+        }
     }
 
     $response = [
@@ -110,8 +168,85 @@ try {
     ];
 }
 
+
+
+
+
+
 error_log("Response: " . print_r($response, true));
 error_log("=====================" . PHP_EOL);
 
 header('Content-Type: application/json');
 echo json_encode($response);
+
+
+
+if ($all_lessons_completed) {
+    // Get next course
+    $stmt = $conn->prepare("
+        SELECT c2.id
+        FROM courses c1
+        JOIN courses c2 ON c2.id = c1.id + 1
+        WHERE c1.id = ?
+        LIMIT 1
+    ");
+    $stmt->bind_param("i", $course_id);
+    $stmt->execute();
+    $nextCourse = $stmt->get_result()->fetch_assoc();
+    $stmt->close();
+    
+    if ($nextCourse) {
+        $nextCourseId = $nextCourse['id'];
+        
+        // Unlock the next course by setting status to 'in_progress'
+        $unlockStmt = $conn->prepare("
+            INSERT INTO user_courses (user_id, course_id, status)
+            VALUES (?, ?, 'in_progress')
+            ON DUPLICATE KEY UPDATE 
+                status = 'in_progress'
+        ");
+        
+        if ($unlockStmt) {
+            $unlockStmt->bind_param("ii", $user_id, $nextCourseId);
+            if (!$unlockStmt->execute()) {
+                error_log("Failed to unlock next course: " . $unlockStmt->error);
+            } else {
+                error_log("Successfully unlocked course $nextCourseId (status: in_progress) for user $user_id");
+            }
+            $unlockStmt->close();
+        } else {
+            error_log("Error preparing unlock statement: " . $conn->error);
+        }
+    }
+
+    if ($nextCourse) {
+
+        // If next course is paid, check subscription
+        if ((int)$nextCourse['is_free'] === 0) {
+            $stmt = $conn->prepare("SELECT is_subscriber FROM users WHERE id = ?");
+            $stmt->bind_param("i", $user_id);
+            $stmt->execute();
+            $isSubscriber = (int)$stmt->get_result()->fetch_assoc()['is_subscriber'];
+            $stmt->close();
+
+            if (!$isSubscriber) {
+                // Do NOT unlock paid course
+                $response['next_course_locked'] = true;
+                return;
+            }
+        }
+
+        // Unlock next course
+        $stmt = $conn->prepare("
+            INSERT INTO user_courses (user_id, course_id, status, started_at)
+            VALUES (?, ?, 'in_progress', NOW())
+            ON DUPLICATE KEY UPDATE
+                status = 'in_progress'
+        ");
+        $stmt->bind_param("ii", $user_id, $nextCourse['id']);
+        $stmt->execute();
+        $stmt->close();
+
+        $response['next_course_unlocked'] = true;
+        $response['next_course_id'] = $nextCourse['id'];
+    }}

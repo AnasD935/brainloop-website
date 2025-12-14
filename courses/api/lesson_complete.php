@@ -76,19 +76,133 @@ try {
     ");
 
     if (!$stmt) {
-        throw new Exception("Prepare failed: " . $conn->error);
+        $error = $conn->error;
+        logMessage("Error preparing statement: $error");
+        throw new Exception("Prepare failed: " . $error);
     }
 
     $stmt->bind_param("ii", $user_id, $lesson_id);
 
+    logMessage("Attempting to mark lesson $lesson_id as completed for user $user_id");
+
     if (!$stmt->execute()) {
-        throw new Exception("Execute failed: " . $stmt->error);
+        $error = $stmt->error;
+        logMessage("Error executing statement: $error");
+        throw new Exception("Execute failed: " . $error);
+    }
+
+    $rowsAffected = $stmt->affected_rows;
+    $isNewRecord = ($rowsAffected === 1); // 1 for insert, 2 for update
+    logMessage("Lesson completion recorded. Rows affected: $rowsAffected, Is new record: " . ($isNewRecord ? 'Yes' : 'No'));
+
+    // Check if this completion unlocks the next course
+    logMessage("Checking if this completion unlocks the next course...");
+
+    // Get the current course ID from the lesson
+    $courseStmt = $conn->prepare("
+        SELECT course_id FROM lessons 
+        WHERE id = ?
+    ");
+
+    if ($courseStmt) {
+        $courseStmt->bind_param("i", $lesson_id);
+        if ($courseStmt->execute()) {
+            $result = $courseStmt->get_result();
+            if ($row = $result->fetch_assoc()) {
+                $current_course_id = $row['course_id'];
+                logMessage("Current course ID: $current_course_id");
+
+                // Get total lessons in current course
+                $totalStmt = $conn->prepare("
+                    SELECT COUNT(*) as total FROM lessons 
+                    WHERE course_id = ?
+                ");
+
+                if ($totalStmt) {
+                    $totalStmt->bind_param("i", $current_course_id);
+                    if ($totalStmt->execute()) {
+                        $totalResult = $totalStmt->get_result();
+                        $totalRow = $totalResult->fetch_assoc();
+                        $totalLessons = $totalRow['total'];
+                        logMessage("Total lessons in course $current_course_id: $totalLessons");
+
+                        // Get completed lessons for this user in current course
+                        $completedStmt = $conn->prepare("
+                            SELECT COUNT(DISTINCT ul.lesson_id) as completed 
+                            FROM user_lessons ul
+                            JOIN lessons l ON ul.lesson_id = l.id
+                            WHERE ul.user_id = ? AND l.course_id = ? AND ul.completed = 1
+                        ");
+
+                        if ($completedStmt) {
+                            $completedStmt->bind_param("ii", $user_id, $current_course_id);
+                            if ($completedStmt->execute()) {
+                                $completedResult = $completedStmt->get_result();
+                                $completedRow = $completedResult->fetch_assoc();
+                                $completedLessons = $completedRow['completed'];
+                                logMessage("User $user_id has completed $completedLessons out of $totalLessons lessons in course $current_course_id");
+
+                                // Check if all lessons are completed
+                                if ($completedLessons >= $totalLessons) {
+                                    logMessage("User $user_id has completed all $totalLessons lessons in course $current_course_id");
+
+                                    // Get the next course ID (assuming courses are sequential)
+                                    $nextCourseStmt = $conn->prepare("
+                                        SELECT id FROM courses 
+                                        WHERE id > ? 
+                                        ORDER BY id ASC 
+                                        LIMIT 1
+                                    ");
+
+                                    if ($nextCourseStmt) {
+                                        $nextCourseStmt->bind_param("i", $current_course_id);
+                                        if ($nextCourseStmt->execute()) {
+                                            $nextCourseResult = $nextCourseStmt->get_result();
+                                            if ($nextCourseRow = $nextCourseResult->fetch_assoc()) {
+                                                $nextCourseId = $nextCourseRow['id'];
+                                                logMessage("Next course ID to unlock: $nextCourseId");
+
+                                                // Unlock the next course for the user
+                                                $unlockStmt = $conn->prepare("INSERT INTO user_courses (user_id, course_id, unlocked, unlocked_at) VALUES (?, ?, 1, NOW()) ON DUPLICATE KEY UPDATE unlocked = 1, unlocked_at = NOW()");
+                                                if ($unlockStmt) {
+                                                    $unlockStmt->bind_param("ii", $user_id, $nextCourseId);
+                                                    if ($unlockStmt->execute()) {
+                                                        logMessage("Successfully unlocked course $nextCourseId for user $user_id");
+                                                    } else {
+                                                        logMessage("Error unlocking course: " . $unlockStmt->error);
+                                                    }
+                                                    $unlockStmt->close();
+                                                } else {
+                                                    logMessage("Error preparing unlock statement: " . $conn->error);
+                                                }
+
+                                                logMessage("Next course $nextCourseId is ready to be unlocked for user $user_id");
+                                            } else {
+                                                logMessage("No next course found after course $current_course_id");
+                                            }
+                                        }
+                                        $nextCourseStmt->close();
+                                    }
+                                }
+                            }
+                            $completedStmt->close();
+                        }
+                    }
+                    $totalStmt->close();
+                }
+            }
+            $courseStmt->close();
+        } else {
+            logMessage("Error getting course ID: " . $courseStmt->error);
+        }
+    } else {
+        logMessage("Error preparing course ID statement: " . $conn->error);
     }
 
     $stmt->close();
     $conn->close();
 
-    logMessage("Success: User $user_id completed lesson $lesson_id");
+    logMessage("Success: User $user_id completed lesson $lesson_id. Next page: $next_page");
 
     // Return success response
     echo json_encode([
