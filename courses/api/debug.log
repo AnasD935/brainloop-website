@@ -580,3 +580,299 @@
 [2025-12-14 21:57:06] Total lessons in course 2: 8
 [2025-12-14 21:57:06] User 7 has completed 1 out of 8 lessons in course 2
 [2025-12-14 21:57:06] Success: User 7 completed lesson 10. Next page: recursion.html
+[2025-12-16 21:37:36] === New Request ===
+[2025-12-16 21:37:36] POST data: Array
+(
+    [lesson_id] => 9
+    [next_page] => /web-fall-project/main/main.php
+)
+
+[2025-12-16 21:37:36] Attempting to mark lesson 9 as completed for user 7
+[2025-12-16 21:37:36] Lesson completion recorded. Rows affected: 1, Is new record: Yes
+[2025-12-16 21:37:36] Checking if this completion unlocks the next course...
+[2025-12-16 21:37:36] Current course ID: 1
+[2025-12-16 21:37:36] Total lessons in course 1: 9
+[2025-12-16 21:37:36] User 7 has completed 9 out of 9 lessons in course 1
+[2025-12-16 21:37:36] User 7 has completed all 9 lessons in course 1
+[2025-12-16 21:37:36] Next course ID to unlock: 2
+[2025-12-16 21:37:36] Error: Unknown column 'unlocked' in 'field list'
+[2025-12-16 21:37:41] === New Request ===
+[2025-12-16 21:37:41] POST data: Array
+(
+    [lesson_id] => 9
+    [next_page] => /web-fall-project/main/main.php
+)
+
+[2025-12-16 21:37:41] Attempting to mark lesson 9 as completed for user 7
+[2025-12-16 21:37:41] Lesson completion recorded. Rows affected: 2, Is new record: No
+[2025-12-16 21:37:41] Checking if this completion unlocks the next course...
+[2025-12-16 21:37:41] Current course ID: 1
+[2025-12-16 21:37:41] Total lessons in course 1: 9
+[2025-12-16 21:37:41] User 7 has completed 9 out of 9 lessons in course 1
+[2025-12-16 21:37:41] User 7 has completed all 9 lessons in course 1
+[2025-12-16 21:37:41] Next course ID to unlock: 2
+[2025-12-16 21:37:41] Error: Unknown column 'unlocked' in 'field list'
+[2025-12-16 21:47:56] === New Request ===
+[2025-12-16 21:47:56] POST data: Array
+(
+    [lesson_id] => 9
+    [next_page] => /web-fall-project/main/main.php
+)
+
+[2025-12-16 21:47:56] Attempting to mark lesson 9 as completed for user 7
+[2025-12-16 21:47:56] Lesson completion recorded. Rows affected: 1, Is new record: Yes
+[2025-12-16 21:47:56] Checking if this completion unlocks the next course...
+[2025-12-16 21:47:57] Current course ID: 1
+[2025-12-16 21:47:57] Total lessons in course 1: 9
+[2025-12-16 21:47:57] User 7 has completed 9 out of 9 lessons in course 1
+[2025-12-16 21:47:57] User 7 has completed all 9 lessons in course 1
+[2025-12-16 21:47:57] Next course ID to unlock: 2
+[2025-12-16 21:47:57] Error: Unknown column 'unlocked' in 'field list'
+[2025-12-16 21:51:03] === New Request ===
+[2025-12-16 21:51:03] POST data: Array
+(
+    [lesson_id] => 9
+    [next_page] => /web-fall-project/main/main.php
+)
+
+[2025-12-16 21:51:03] Lesson 9 marked completed for user 7
+[2025-12-16 21:51:03] Current course ID: 1
+[2025-12-16 21:51:03] Completed 9 / 9 lessons
+[2025-12-16 21:51:03] All lessons completed for course 1
+[2025-12-16 21:51:03] Error: Table 'brainstorm.user_complete' doesn't exist
+[2025-12-16 21:51:20] === New Request ===
+[2025-12-16 21:51:20] POST data: Array
+(
+    [lesson_id] => 9
+    [next_page] => /web-fall-project/main/main.php
+)
+
+[2025-12-16 21:51:20] Lesson 9 marked completed for user 7
+[2025-12-16 21:51:20] Current course ID: 1
+[2025-12-16 21:51:20] Completed 9 / 9 lessons
+[2025-12-16 21:51:20] All lessons completed for course 1
+[2025-12-16 21:51:20] Error: Table 'brainstorm.user_complete' doesn't exist
+[2025-12-16 21:52:09] === New Request ===
+[2025-12-16 21:52:09] POST data: Array
+(
+    [lesson_id] => 9
+    [next_page] => /web-fall-project/main/main.php
+)
+
+[2025-12-16 21:52:09] Lesson 9 marked completed for user 7
+[2025-12-16 21:52:09] Current course ID: 1
+[2025-12-16 21:52:09] Completed 9 / 9 lessons
+[2025-12-16 21:52:09] All lessons completed for course 1
+[2025-12-16 21:52:09] Unlocking next course: 2
+[2025-12-16 21:52:09] Error: Table 'brainstorm.user_complete' doesn't exist
+[2025-12-16 21:53:44] === New Request ===
+[2025-12-16 21:53:44] POST data: Array
+(
+    [lesson_id] => 9
+    [next_page] => /web-fall-project/main/main.php
+)
+
+[2025-12-16 21:53:44] Lesson 9 marked completed for user 7
+[2025-12-16 21:53:44] Current course ID: 1
+[2025-12-16 21:53:44] Completed 9 / 9 lessons
+[2025-12-16 21:53:44] All lessons completed for course 1
+[2025-12-16 21:53:44] Unlocking next course: 2
+[2025-12-16 21:53:44] Error: Table 'brainstorm.user_complete' doesn't exist
+[2025-12-16 22:00:49] === New Request ===
+[2025-12-16 22:00:49] POST data: Array
+(
+    [lesson_id] => 9
+    [next_page] => /web-fall-project/main/main.php
+)
+
+[2025-12-16 22:00:49] Lesson 9 marked completed for user 7
+[2025-12-16 22:00:49] Current course ID: 1
+[2025-12-16 22:00:49] Completed 9 / 9 lessons
+[2025-12-16 22:00:49] All lessons completed for course 1
+[2025-12-16 22:00:49] Error: Table 'brainstorm.user_coourses' doesn't exist
+[2025-12-16 22:01:04] === New Request ===
+[2025-12-16 22:01:04] POST data: Array
+(
+    [lesson_id] => 9
+    [next_page] => /web-fall-project/main/main.php
+)
+
+[2025-12-16 22:01:04] Lesson 9 marked completed for user 7
+[2025-12-16 22:01:04] Current course ID: 1
+[2025-12-16 22:01:04] Completed 9 / 9 lessons
+[2025-12-16 22:01:04] All lessons completed for course 1
+[2025-12-16 22:01:04] Unlocking next course: 2
+[2025-12-16 22:01:23] === New Request ===
+[2025-12-16 22:01:23] POST data: Array
+(
+    [lesson_id] => 10
+    [next_page] => recursion.html
+)
+
+[2025-12-16 22:01:23] Lesson 10 marked completed for user 7
+[2025-12-16 22:01:23] Current course ID: 2
+[2025-12-16 22:01:23] Completed 1 / 8 lessons
+[2025-12-16 22:01:26] === New Request ===
+[2025-12-16 22:01:26] POST data: Array
+(
+    [lesson_id] => 11
+    [next_page] => file.html
+)
+
+[2025-12-16 22:01:26] Lesson 11 marked completed for user 7
+[2025-12-16 22:01:26] Current course ID: 2
+[2025-12-16 22:01:26] Completed 2 / 8 lessons
+[2025-12-16 22:01:29] === New Request ===
+[2025-12-16 22:01:29] POST data: Array
+(
+    [lesson_id] => 12
+    [next_page] => linkedlist.html
+)
+
+[2025-12-16 22:01:29] Lesson 12 marked completed for user 7
+[2025-12-16 22:01:29] Current course ID: 2
+[2025-12-16 22:01:29] Completed 3 / 8 lessons
+[2025-12-16 22:01:32] === New Request ===
+[2025-12-16 22:01:32] POST data: Array
+(
+    [lesson_id] => 13
+    [next_page] => doubly_linked_list.html
+)
+
+[2025-12-16 22:01:32] Lesson 13 marked completed for user 7
+[2025-12-16 22:01:32] Current course ID: 2
+[2025-12-16 22:01:32] Completed 4 / 8 lessons
+[2025-12-16 22:01:35] === New Request ===
+[2025-12-16 22:01:35] POST data: Array
+(
+    [lesson_id] => 14
+    [next_page] => stack.html
+)
+
+[2025-12-16 22:01:35] Lesson 14 marked completed for user 7
+[2025-12-16 22:01:35] Current course ID: 2
+[2025-12-16 22:01:35] Completed 5 / 8 lessons
+[2025-12-16 22:01:38] === New Request ===
+[2025-12-16 22:01:38] POST data: Array
+(
+    [lesson_id] => 15
+    [next_page] => queue.html
+)
+
+[2025-12-16 22:01:38] Lesson 15 marked completed for user 7
+[2025-12-16 22:01:38] Current course ID: 2
+[2025-12-16 22:01:38] Completed 6 / 8 lessons
+[2025-12-16 22:01:41] === New Request ===
+[2025-12-16 22:01:41] POST data: Array
+(
+    [lesson_id] => 16
+    [next_page] => sorting.html
+)
+
+[2025-12-16 22:01:41] Lesson 16 marked completed for user 7
+[2025-12-16 22:01:41] Current course ID: 2
+[2025-12-16 22:01:41] Completed 7 / 8 lessons
+[2025-12-16 22:01:45] === New Request ===
+[2025-12-16 22:01:45] POST data: Array
+(
+    [lesson_id] => 17
+    [next_page] => /web-fall-project/main/main.php
+)
+
+[2025-12-16 22:01:45] Lesson 17 marked completed for user 7
+[2025-12-16 22:01:45] Current course ID: 2
+[2025-12-16 22:01:45] Completed 8 / 8 lessons
+[2025-12-16 22:01:45] All lessons completed for course 2
+[2025-12-16 22:01:45] Unlocking next course: 3
+[2025-12-16 22:08:01] === New Request ===
+[2025-12-16 22:08:01] POST data: Array
+(
+    [lesson_id] => 1
+    [next_page] => variable.html
+)
+
+[2025-12-16 22:08:01] Lesson 1 marked completed for user 8
+[2025-12-16 22:08:01] Current course ID: 1
+[2025-12-16 22:08:01] Completed 1 / 9 lessons
+[2025-12-16 22:08:04] === New Request ===
+[2025-12-16 22:08:04] POST data: Array
+(
+    [lesson_id] => 2
+    [next_page] => input.html
+)
+
+[2025-12-16 22:08:04] Lesson 2 marked completed for user 8
+[2025-12-16 22:08:04] Current course ID: 1
+[2025-12-16 22:08:04] Completed 2 / 9 lessons
+[2025-12-16 22:08:07] === New Request ===
+[2025-12-16 22:08:07] POST data: Array
+(
+    [lesson_id] => 3
+    [next_page] => if_statment.html
+)
+
+[2025-12-16 22:08:07] Lesson 3 marked completed for user 8
+[2025-12-16 22:08:07] Current course ID: 1
+[2025-12-16 22:08:07] Completed 3 / 9 lessons
+[2025-12-16 22:08:10] === New Request ===
+[2025-12-16 22:08:10] POST data: Array
+(
+    [lesson_id] => 4
+    [next_page] => loops.html
+)
+
+[2025-12-16 22:08:10] Lesson 4 marked completed for user 8
+[2025-12-16 22:08:10] Current course ID: 1
+[2025-12-16 22:08:10] Completed 4 / 9 lessons
+[2025-12-16 22:08:14] === New Request ===
+[2025-12-16 22:08:14] POST data: Array
+(
+    [lesson_id] => 5
+    [next_page] => lists.html
+)
+
+[2025-12-16 22:08:14] Lesson 5 marked completed for user 8
+[2025-12-16 22:08:14] Current course ID: 1
+[2025-12-16 22:08:14] Completed 5 / 9 lessons
+[2025-12-16 22:08:17] === New Request ===
+[2025-12-16 22:08:17] POST data: Array
+(
+    [lesson_id] => 6
+    [next_page] => tuples.html
+)
+
+[2025-12-16 22:08:17] Lesson 6 marked completed for user 8
+[2025-12-16 22:08:17] Current course ID: 1
+[2025-12-16 22:08:17] Completed 6 / 9 lessons
+[2025-12-16 22:08:22] === New Request ===
+[2025-12-16 22:08:22] POST data: Array
+(
+    [lesson_id] => 7
+    [next_page] => sets.html
+)
+
+[2025-12-16 22:08:22] Lesson 7 marked completed for user 8
+[2025-12-16 22:08:22] Current course ID: 1
+[2025-12-16 22:08:22] Completed 7 / 9 lessons
+[2025-12-16 22:08:25] === New Request ===
+[2025-12-16 22:08:25] POST data: Array
+(
+    [lesson_id] => 8
+    [next_page] => dictionary.html
+)
+
+[2025-12-16 22:08:26] Lesson 8 marked completed for user 8
+[2025-12-16 22:08:26] Current course ID: 1
+[2025-12-16 22:08:26] Completed 8 / 9 lessons
+[2025-12-16 22:08:30] === New Request ===
+[2025-12-16 22:08:30] POST data: Array
+(
+    [lesson_id] => 9
+    [next_page] => /web-fall-project/main/main.php
+)
+
+[2025-12-16 22:08:30] Lesson 9 marked completed for user 8
+[2025-12-16 22:08:30] Current course ID: 1
+[2025-12-16 22:08:30] Completed 9 / 9 lessons
+[2025-12-16 22:08:30] All lessons completed for course 1
+[2025-12-16 22:08:30] Unlocking next course: 2
