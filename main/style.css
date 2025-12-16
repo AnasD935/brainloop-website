@@ -59,6 +59,7 @@ ul {
     /* border: 2px solid white; */
     justify-content: center;
     align-items: center;
+    
 }
 
 .course {
@@ -74,15 +75,17 @@ ul {
 .course-link {    
     text-decoration: none;
     color: inherit;
+       
 }
 
 
 .course-link * {
     text-decoration: none;
     color: inherit;
+  
 }
 
-a,
+/* a,
 a:link,
 a:visited,
 a:hover,
@@ -100,7 +103,7 @@ a * {
     text-decoration-line: none !important;
     text-decoration-style: none !important;
     text-decoration-color: transparent !important;
-}
+} */
 
 .left {
     display: flex;
@@ -331,5 +334,33 @@ a * {
     margin-top: 0;
     left: 50%;
     transform: translateX(-50%);
+}
+
+/* ===== LOCK COURSE (CORRECT) ===== */
+.course-link.locked-subscriber {
+    position: relative;
+    display: block;
+    pointer-events: none;
+}
+
+.course-link.locked-subscriber .course {
+    filter: grayscale(1);
+    opacity: 0.4;
+}
+
+/* Overlay */
+.course-link.locked-subscriber::after {
+    content: "Subscribe to unlock";
+    position: absolute;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.55);
+    color: #fff;
+    font-size: 16px;
+    font-weight: 600;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 15px;
+    z-index: 999;
 }
 
