@@ -200,61 +200,58 @@ $conn->close();
 
    <script src="script.js"></script>
    <script>
-document.addEventListener('DOMContentLoaded', () => {
-    const courses = [
-        { id: 1, fillId: 'beginnerProgressFill', textId: 'beginnerProgressText', linkSelector: '.course-link:nth-child(1)', lockSelector: '.progress .road:nth-child(1) img' },
-        { id: 2, fillId: 'intermediateProgressFill', textId: 'intermediateProgressText', linkSelector: '.course-link:nth-child(2)', lockSelector: '.progress .road:nth-child(2) img' },
-        { id: 3, fillId: 'professionalProgressFill', textId: 'professionalProgressText', linkSelector: '.course-link:nth-child(3)', lockSelector: '.progress .road:nth-child(3) img' }
-    ];
+    document.addEventListener('DOMContentLoaded', () => {
+        const courses = [
+            { id: 1, fillId: 'beginnerProgressFill', textId: 'beginnerProgressText', linkSelector: '.course-link:nth-child(1)', lockSelector: '.progress .road:nth-child(1) img' },
+            { id: 2, fillId: 'intermediateProgressFill', textId: 'intermediateProgressText', linkSelector: '.course-link:nth-child(2)', lockSelector: '.progress .road:nth-child(2) img' },
+            { id: 3, fillId: 'professionalProgressFill', textId: 'professionalProgressText', linkSelector: '.course-link:nth-child(3)', lockSelector: '.progress .road:nth-child(3) img' }
+        ];
 
-    fetch('/web-fall-project/courses/api/check_course_completion.php', {
-        method: 'POST',
-        credentials: 'same-origin',
-        headers: { 'Content-Type': 'application/x-www-form-urlencoded' }
-    })
-    .then(res => res.json())
-    .then(data => {
-        if (!data.success) return;
+        fetch('/web-fall-project/courses/api/check_course_completion.php', {
+            method: 'POST',
+            credentials: 'same-origin',
+            headers: { 'Content-Type': 'application/x-www-form-urlencoded' }
+        })
+        .then(res => res.json())
+        .then(data => {
+            if (!data.success) return;
 
-        courses.forEach((course, index) => {
-            const courseData = data.progress[course.id];
-            if (!courseData) return;
+            courses.forEach((course, index) => {
+                const courseData = data.progress[course.id];
+                if (!courseData) return;
 
-            // Update progress bar
-            const fill = document.getElementById(course.fillId);
-            const text = document.getElementById(course.textId);
-            if (fill) fill.style.width = courseData.percentage + '%';
-            if (text) text.textContent = `${courseData.percentage}% completed`;
+                // Update progress bar
+                const fill = document.getElementById(course.fillId);
+                const text = document.getElementById(course.textId);
+                if (fill) fill.style.width = courseData.percentage + '%';
+                if (text) text.textContent = `${courseData.percentage}% completed`;
 
-            const prevCompleted = index === 0 ? true : data.progress[courses[index - 1].id]?.completed_all;
+                const prevCompleted = index === 0 ? true : data.progress[courses[index - 1].id]?.completed_all;
 
-            // LOCK if previous course incomplete OR user not subscriber (except first course)
-            const locked = (!prevCompleted || (IS_SUBSCRIBER === 0 && index !== 0));
+                // LOCK if previous course incomplete OR user not subscriber (except first course)
+                const locked = (!prevCompleted || (IS_SUBSCRIBER === 0 && index !== 0));
 
-            const link = document.querySelector(course.linkSelector);
-            const lockImg = document.querySelector(course.lockSelector);
+                const link = document.querySelector(course.linkSelector);
+                const lockImg = document.querySelector(course.lockSelector);
 
-            if (locked) {
-                if (link) {
-                    link.style.pointerEvents = 'none';
-                    if (IS_SUBSCRIBER === 0) link.style.filter = 'brightness(0.4)'; // dark overlay for non-subs
+                if (locked) {
+                    if (link) {
+                        link.style.pointerEvents = 'none';
+                        if (IS_SUBSCRIBER === 0) link.style.filter = 'brightness(0.4)'; // dark overlay for non-subs
+                    }
+                    if (lockImg) lockImg.style.display = 'block';
+                } else {
+                    if (link) {
+                        link.style.pointerEvents = 'auto';
+                        if (IS_SUBSCRIBER === 0) link.style.filter = 'brightness(1)'; // remove dark overlay
+                    }
+                    if (lockImg) lockImg.style.display = 'none';
                 }
-                if (lockImg) lockImg.style.display = 'block';
-            } else {
-                if (link) {
-                    link.style.pointerEvents = 'auto';
-                    if (IS_SUBSCRIBER === 0) link.style.filter = 'brightness(1)'; // remove dark overlay
-                }
-                if (lockImg) lockImg.style.display = 'none';
-            }
-        });
-    })
-    .catch(err => console.error('Error fetching course progress:', err));
-});
+            });
+        })
+        .catch(err => console.error('Error fetching course progress:', err));
+    });
 </script>
-
-
-
 </div>
 </body>
 </html>
