@@ -88,7 +88,9 @@ $conn->close();
         <li>Rooms</li>
         <li>Sandbox</li>
     </ul>
+    <a href="../profile/profile.php">
     <img id="profile" src="/web-fall-project/img/user.png" height="35" width="35" style="margin: 8px 24px 8px 0px;">
+    </a>
 </div>
 <div id="content">
 

@@ -119,24 +119,39 @@ ul {
     box-shadow: 0px -10px 20px rgba(0, 0, 0, 0.25);
 }
 
-.next-btn, .prev-btn {
-    display: flex;
-    justify-content: space-around;
+.logout-btn {
+    display: inline-flex;
     align-items: center;
-    text-align: center;
-    background-color: white;
+    gap: 5px;
+    padding: 5px 15px;
+    font-family: 'Montserrat', sans-serif;
+    font-weight: 600;
+    font-size: 16px;
     color: #00E098;
-    padding: 12px 28px;
-    border-radius: 30px;
-    text-decoration: none;
-    font-weight: bold;
-    transition: background 0.2s ease;
-    width: 120px;
-
+    background-color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.2s ease, filter 0.2s ease;
 }
 
-.next-btn:hover, .prev-btn:hover {
-    background-color: #1f46c2;
+.logout-btn img {
+    transition: filter 0.2s ease;
+}
+
+.logout-btn:hover {
+    background-color: #f0f0f0; /* slightly darker green */
+}
+
+.logout-btn:hover img {
+    filter: brightness(0.8);
+}
+
+.logout-btn:focus,
+.logout-btn:active,
+.logout-btn:focus-visible {
+    outline: none;
+    box-shadow: none;
 }
 
 .footer{
@@ -189,7 +204,7 @@ ul {
 
 @keyframes dropDown {
     0% {
-        transform: translateY(-40px);
+        transform: translateY(-210px);
         opacity: 0;
     }
     100% {
