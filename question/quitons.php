@@ -2,15 +2,6 @@
 session_start();
 require __DIR__ . '/../signUp/db.php';
 
-if (!isset($conn) || $conn->connect_error) {
-    die("Database connection failed: " . (isset($conn) ? $conn->connect_error : "Connection object not created."));
-}
-
-// Function to safely output data as a JSON string for JS
-function out_json($data) {
-    return json_encode($data);
-}
-
 // Initialize session variables if they don't exist
 if (!isset($_SESSION['questions_answered'])) {
     $_SESSION['questions_answered'] = 0;
@@ -24,28 +15,25 @@ if ($_SESSION['questions_answered'] >= 10) {
 }
 
 // Get total number of questions available
-$total_questions = 100; // Assuming there are 100 questions in total
+$total_questions = 100; // Adjust based on your DB
 
-// If we've used all questions, reset the used questions list
+// If we've used all questions, reset the list
 if (empty($_SESSION['used_question_ids'])) {
-    // Initialize with all question IDs (1-100)
     $all_question_ids = range(1, $total_questions);
-    shuffle($all_question_ids); // Shuffle the array for randomness
+    shuffle($all_question_ids);
     $_SESSION['available_questions'] = $all_question_ids;
 }
 
-// Get the next random question
+// Get next question
 if (!empty($_SESSION['available_questions'])) {
-    $random_number = array_shift($_SESSION['available_questions']); // Get and remove the first item
+    $random_number = array_shift($_SESSION['available_questions']);
     $_SESSION['used_question_ids'][] = $random_number;
 } else {
-    // No more questions available, redirect to results
     header('Location: results.php');
     exit();
 }
 
-
-
+// Fetch question
 $quiz_data = [
     'id' => null,
     'question_text' => 'Error: Question not found.',
@@ -54,56 +42,39 @@ $quiz_data = [
     'skills' => []
 ];
 
-// --- 1. Fetch Question ---
-$questions = $conn->prepare("SELECT id, question_text, question_type FROM questions WHERE id = ?");
-$questions->bind_param("i", $random_number);
-$questions->execute();
-$questions->bind_result($question_id, $question_text, $question_type);
-
-if ($questions->fetch()) {
+$stmt = $conn->prepare("SELECT id, question_text, question_type FROM questions WHERE id = ?");
+$stmt->bind_param("i", $random_number);
+$stmt->execute();
+$stmt->bind_result($question_id, $question_text, $question_type);
+if ($stmt->fetch()) {
     $quiz_data['id'] = $question_id;
     $quiz_data['question_text'] = $question_text;
     $quiz_data['question_type'] = $question_type;
 }
-$questions->close();
+$stmt->close();
 
-// Check if a question was found before trying to fetch answers/skills
+// Fetch answers for MCQ or short
 if ($quiz_data['id'] !== null) {
-    // --- 2. Answers ---
-    $answer = $conn->prepare("SELECT id, answer_text, is_correct FROM answers WHERE question_id = ?");
-    $answer->bind_param("i", $quiz_data['id']);
-    $answer->execute();
-    $answer->bind_result($answer_id, $answer_text, $is_correct);
-
-    while ($answer->fetch()) {
+    $answer_stmt = $conn->prepare("SELECT id, answer_text, is_correct FROM answers WHERE question_id = ?");
+    $answer_stmt->bind_param("i", $quiz_data['id']);
+    $answer_stmt->execute();
+    $answer_stmt->bind_result($answer_id, $answer_text, $is_correct);
+    while ($answer_stmt->fetch()) {
         $quiz_data['answers'][] = [
             'id' => $answer_id,
             'text' => $answer_text,
-            'is_correct' => (bool)$is_correct // Assuming is_correct is a boolean/int in your DB
+            'is_correct' => (bool)$is_correct
         ];
     }
-    $answer->close();
-
-    // --- 3. Skills ---
-    $matrix = $conn->prepare("SELECT skill_name FROM question_skill_map WHERE question_id = ?");
-    $matrix->bind_param("i", $quiz_data['id']);
-    $matrix->execute();
-    $skill_name = "";
-    $matrix->bind_result($skill_name);
-
-    while ($matrix->fetch()) {
-        $quiz_data['skills'][] = $skill_name;
-    }
-    $matrix->close();
+    $answer_stmt->close();
 }
 
 $conn->close();
 
-// Convert the PHP array to a JSON string for JavaScript
-$json_quiz_data = out_json($quiz_data);
-
-// Start HTML Output
+$json_quiz_data = json_encode($quiz_data);
 ?>
+
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -113,7 +84,18 @@ $json_quiz_data = out_json($quiz_data);
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
-
+<div id="bar">
+    <ul class="barList">
+        <li><img src="/web-fall-project/img/logoWhite.png" width="50px" height="50px"></li>
+        <li>Courses</li>
+        <li>Problem solving</li>
+        <li>Rooms</li>
+        <li>Sandbox</li>
+    </ul>
+    <a href="../profile/profile.php">
+    <img id="profile" src="/web-fall-project/img/user.png" height="35" width="35" style="margin: 8px 24px 8px 0px;">
+    </a>
+</div>
 <div class="container">
     <div class="progress-bar">
         <div class="progress" style="width: <?php echo ($_SESSION['questions_answered'] / 10 * 100); ?>%"></div>
@@ -132,19 +114,6 @@ $json_quiz_data = out_json($quiz_data);
     </form>
 
     <span class="correct_answer">Check Answer</span>
-
-    <div class="next">...</div>
-    <div class="prev">...</div>
-</div>
-    <div class="prev">
-        <svg width="80" height="48">
-            <polyline class="prevline" points="57,27 21,27 31,18 21,27 31,38" />
-        </svg>
-    </div>
-    <span class="correct_answer">
-      Check Answer
-    </span>
-</div>
 
 <script>
     const quizData = <?php echo $json_quiz_data; ?>;

@@ -3,116 +3,145 @@ document.addEventListener('DOMContentLoaded', () => {
     const answersListElement = document.querySelector('.answers-list');
     const checkAnswerButton = document.querySelector('.correct_answer');
 
-    function renderQuiz() {
-        if (!quizData || !quizData.question_text) {
-            quizTextElement.textContent = "Error loading quiz data.";
-            return;
-        }
+    function setInputWidthToText(inputElement, text) {
+        const span = document.createElement('span');
+        const style = window.getComputedStyle(inputElement);
 
+        span.style.visibility = 'hidden';
+        span.style.whiteSpace = 'pre';
+        span.style.fontFamily = style.fontFamily;
+        span.style.fontSize = style.fontSize;
+        span.style.fontWeight = style.fontWeight;
+        span.style.fontStyle = style.fontStyle;
+        span.style.letterSpacing = style.letterSpacing;
+        span.style.padding = '0';
+        span.style.border = '0';
+        span.textContent = text;
+
+        document.body.appendChild(span);
+        const textWidth = span.getBoundingClientRect().width;
+        document.body.removeChild(span);
+
+        const horizontalPadding = parseFloat(style.paddingLeft) + parseFloat(style.paddingRight);
+        const horizontalBorder = parseFloat(style.borderLeftWidth) + parseFloat(style.borderRightWidth);
+
+        inputElement.style.width = `${Math.ceil(textWidth + horizontalPadding + horizontalBorder)}px`;
+    }
+
+    function renderQuiz() {
         quizTextElement.textContent = quizData.question_text;
         answersListElement.innerHTML = '';
 
-        // Generate Answer List Items
-        quizData.answers.forEach((answer, index) => {
+        if (quizData.question_type === 'mcq') {
+            quizData.answers.forEach((answer, index) => {
+                const li = document.createElement('li');
+                const radioId = `a_${index + 1}`;
+                li.innerHTML = `
+                    <input type="radio" id="${radioId}" name="selection" data-is-correct="${answer.is_correct ? 'true' : 'false'}">
+                    <label for="${radioId}" class="option_text">${answer.text}</label>
+                    <svg width="20" height="20">
+                        <polyline class="tick" points="4,9 8,13 14,5" />
+                    </svg>
+                `;
+                li.addEventListener('click', () => {
+                    li.querySelector('input[type="radio"]').checked = true;
+                });
+                answersListElement.appendChild(li);
+            });
+        } else if (quizData.question_type === 'short') {
+            const answer = quizData.answers[0];
             const li = document.createElement('li');
-            const radioId = `a_${index + 1}`;
-
             li.innerHTML = `
-                <input type="radio" id="${radioId}" name="selection" data-is-correct="${answer.is_correct ? 'true' : 'false'}">
-                <label for="${radioId}" class="option_text">${answer.text}</label>
-                <svg width="20" height="20">
-                    <polyline class="tick" points="4,9 8,13 14,5" />
-                </svg>
+                <input type="text"
+                       id="shortAnswerInput"
+                       maxlength="${answer.text.length}"
+                       placeholder="${'_'.repeat(answer.text.length)}"
+                       autocomplete="off"
+                       style="
+                           font-family: monospace;
+                           font-size: 16px;
+                           border: none;
+                           border-bottom: 2px solid #00E098;
+                           outline: none;
+                           background: transparent;
+                           color: #1E1E1E;
+                           padding: 4px 0;
+                           box-sizing: content-box;
+                       "
+                />
             `;
             answersListElement.appendChild(li);
-        });
+
+            const shortInput = document.getElementById('shortAnswerInput');
+            setInputWidthToText(shortInput, answer.text);
+            shortInput.focus();
+
+            shortInput.addEventListener('input', (e) => {
+                if (e.target.value.length > answer.text.length) {
+                    e.target.value = e.target.value.slice(0, answer.text.length);
+                }
+            });
+        }
     }
 
     function handleCheckAnswer() {
-        console.log('handleCheckAnswer called');
-        const selectedRadio = document.querySelector('input[name="selection"]:checked');
         const form = document.getElementById('quizForm');
         const questionIdInput = document.getElementById('questionIdInput');
         const selectedAnswerInput = document.getElementById('selectedAnswerInput');
         const isCorrectInput = document.getElementById('isCorrectInput');
 
-        // If no answer is selected, alert the user
-        if (!selectedRadio) {
-            alert("Please select an answer.");
-            return false;
-        }
+        let isCorrect = false;
+        let selectedAnswerId = null;
 
-        try {
-            // Get the selected answer index and its data
+        if (quizData.question_type === 'mcq') {
+            const selectedRadio = document.querySelector('input[name="selection"]:checked');
+            if (!selectedRadio) { alert("Please select an answer."); return; }
             const selectedIndex = Array.from(document.querySelectorAll('input[name="selection"]')).indexOf(selectedRadio);
-            console.log('Selected index:', selectedIndex);
-            console.log('quizData.answers:', quizData.answers);
-
             const selectedAnswer = quizData.answers[selectedIndex];
-            const isCorrect = selectedAnswer.is_correct;
+            selectedAnswerId = selectedAnswer.id;
+            isCorrect = selectedAnswer.is_correct;
 
-            // Debug: Log the data being sent
-            console.log('Question ID:', quizData.id);
-            console.log('Selected Answer ID:', selectedAnswer.id);
-            console.log('Is Correct:', isCorrect);
-            console.log('Sending is_correct flag:', isCorrect ? '1' : '0');
-
-            // Verify all required values exist
-            if (!quizData.id || !selectedAnswer.id) {
-                console.error('Missing required data:', {
-                    questionId: quizData.id,
-                    answerId: selectedAnswer.id
-                });
-                alert('Error: Missing required data. Please try again.');
-                return false;
-            }
-
-            // Set the hidden form values
-            questionIdInput.value = quizData.id;
-            selectedAnswerInput.value = selectedAnswer.id;
-            isCorrectInput.value = isCorrect ? '1' : '0';
-
-            // Show feedback to user
-            if (isCorrect) {
-                alert("✅ Correct Answer!");
-            } else {
-                alert("❌ Incorrect Answer!");
-            }
-
-            // Highlight the correct answer
-            quizData.answers.forEach((answer, index) => {
-                if (answer.is_correct) {
-                    const correctRadio = document.querySelector(`input[id="a_${index + 1}"]`);
-                    if (correctRadio) {
-                        const correctLabel = correctRadio.nextElementSibling;
-                        if (correctLabel) {
-                            correctLabel.style.color = 'rgb(60, 255, 0)';
-                            correctLabel.style.fontWeight = 'bold';
-                        }
+            if (!isCorrect) {
+                quizData.answers.forEach((answer, idx) => {
+                    if (answer.is_correct) {
+                        const correctLabel = document.querySelector(`label[for="a_${idx + 1}"]`);
+                        if (correctLabel) correctLabel.style.color = '#00E098';
                     }
-                }
-            });
+                });
+            }
+        } else if (quizData.question_type === 'short') {
+            const input = document.getElementById('shortAnswerInput');
+            if (!input || input.value.trim() === '') {
+                alert("Please type your answer.");
+                return;
+            }
+            const userAnswer = input.value.trim();
+            const correctAnswer = quizData.answers[0].text;
+            selectedAnswerId = quizData.answers[0].id;
+            isCorrect = (userAnswer === correctAnswer);
 
-            // Disable all radio buttons after checking
-            document.querySelectorAll('input[name="selection"]').forEach(input => {
-                input.disabled = true;
-            });
-
-            // Update button text
-            checkAnswerButton.textContent = isCorrect ? 'CORRECT!' : 'INCORRECT!';
-
-            // Submit the form
-            form.submit();
-
-        } catch (error) {
-            console.error('Error in handleCheckAnswer:', error);
-            alert('An error occurred while processing your answer. Please try again.');
+            if (!isCorrect) {
+                input.style.color = 'red';
+                const correctSpan = document.createElement('span');
+                correctSpan.textContent = `  Correct: ${correctAnswer}`;
+                correctSpan.style.color = '#00E098';
+                correctSpan.style.fontWeight = 'bold';
+                input.parentElement.appendChild(correctSpan);
+            }
         }
 
-        return false;
+        questionIdInput.value = quizData.id;
+        selectedAnswerInput.value = selectedAnswerId;
+        isCorrectInput.value = isCorrect ? '1' : '0';
+
+        checkAnswerButton.textContent = isCorrect ? 'CORRECT!' : 'INCORRECT!';
+
+        // Submit after a small delay so user can see the result
+        setTimeout(() => {
+            form.submit();
+        }, 1000); // 1 second delay
     }
 
-    // --- Initialization ---
     renderQuiz();
     checkAnswerButton.addEventListener('click', handleCheckAnswer);
 });
