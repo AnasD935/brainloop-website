@@ -69,7 +69,7 @@ if (isset($_GET['error'])) {
 </div>
 
 <script>
-    // Optional: show success popup after signup
+
     window.addEventListener('DOMContentLoaded', () => {
         const urlParams = new URLSearchParams(window.location.search);
         const signupStatus = urlParams.get('signup');

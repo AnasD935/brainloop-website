@@ -5,64 +5,96 @@ require __DIR__ . '/db.php';
 header('Content-Type: application/json');
 
 $debugFile = __DIR__ . '/debug.txt';
-function logD($msg){
+function logD($msg) {
     global $debugFile;
     file_put_contents($debugFile, "[".date("H:i:s")."] $msg\n", FILE_APPEND);
 }
 
 logD("===== New Request =====");
 
+// Get user_id from session
 $user_id = $_SESSION['user_id'];
-logD("Using FIXED user_id = $user_id");
+logD("Processing request for user_id = $user_id");
 
-// 1) طباعة كل الجدول للتأكد أنه مش فاضي
+// Debug: Log all rows (for debugging purposes only - remove in production)
 $all = $conn->query("SELECT * FROM user_matrix");
-
-if(!$all){
-    logD("ALL DATA ERROR: ".$conn->error);
+if(!$all) {
+    logD("DEBUG: Error fetching all user_matrix data: ".$conn->error);
 } else {
-    logD("Total rows in user_skills = ".$all->num_rows);
-    while($r = $all->fetch_assoc()){
-        logD("ROW: ".json_encode($r));
+    logD("DEBUG: Total rows in user_matrix = ".$all->num_rows);
+    while($r = $all->fetch_assoc()) {
+        logD("DEBUG: ROW: ".json_encode($r));
     }
 }
 
-// 2) الاستعلام الأساسي
-$sql = "SELECT * FROM user_matrix WHERE user_id = $user_id";
-logD("SQL = $sql");
+// Prepare and execute query with parameterized statement for security
+$stmt = $conn->prepare("SELECT * FROM user_matrix WHERE user_id = ?");
+$stmt->bind_param("i", $user_id);
+$stmt->execute();
+$res = $stmt->get_result();
 
-$res = $conn->query($sql);
-
-if(!$res){
-    logD("SQL ERROR: ".$conn->error);
-    echo json_encode(["error"=>"sql_error"]);
+if(!$res) {
+    $error = $conn->error;
+    logD("ERROR: Failed to fetch user data: $error");
+    echo json_encode(["error" => "database_error", "message" => "Failed to fetch user data"]);
     exit;
 }
 
-logD("Rows for user_id=3: ".$res->num_rows);
-
-// 3) لو وجدنا نتيجة
-if($res->num_rows > 0){
-    $row = $res->fetch_assoc();
-    logD("Fetched exact row: ".json_encode($row));
-}
-else {
-    // 4) فشلت؟ روح هات أول صف موجود
-    logD("No row for user_id=3… Trying fallback…");
-
-    $fallback = $conn->query("SELECT * FROM user_matrix LIMIT 1");
-
-    if($fallback && $fallback->num_rows > 0){
-        $row = $fallback->fetch_assoc();
-        logD("Fallback row used: ".json_encode($row));
-    } else {
-        logD("ERROR: No data in user_skills at all!");
-        echo json_encode(["error"=>"no_data"]);
+// If user has no entry in user_matrix, create one with default values
+if($res->num_rows === 0) {
+    logD("No entry found for user_id=$user_id. Creating default entry...");
+    
+    // Default skill values (all set to 0)
+    $defaultValues = [
+        'syntax_fundamentals' => 0,
+        'control_flow_logic' => 0,
+        'data_structures' => 0,
+        'oop_design' => 0,
+        'algorithms_complexity' => 0,
+        'debugging_problem_solving' => 0
+    ];
+    
+    // Insert new row with default values
+    $insertStmt = $conn->prepare("
+        INSERT INTO user_matrix (
+            user_id, 
+            syntax_fundamentals, 
+            control_flow_logic, 
+            data_structures, 
+            oop_design, 
+            algorithms_complexity, 
+            debugging_problem_solving
+        ) VALUES (?, ?, ?, ?, ?, ?, ?)
+    ");
+    
+    $insertStmt->bind_param(
+        "iiiiiii",
+        $user_id,
+        $defaultValues['syntax_fundamentals'],
+        $defaultValues['control_flow_logic'],
+        $defaultValues['data_structures'],
+        $defaultValues['oop_design'],
+        $defaultValues['algorithms_complexity'],
+        $defaultValues['debugging_problem_solving']
+    );
+    
+    if(!$insertStmt->execute()) {
+        $error = $conn->error;
+        logD("ERROR: Failed to create default entry for user_id=$user_id: $error");
+        echo json_encode(["error" => "database_error", "message" => "Failed to initialize user data"]);
         exit;
     }
+    
+    logD("Created default entry for user_id=$user_id");
+    $row = $defaultValues;
+    $row['user_id'] = $user_id;
+} else {
+    // User has existing entry, fetch it
+    $row = $res->fetch_assoc();
+    logD("Fetched existing data for user_id=$user_id: ".json_encode($row));
 }
 
-// 5) تجهيز الريسبونس
+// Prepare response
 $response = [
     "syntax_fundamentals"       => (int)$row["syntax_fundamentals"],
     "control_flow_logic"        => (int)$row["control_flow_logic"],
@@ -72,7 +104,7 @@ $response = [
     "debugging_problem_solving" => (int)$row["debugging_problem_solving"]
 ];
 
-logD("Final response: ".json_encode($response));
+logD("Sending response: ".json_encode($response));
 logD("===== END =====\n");
 
 echo json_encode($response);

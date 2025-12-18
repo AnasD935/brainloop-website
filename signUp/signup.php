@@ -1,5 +1,4 @@
 <?php
-global $conn;
 require 'db.php';
 
 if ($_SERVER['REQUEST_METHOD'] == 'POST') {
@@ -25,19 +24,20 @@ if ($_SERVER['REQUEST_METHOD'] == 'POST') {
         exit();
     }
 
-    // Insert user
-    $stmt = $conn->prepare("INSERT INTO users (name, email, password) VALUES (?, ?, ?)");
-    $stmt->bind_param("sss", $name, $email, $password);
+    // Start transaction
+    $conn->begin_transaction();
 
-    if ($stmt->execute()) {
+    try {
+        // Insert user
+        $stmt = $conn->prepare("INSERT INTO users (name, email, password) VALUES (?, ?, ?)");
+        $stmt->bind_param("sss", $name, $email, $password);
+        $stmt->execute();
 
-        // Get newly created user ID
         $user_id = $stmt->insert_id;
 
-        // Prepare course insert
+        // Insert user_courses
         $courseStmt = $conn->prepare(
-            "INSERT INTO user_courses (user_id, course_id, status, completed_at)
-             VALUES (?, ?, ?, NULL)"
+            "INSERT INTO user_courses (user_id, course_id, status, completed_at) VALUES (?, ?, ?, NULL)"
         );
 
         // Course 1 → in progress
@@ -49,18 +49,46 @@ if ($_SERVER['REQUEST_METHOD'] == 'POST') {
         // Course 2 → locked
         $course_id = 2;
         $status = 'locked';
+        $courseStmt->bind_param("iis", $user_id, $course_id, $status);
         $courseStmt->execute();
 
         // Course 3 → locked
         $course_id = 3;
         $status = 'locked';
+        $courseStmt->bind_param("iis", $user_id, $course_id, $status);
         $courseStmt->execute();
+
+        // Insert user_matrix
+        $matrixStmt = $conn->prepare("
+            INSERT INTO user_matrix (
+                user_id, 
+                syntax_fundamentals, 
+                control_flow_logic, 
+                data_structures, 
+                oop_design, 
+                algorithms_complexity, 
+                debugging_problem_solving
+            ) VALUES (?, 0, 0, 0, 0, 0, 0)
+        ");
+
+        if (!$matrixStmt) {
+            throw new Exception("Error preparing user_matrix statement: " . $conn->error);
+        }
+
+        $matrixStmt->bind_param("i", $user_id);
+        if (!$matrixStmt->execute()) {
+            throw new Exception("Error inserting into user_matrix: " . $matrixStmt->error);
+        }
+
+        // Commit transaction
+        $conn->commit();
 
         header("Location: wellcome.php?signup=success");
         exit();
 
-    } else {
-        echo "Error: " . $stmt->error;
+    } catch (Exception $e) {
+        $conn->rollback();
+        die("Registration failed: " . $e->getMessage());
     }
 }
 ?>
