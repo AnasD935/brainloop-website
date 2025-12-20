@@ -84,9 +84,9 @@ $conn->close();
     <ul class="barList">
         <li><img src="/web-fall-project/img/logoWhite.png" width="50px" height="50px"></li>
         <li><a href="../main/main.php">Courses</a></li>
-        <li> <a href="../question/quitons.php">Quiz</a></li>
+        <li><a href="../question/quitons.php">Quiz</a></li>
         <li>Rooms</li>
-        <li>Sandbox</li>
+        <li><a href="../sandBox.html">Sandbox</a></li>
     </ul>
     <a href="../profile/profile.php">
     <img id="profile" src="/web-fall-project/img/user.png" height="35" width="35" style="margin: 8px 24px 8px 0px;">
