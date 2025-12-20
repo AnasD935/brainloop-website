@@ -1,4 +1,5 @@
 <?php
+global $conn;
 include 'db.php';
 session_start();
 
@@ -13,6 +14,8 @@ if (!$user_id) {
 $stmt = $conn->prepare("SELECT name, email FROM users WHERE id = ?");
 $stmt->bind_param("i", $user_id);
 $stmt->execute();
+$name = $stmt->get_result()->fetch_assoc()['name'] ?? '';
+$email = $stmt->get_result()->fetch_assoc()['email'] ?? '';
 $stmt->bind_result($name, $email);
 $stmt->fetch();
 $stmt->close();
@@ -31,6 +34,7 @@ LEFT JOIN user_lessons ul
 $stmt = $conn->prepare($completedQuery);
 $stmt->bind_param("i", $user_id);
 $stmt->execute();
+$completedLessons = $stmt->get_result()->fetch_assoc()['completed'] ?? 0;
 $stmt->bind_result($completedLessons);
 $stmt->fetch();
 $stmt->close();
