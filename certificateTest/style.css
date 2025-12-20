@@ -1,0 +1,269 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:400,600,700&family=Ubuntu:wght@400;500&display=swap');
+
+/* ================= RESET ================= */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    list-style: none;
+}
+
+/* ================= BODY ================= */
+body {
+    background-color: #1E1E1E;
+    font-family: 'Montserrat', 'Ubuntu', sans-serif;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+/* ================= NAV BAR ================= */
+#bar {
+    width: 100%;
+    height: 50px;
+    background-color: #00E098;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.barList {
+    display: flex;
+    gap: 25px;
+    padding-left: 20px;
+    font-weight: 600;
+    color: white;
+}
+
+.barList li {
+    display: flex;
+    align-items: center;
+}
+
+/* ================= QUIZ CARD ================= */
+.container {
+    position: relative;
+    width: 650px;
+    height: 400px;
+    max-width: 90%;
+    margin-top: 100px;
+    padding: 32px;
+    background: #ffffff;
+    border-radius: 16px;
+    border: none;
+    box-shadow:
+        0 10px 25px rgba(0, 0, 0, 0.25),
+        0 4px 10px rgba(0, 0, 0, 0.15);
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+/* ================= PROGRESS ================= */
+.progress-bar {
+    width: 100%;
+    height: 18px;
+    background: #e6e6e6;
+    border-radius: 12px;
+    overflow: hidden;
+    margin-bottom: 8px;
+}
+
+.progress {
+    height: 100%;
+    background: #00E098;
+    transition: width 0.4s ease;
+    box-shadow: 0 0 6px rgba(0, 224, 152, 0.7);
+}
+
+.progress-text {
+    font-size: 13px;
+    font-weight: 600;
+    color: #00E098;
+    margin-bottom: 20px;
+}
+
+/* ================= QUESTION TEXT ================= */
+.quiz_text {
+    font-size: 20px;
+    font-weight: 700;
+    color: #1E1E1E;
+    margin-bottom: 20px;
+    line-height: 1.4;
+    animation: fadeIn 0.4s ease;
+}
+
+/* ================= ANSWERS ================= */
+.container ul li {
+    position: relative;
+    display: flex;
+    align-items: center;
+    height: 2.6rem;
+    margin-bottom: 10px;
+    font-size: 15px;
+    font-weight: 600;
+    color: #1E1E1E;
+    border-radius: 8px;
+    transition: background 0.2s ease, box-shadow 0.2s ease;
+    cursor: pointer;
+}
+
+/* Make entire li clickable */
+.container ul li label {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    display: flex;
+    align-items: center;
+    padding-left: 36px; /* space for checkbox */
+    cursor: pointer;
+    z-index: 1;
+}
+
+/* Hover effect */
+.container ul li:hover {
+    background: rgba(0, 224, 152, 0.08);
+    box-shadow: inset 0 0 0 1px rgba(0, 224, 152, 0.25);
+}
+
+/* ================= CHECKBOX ================= */
+.container ul svg {
+    position: absolute;
+    left: 12px;
+    top: 50%;
+    transform: translateY(-50%);
+    width: 18px;
+    height: 18px;
+    border: 2px solid #00E098;
+    border-radius: 3px;
+    background: #fff;
+}
+
+/* hide native radio */
+.container input[type="radio"] {
+    position: absolute;
+    opacity: 0;
+}
+
+/* ================= TICK ================= */
+.container ul svg .tick {
+    fill: none;
+    stroke: #00E098;
+    stroke-width: 3px;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+    stroke-dasharray: 20;
+    stroke-dashoffset: 21;
+    transform: translate(-2px, -1px); /* perfectly center */
+}
+
+/* checked state */
+.container li input[type="radio"]:checked ~ svg .tick {
+    animation: tick 0.8s ease forwards;
+}
+
+.container li input[type="radio"]:checked + label {
+    color: #00E098;
+    font-weight: 700;
+}
+
+/* tick animation */
+@keyframes tick {
+    from { stroke-dashoffset: 21; }
+    to   { stroke-dashoffset: 0; }
+}
+
+/* ================= CHECK ANSWER BUTTON ================= */
+.correct_answer {
+    position: absolute;
+    bottom: 20px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 150px;
+    height: 40px;
+    background: #00E098;
+    color: white;
+    font-size: 14px;
+    font-weight: 700;
+    border-radius: 12px;
+    text-align: center;
+    line-height: 40px;
+    cursor: pointer;
+    transition: 0.25s ease, transform 0.1s ease;
+}
+
+.correct_answer:hover {
+    background: #00c989;
+}
+
+.correct_answer:active {
+    transform: translateX(-50%) scale(0.96);
+}
+
+/* ================= ANIMATIONS ================= */
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(6px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* ================= RESPONSIVE ================= */
+@media (max-width: 600px) {
+    .container {
+        padding: 24px;
+        height: auto;
+    }
+
+    .quiz_text {
+        font-size: 18px;
+    }
+
+    .correct_answer {
+        width: 130px;
+        font-size: 13px;
+        line-height: 36px;
+    }
+}
+
+/* Short answer input */
+#shortAnswerInput {
+    font-family: monospace;
+    font-size: 16px;
+    letter-spacing: 0.5em;
+    border: none;
+    border-bottom: 2px solid #00E098;
+    outline: none;
+    width: auto;
+    background: transparent;
+    color: #1E1E1E;
+    padding: 4px 0;
+    z-index: 1;
+}
+
+/* Ensure li does not block clicks */
+.container ul li {
+    position: relative;
+    display: flex;
+    align-items: center;
+    padding-left: 36px;
+    margin-bottom: 10px;
+    font-size: 15px;
+    font-weight: 600;
+    color: #1E1E1E;
+    border-radius: 8px;
+    transition: background 0.2s ease, box-shadow 0.2s ease;
+    cursor: default;  /* only change cursor if needed */
+}
+
+/* Label spacing for short answer */
+.container ul label {
+    margin-right: 8px; 
+    cursor: pointer;
+}
+

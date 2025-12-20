@@ -79,3 +79,23 @@ window.addEventListener('DOMContentLoaded', () => {
     // Set up a periodic refresh (every 30 seconds)
     setInterval(loadSkillsData, 30000);
 });
+
+// Show certificate button only if all three courses are completed
+courses.forEach((course, index) => {
+    if (index === 2) { // Professional course
+        const allCompleted = courses.every((c, i) => {
+            if (i === 0) return true; // first course is always accessible
+            const prev = data.progress[courses[i - 1].id];
+            return prev && prev.completed_all;
+        });
+
+        const certBtn = document.getElementById('certificateBtn');
+        if (certBtn) {
+            if (allCompleted) {
+                certBtn.style.display = 'inline-block';
+            } else {
+                certBtn.style.display = 'none';
+            }
+        }
+    }
+});

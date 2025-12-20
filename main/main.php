@@ -83,8 +83,8 @@ $conn->close();
 <div id="bar">
     <ul class="barList">
         <li><img src="/web-fall-project/img/logoWhite.png" width="50px" height="50px"></li>
-        <li>Courses</li>
-        <li>Problem solving</li>
+        <li><a href="../main/main.php">Courses</a></li>
+        <li> <a href="../question/quitons.php">Quiz</a></li>
         <li>Rooms</li>
         <li>Sandbox</li>
     </ul>
@@ -95,18 +95,38 @@ $conn->close();
 <div id="content">
 
     <div class="progress">
-        <div class="road">
-            <div class="dot"></div>
+        <div class="road" style="padding-top: 40px;">
+            <div class="dot" ></div>
         </div>
+        <div class="road" style="position:relative; display:flex; justify-content:center; align-items:center; flex-direction:column;">
+    <div class="dot">
+        <img src="/web-fall-project/img/lock.png" width="13px" height="16px">
+    </div>
+    <!-- Second line moved up -->
+    <div style="position:absolute; top:30px; left:50%; transform:translateX(-50%); width:2px; height:170px; background:white;"></div>
+</div>
         <div class="road">
             <div class="dot">
                 <img src="/web-fall-project/img/lock.png" width="13px" height="16px">
             </div>
-        </div>
-        <div class="road">
-            <div class="dot">
-                <img src="/web-fall-project/img/lock.png" width="13px" height="16px">
-            </div>
+            <!-- ADD CERTIFICATE BUTTON -->
+        <button id="certificateBtn" style="
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            margin-top: 10px;
+            background-color: #00E098;
+            color: #1E1E1E;
+            border-radius: 50px;
+            cursor: pointer;
+            width: 40px;
+            height: 40px;
+            border: 3px solid white;
+            box-shadow:
+                0 0 5px 1px #00E098,
+                0 0 3px 2px rgba(0, 224, 152, 0.5);
+        "><img src="/web-fall-project/img/cer.png" width="25px" height="27px">
+        </button>
         </div>
     </div>
 
@@ -147,25 +167,34 @@ $conn->close();
         </div>
         </a>
 
-        <a href="../courses/pro/oop.html" class="course-link">
-        <div class="course">
-            <div class="left">
-                <div style="font-size: 14px; margin: 13px 47px 0px 0px;">COURSE</div>
-                <div style="font-size: 20px; margin-top: 10px;">Professional</div>
-                <img src="../img/arrow.png" height="60" width="40">
-            </div>
-            <div class="right">
-                <p style="padding-left: 10px;">
-                    Master advanced Python concepts to prepare for professional development!
-                </p>
-                <div class="course-progress">
-                    <!-- Added ID for JS -->
-                    <div id="professionalProgressFill" class="course-progress-fill"></div>
-                </div>
-                <div id="professionalProgressText" class="course-progress-text">0% completed</div>
-            </div>
+        <!-- Professional -->
+<a href="../courses/pro/oop.html" class="course-link">
+<div class="course">
+    <div class="left">
+        <div style="font-size: 14px; margin: 13px 47px 0px 0px;">COURSE</div>
+        <div style="font-size: 20px; margin-top: 10px;">Professional</div>
+        <img src="../img/arrow.png" height="60" width="40">
+    </div>
+    <div class="right">
+        <p style="padding-left: 10px;">
+            Master advanced Python concepts to prepare for professional development!
+        </p>
+        <div class="course-progress">
+            <div id="professionalProgressFill" class="course-progress-fill"></div>
         </div>
-        </a>
+        <div id="professionalProgressText" class="course-progress-text">0% completed</div>
+
+        
+    </div>
+</div>
+</a>
+
+<script>
+document.getElementById('certificateBtn').addEventListener('click', function(e){
+    e.preventDefault(); // prevent navigating to course link
+    window.location.href = '../certificateTest/certificate.php';
+});
+</script>
     </div>
     
     <div id="dashBoard">
@@ -202,58 +231,100 @@ $conn->close();
 
    <script src="script.js"></script>
    <script>
-    document.addEventListener('DOMContentLoaded', () => {
-        const courses = [
-            { id: 1, fillId: 'beginnerProgressFill', textId: 'beginnerProgressText', linkSelector: '.course-link:nth-child(1)', lockSelector: '.progress .road:nth-child(1) img' },
-            { id: 2, fillId: 'intermediateProgressFill', textId: 'intermediateProgressText', linkSelector: '.course-link:nth-child(2)', lockSelector: '.progress .road:nth-child(2) img' },
-            { id: 3, fillId: 'professionalProgressFill', textId: 'professionalProgressText', linkSelector: '.course-link:nth-child(3)', lockSelector: '.progress .road:nth-child(3) img' }
-        ];
+document.addEventListener('DOMContentLoaded', () => {
+    const courses = [
+        { 
+            id: 1, 
+            fillId: 'beginnerProgressFill', 
+            textId: 'beginnerProgressText', 
+            linkSelector: '.course-link:nth-child(1)', 
+            lockSelector: '.progress .road:nth-child(1) img' 
+        },
+        { 
+            id: 2, 
+            fillId: 'intermediateProgressFill', 
+            textId: 'intermediateProgressText', 
+            linkSelector: '.course-link:nth-child(2)', 
+            lockSelector: '.progress .road:nth-child(2) img' 
+        },
+        { 
+            id: 3, 
+            fillId: 'professionalProgressFill', 
+            textId: 'professionalProgressText', 
+            linkSelector: '.course-link:nth-child(3)', 
+            lockSelector: '.progress .road:nth-child(3) img' 
+        }
+    ];
 
-        fetch('/web-fall-project/courses/api/check_course_completion.php', {
-            method: 'POST',
-            credentials: 'same-origin',
-            headers: { 'Content-Type': 'application/x-www-form-urlencoded' }
-        })
-        .then(res => res.json())
-        .then(data => {
-            if (!data.success) return;
+    const certBtn = document.getElementById('certificateBtn');
 
-            courses.forEach((course, index) => {
-                const courseData = data.progress[course.id];
-                if (!courseData) return;
+    fetch('/web-fall-project/courses/api/check_course_completion.php', {
+        method: 'POST',
+        credentials: 'same-origin',
+        headers: { 'Content-Type': 'application/x-www-form-urlencoded' }
+    })
+    .then(res => res.json())
+    .then(data => {
+        if (!data.success) return;
 
-                // Update progress bar
-                const fill = document.getElementById(course.fillId);
-                const text = document.getElementById(course.textId);
-                if (fill) fill.style.width = courseData.percentage + '%';
-                if (text) text.textContent = `${courseData.percentage}% completed`;
+        courses.forEach((course, index) => {
+            const courseData = data.progress[course.id];
+            if (!courseData) return;
 
-                const prevCompleted = index === 0 ? true : data.progress[courses[index - 1].id]?.completed_all;
+            // Update progress bar and text
+            const fill = document.getElementById(course.fillId);
+            const text = document.getElementById(course.textId);
+            if (fill) fill.style.width = courseData.percentage + '%';
+            if (text) text.textContent = `${courseData.percentage}% completed`;
 
-                // LOCK if previous course incomplete OR user not subscriber (except first course)
-                const locked = (!prevCompleted || (IS_SUBSCRIBER === 0 && index !== 0));
+            const prevCompleted = index === 0 ? true : data.progress[courses[index - 1].id]?.completed_all;
 
-                const link = document.querySelector(course.linkSelector);
-                const lockImg = document.querySelector(course.lockSelector);
+            // LOCK if previous course incomplete OR user not subscriber (except first course)
+            const locked = (!prevCompleted || (IS_SUBSCRIBER === 0 && index !== 0));
 
-                if (locked) {
-                    if (link) {
-                        link.style.pointerEvents = 'none';
-                        if (IS_SUBSCRIBER === 0) link.style.filter = 'brightness(0.4)'; // dark overlay for non-subs
-                    }
-                    if (lockImg) lockImg.style.display = 'block';
-                } else {
-                    if (link) {
-                        link.style.pointerEvents = 'auto';
-                        if (IS_SUBSCRIBER === 0) link.style.filter = 'brightness(1)'; // remove dark overlay
-                    }
-                    if (lockImg) lockImg.style.display = 'none';
-                }
-            });
-        })
-        .catch(err => console.error('Error fetching course progress:', err));
-    });
+            const link = document.querySelector(course.linkSelector);
+            const lockImg = document.querySelector(course.lockSelector);
+
+            if (locked) {
+                if (link) link.style.pointerEvents = 'none';
+                if (link) link.style.filter = 'brightness(0.4)'; // dark effect
+                if (lockImg) lockImg.style.display = 'block';
+            } else {
+                if (link) link.style.pointerEvents = 'auto';
+                if (link) link.style.filter = 'brightness(1)'; // normal
+                if (lockImg) lockImg.style.display = 'none';
+            }
+        });
+
+        // Certificate button: only active if subscriber AND third course completed
+        if (certBtn) {
+            const thirdCourseCompleted = data.progress[3]?.completed_all;
+            const prevCoursesCompleted = data.progress[1]?.completed_all && data.progress[2]?.completed_all;
+
+            if (IS_SUBSCRIBER === 1 && thirdCourseCompleted && prevCoursesCompleted) {
+                certBtn.style.pointerEvents = 'auto';
+                certBtn.style.opacity = 1;
+                certBtn.style.filter = 'brightness(1)'; // normal
+                certBtn.onclick = function(e){
+                    e.preventDefault();
+                    window.location.href = '../certificateTest/certificate.php';
+                };
+            } else {
+                certBtn.style.pointerEvents = 'none';
+                certBtn.style.opacity = 0.4;
+                certBtn.style.filter = 'brightness(0.4)'; // dark effect like locked courses
+                certBtn.onclick = null;
+            }
+        }
+    })
+    .catch(err => console.error('Error fetching course progress:', err));
+});
 </script>
+
+
+
+
+
 </div>
 </body>
 </html>

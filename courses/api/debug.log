@@ -994,3 +994,339 @@
 [2025-12-17 00:34:23] Completed 9 / 9 lessons
 [2025-12-17 00:34:23] All lessons completed for course 1
 [2025-12-17 00:34:24] Unlocking next course: 2
+[2025-12-20 20:23:23] === New Request ===
+[2025-12-20 20:23:23] POST data: Array
+(
+    [lesson_id] => 18
+    [next_page] => oop_constructors.html
+)
+
+[2025-12-20 20:23:23] Lesson 18 marked completed for user 7
+[2025-12-20 20:23:23] Current course ID: 3
+[2025-12-20 20:23:23] Completed 1 / 10 lessons
+[2025-12-20 20:23:26] === New Request ===
+[2025-12-20 20:23:26] POST data: Array
+(
+    [lesson_id] => 19
+    [next_page] => seter_geter.html
+)
+
+[2025-12-20 20:23:26] Lesson 19 marked completed for user 7
+[2025-12-20 20:23:26] Current course ID: 3
+[2025-12-20 20:23:26] Completed 2 / 10 lessons
+[2025-12-20 20:23:29] === New Request ===
+[2025-12-20 20:23:29] POST data: Array
+(
+    [lesson_id] => 20
+    [next_page] => method.html
+)
+
+[2025-12-20 20:23:29] Lesson 20 marked completed for user 7
+[2025-12-20 20:23:29] Current course ID: 3
+[2025-12-20 20:23:29] Completed 3 / 10 lessons
+[2025-12-20 20:23:31] === New Request ===
+[2025-12-20 20:23:31] POST data: Array
+(
+    [lesson_id] => 21
+    [next_page] => Destructor.html
+)
+
+[2025-12-20 20:23:32] Lesson 21 marked completed for user 7
+[2025-12-20 20:23:32] Current course ID: 3
+[2025-12-20 20:23:32] Completed 4 / 10 lessons
+[2025-12-20 20:23:34] === New Request ===
+[2025-12-20 20:23:34] POST data: Array
+(
+    [lesson_id] => 22
+    [next_page] => Inheritance.html
+)
+
+[2025-12-20 20:23:34] Lesson 22 marked completed for user 7
+[2025-12-20 20:23:34] Current course ID: 3
+[2025-12-20 20:23:34] Completed 5 / 10 lessons
+[2025-12-20 20:23:36] === New Request ===
+[2025-12-20 20:23:36] POST data: Array
+(
+    [lesson_id] => 23
+    [next_page] => Polymorphism.html
+)
+
+[2025-12-20 20:23:36] Lesson 23 marked completed for user 7
+[2025-12-20 20:23:36] Current course ID: 3
+[2025-12-20 20:23:36] Completed 6 / 10 lessons
+[2025-12-20 20:23:39] === New Request ===
+[2025-12-20 20:23:39] POST data: Array
+(
+    [lesson_id] => 24
+    [next_page] => encapsulation.html
+)
+
+[2025-12-20 20:23:39] Lesson 24 marked completed for user 7
+[2025-12-20 20:23:39] Current course ID: 3
+[2025-12-20 20:23:39] Completed 7 / 10 lessons
+[2025-12-20 20:23:42] === New Request ===
+[2025-12-20 20:23:42] POST data: Array
+(
+    [lesson_id] => 25
+    [next_page] => solid.html
+)
+
+[2025-12-20 20:23:42] Lesson 25 marked completed for user 7
+[2025-12-20 20:23:42] Current course ID: 3
+[2025-12-20 20:23:42] Completed 8 / 10 lessons
+[2025-12-20 20:23:45] === New Request ===
+[2025-12-20 20:23:45] POST data: Array
+(
+    [lesson_id] => 26
+    [next_page] => unit_test.html
+)
+
+[2025-12-20 20:23:45] Lesson 26 marked completed for user 7
+[2025-12-20 20:23:45] Current course ID: 3
+[2025-12-20 20:23:45] Completed 9 / 10 lessons
+[2025-12-20 20:23:48] === New Request ===
+[2025-12-20 20:23:48] POST data: Array
+(
+    [lesson_id] => 27
+    [next_page] => /web-fall-project/main/main.php
+)
+
+[2025-12-20 20:23:48] Lesson 27 marked completed for user 7
+[2025-12-20 20:23:48] Current course ID: 3
+[2025-12-20 20:23:48] Completed 10 / 10 lessons
+[2025-12-20 20:23:48] All lessons completed for course 3
+[2025-12-20 20:53:04] === New Request ===
+[2025-12-20 20:53:04] POST data: Array
+(
+    [lesson_id] => 18
+    [next_page] => oop_constructors.html
+)
+
+[2025-12-20 20:53:05] Lesson 18 marked completed for user 7
+[2025-12-20 20:53:05] Current course ID: 3
+[2025-12-20 20:53:05] Completed 10 / 10 lessons
+[2025-12-20 20:53:05] All lessons completed for course 3
+[2025-12-20 21:02:38] === New Request ===
+[2025-12-20 21:02:38] POST data: Array
+(
+    [lesson_id] => 18
+    [next_page] => oop_constructors.html
+)
+
+[2025-12-20 21:02:38] Lesson 18 marked completed for user 7
+[2025-12-20 21:02:38] Current course ID: 3
+[2025-12-20 21:02:38] Completed 10 / 10 lessons
+[2025-12-20 21:02:38] All lessons completed for course 3
+[2025-12-20 21:06:22] === New Request ===
+[2025-12-20 21:06:22] POST data: Array
+(
+    [lesson_id] => 10
+    [next_page] => recursion.html
+)
+
+[2025-12-20 21:06:22] Lesson 10 marked completed for user 7
+[2025-12-20 21:06:22] Current course ID: 2
+[2025-12-20 21:06:22] Completed 1 / 8 lessons
+[2025-12-20 21:06:26] === New Request ===
+[2025-12-20 21:06:26] POST data: Array
+(
+    [lesson_id] => 11
+    [next_page] => file.html
+)
+
+[2025-12-20 21:06:26] Lesson 11 marked completed for user 7
+[2025-12-20 21:06:26] Current course ID: 2
+[2025-12-20 21:06:26] Completed 2 / 8 lessons
+[2025-12-20 21:06:30] === New Request ===
+[2025-12-20 21:06:30] POST data: Array
+(
+    [lesson_id] => 12
+    [next_page] => linkedlist.html
+)
+
+[2025-12-20 21:06:30] Lesson 12 marked completed for user 7
+[2025-12-20 21:06:30] Current course ID: 2
+[2025-12-20 21:06:30] Completed 3 / 8 lessons
+[2025-12-20 21:07:11] === New Request ===
+[2025-12-20 21:07:11] POST data: Array
+(
+    [lesson_id] => 10
+    [next_page] => recursion.html
+)
+
+[2025-12-20 21:07:11] Lesson 10 marked completed for user 7
+[2025-12-20 21:07:11] Current course ID: 2
+[2025-12-20 21:07:11] Completed 3 / 8 lessons
+[2025-12-20 21:07:14] === New Request ===
+[2025-12-20 21:07:14] POST data: Array
+(
+    [lesson_id] => 11
+    [next_page] => file.html
+)
+
+[2025-12-20 21:07:14] Lesson 11 marked completed for user 7
+[2025-12-20 21:07:14] Current course ID: 2
+[2025-12-20 21:07:14] Completed 3 / 8 lessons
+[2025-12-20 21:07:17] === New Request ===
+[2025-12-20 21:07:17] POST data: Array
+(
+    [lesson_id] => 12
+    [next_page] => linkedlist.html
+)
+
+[2025-12-20 21:07:17] Lesson 12 marked completed for user 7
+[2025-12-20 21:07:17] Current course ID: 2
+[2025-12-20 21:07:17] Completed 3 / 8 lessons
+[2025-12-20 21:07:20] === New Request ===
+[2025-12-20 21:07:20] POST data: Array
+(
+    [lesson_id] => 13
+    [next_page] => doubly_linked_list.html
+)
+
+[2025-12-20 21:07:20] Lesson 13 marked completed for user 7
+[2025-12-20 21:07:20] Current course ID: 2
+[2025-12-20 21:07:20] Completed 4 / 8 lessons
+[2025-12-20 21:07:24] === New Request ===
+[2025-12-20 21:07:24] POST data: Array
+(
+    [lesson_id] => 14
+    [next_page] => stack.html
+)
+
+[2025-12-20 21:07:24] Lesson 14 marked completed for user 7
+[2025-12-20 21:07:24] Current course ID: 2
+[2025-12-20 21:07:24] Completed 5 / 8 lessons
+[2025-12-20 21:07:27] === New Request ===
+[2025-12-20 21:07:27] POST data: Array
+(
+    [lesson_id] => 15
+    [next_page] => queue.html
+)
+
+[2025-12-20 21:07:27] Lesson 15 marked completed for user 7
+[2025-12-20 21:07:27] Current course ID: 2
+[2025-12-20 21:07:27] Completed 6 / 8 lessons
+[2025-12-20 21:07:31] === New Request ===
+[2025-12-20 21:07:31] POST data: Array
+(
+    [lesson_id] => 16
+    [next_page] => sorting.html
+)
+
+[2025-12-20 21:07:31] Lesson 16 marked completed for user 7
+[2025-12-20 21:07:31] Current course ID: 2
+[2025-12-20 21:07:31] Completed 7 / 8 lessons
+[2025-12-20 21:07:35] === New Request ===
+[2025-12-20 21:07:35] POST data: Array
+(
+    [lesson_id] => 17
+    [next_page] => /web-fall-project/main/main.php
+)
+
+[2025-12-20 21:07:36] Lesson 17 marked completed for user 7
+[2025-12-20 21:07:36] Current course ID: 2
+[2025-12-20 21:07:36] Completed 8 / 8 lessons
+[2025-12-20 21:07:36] All lessons completed for course 2
+[2025-12-20 21:07:36] Unlocking next course: 3
+[2025-12-20 21:07:41] === New Request ===
+[2025-12-20 21:07:41] POST data: Array
+(
+    [lesson_id] => 18
+    [next_page] => oop_constructors.html
+)
+
+[2025-12-20 21:07:41] Lesson 18 marked completed for user 7
+[2025-12-20 21:07:41] Current course ID: 3
+[2025-12-20 21:07:41] Completed 1 / 10 lessons
+[2025-12-20 21:07:48] === New Request ===
+[2025-12-20 21:07:48] POST data: Array
+(
+    [lesson_id] => 19
+    [next_page] => seter_geter.html
+)
+
+[2025-12-20 21:07:48] Lesson 19 marked completed for user 7
+[2025-12-20 21:07:48] Current course ID: 3
+[2025-12-20 21:07:48] Completed 2 / 10 lessons
+[2025-12-20 21:07:52] === New Request ===
+[2025-12-20 21:07:52] POST data: Array
+(
+    [lesson_id] => 20
+    [next_page] => method.html
+)
+
+[2025-12-20 21:07:52] Lesson 20 marked completed for user 7
+[2025-12-20 21:07:52] Current course ID: 3
+[2025-12-20 21:07:52] Completed 3 / 10 lessons
+[2025-12-20 21:07:55] === New Request ===
+[2025-12-20 21:07:55] POST data: Array
+(
+    [lesson_id] => 21
+    [next_page] => Destructor.html
+)
+
+[2025-12-20 21:07:55] Lesson 21 marked completed for user 7
+[2025-12-20 21:07:55] Current course ID: 3
+[2025-12-20 21:07:55] Completed 4 / 10 lessons
+[2025-12-20 21:07:58] === New Request ===
+[2025-12-20 21:07:58] POST data: Array
+(
+    [lesson_id] => 22
+    [next_page] => Inheritance.html
+)
+
+[2025-12-20 21:07:58] Lesson 22 marked completed for user 7
+[2025-12-20 21:07:58] Current course ID: 3
+[2025-12-20 21:07:58] Completed 5 / 10 lessons
+[2025-12-20 21:08:01] === New Request ===
+[2025-12-20 21:08:01] POST data: Array
+(
+    [lesson_id] => 23
+    [next_page] => Polymorphism.html
+)
+
+[2025-12-20 21:08:02] Lesson 23 marked completed for user 7
+[2025-12-20 21:08:02] Current course ID: 3
+[2025-12-20 21:08:02] Completed 6 / 10 lessons
+[2025-12-20 21:08:04] === New Request ===
+[2025-12-20 21:08:04] POST data: Array
+(
+    [lesson_id] => 24
+    [next_page] => encapsulation.html
+)
+
+[2025-12-20 21:08:05] Lesson 24 marked completed for user 7
+[2025-12-20 21:08:05] Current course ID: 3
+[2025-12-20 21:08:05] Completed 7 / 10 lessons
+[2025-12-20 21:08:09] === New Request ===
+[2025-12-20 21:08:09] POST data: Array
+(
+    [lesson_id] => 25
+    [next_page] => solid.html
+)
+
+[2025-12-20 21:08:09] Lesson 25 marked completed for user 7
+[2025-12-20 21:08:09] Current course ID: 3
+[2025-12-20 21:08:09] Completed 8 / 10 lessons
+[2025-12-20 21:08:12] === New Request ===
+[2025-12-20 21:08:12] POST data: Array
+(
+    [lesson_id] => 26
+    [next_page] => unit_test.html
+)
+
+[2025-12-20 21:08:12] Lesson 26 marked completed for user 7
+[2025-12-20 21:08:12] Current course ID: 3
+[2025-12-20 21:08:12] Completed 9 / 10 lessons
+[2025-12-20 21:08:15] === New Request ===
+[2025-12-20 21:08:15] POST data: Array
+(
+    [lesson_id] => 27
+    [next_page] => /web-fall-project/main/main.php
+)
+
+[2025-12-20 21:08:15] Lesson 27 marked completed for user 7
+[2025-12-20 21:08:15] Current course ID: 3
+[2025-12-20 21:08:15] Completed 10 / 10 lessons
+[2025-12-20 21:08:15] All lessons completed for course 3
