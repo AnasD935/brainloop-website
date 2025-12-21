@@ -14,10 +14,10 @@ if (!$user_id) {
 $stmt = $conn->prepare("SELECT name, email FROM users WHERE id = ?");
 $stmt->bind_param("i", $user_id);
 $stmt->execute();
-$name = $stmt->get_result()->fetch_assoc()['name'] ?? '';
-$email = $stmt->get_result()->fetch_assoc()['email'] ?? '';
-$stmt->bind_result($name, $email);
-$stmt->fetch();
+$result = $stmt->get_result();
+$userData = $result->fetch_assoc();
+$name = $userData['name'] ?? '';
+$email = $userData['email'] ?? '';
 $stmt->close();
 
 // Fetch overall progress from lessons
@@ -34,9 +34,9 @@ LEFT JOIN user_lessons ul
 $stmt = $conn->prepare($completedQuery);
 $stmt->bind_param("i", $user_id);
 $stmt->execute();
-$completedLessons = $stmt->get_result()->fetch_assoc()['completed'] ?? 0;
-$stmt->bind_result($completedLessons);
-$stmt->fetch();
+$result = $stmt->get_result();
+$completedData = $result->fetch_assoc();
+$completedLessons = $completedData['completed'] ?? 0;
 $stmt->close();
 
 $overallPercent = $totalLessons > 0 ? ($completedLessons / $totalLessons) * 100 : 0;
