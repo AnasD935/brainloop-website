@@ -5,6 +5,12 @@ session_start();
 require_once 'db.php';
 require_once 'admin_functions.php';
 
+
+if (!isset($_SESSION['role']) || $_SESSION['role'] !== 'admin') {
+    header("Location: /web-fall-project/signUp/wellcome.php");
+    exit();
+}
+
 // Handle user actions
 if ($_SERVER['REQUEST_METHOD'] === 'POST' && isset($_POST['action'])) {
     if ($_POST['action'] === 'delete' && isset($_POST['user_id'])) {

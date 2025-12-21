@@ -18,7 +18,7 @@ if ($_SERVER["REQUEST_METHOD"] === "POST") {
     }
 
     $stmt = $conn->prepare("
-        SELECT id, password, name, is_subscriber
+         SELECT id, password, name, is_subscriber, role
         FROM users
         WHERE email = ?
         LIMIT 1
@@ -33,7 +33,7 @@ if ($_SERVER["REQUEST_METHOD"] === "POST") {
         exit;
     }
 
-    $stmt->bind_result($id, $hashed_password, $name, $is_subscriber);
+    $stmt->bind_result($id, $hashed_password, $name, $is_subscriber,$role);
     $stmt->fetch();
 
     // ❌ Wrong password
@@ -46,9 +46,14 @@ if ($_SERVER["REQUEST_METHOD"] === "POST") {
     $_SESSION['user_id']       = $id;
     $_SESSION['name']          = $name;
     $_SESSION['is_subscriber'] = (int)$is_subscriber;
+    $_SESSION['role']          = $role;
 
+
+    if($role === 'admin') {
+        header("Location: /web-fall-project/admin/admin.php");
+    }
     // ✅ ROUTING LOGIC (ALL HERE)
-    if ((int)$is_subscriber === 1) {
+    elseif ((int)$is_subscriber === 1) {
         header("Location: /web-fall-project/main/main.php");
     } else {
         header("Location: /web-fall-project/pricing/pricing.html");

@@ -2,11 +2,17 @@
 session_start();
 require_once 'db.php';
 
+
+if (!isset($_SESSION['role']) || $_SESSION['role'] !== 'admin') {
+    header("Location: /web-fall-project/signUp/wellcome.php");
+    exit();
+}
 $error = '';
 $success = '';
 $questionId = isset($_GET['question_id']) ? (int)$_GET['question_id'] : 0;
 $question = null;
 $skillsData = [];
+
 
 // Predefined skills
 $allSkills = [

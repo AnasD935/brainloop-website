@@ -4,7 +4,10 @@ session_start();
 
 
 require_once 'db.php';
-
+if (!isset($_SESSION['role']) || $_SESSION['role'] !== 'admin') {
+    header("Location: /web-fall-project/signUp/wellcome.php");
+    exit();
+}
 // Get user ID from URL
 $userId = isset($_GET['id']) ? (int)$_GET['id'] : 0;
 

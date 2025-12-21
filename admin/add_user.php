@@ -7,9 +7,18 @@ session_start();
 require_once 'db.php';
 require_once 'admin_functions.php';
 
+
+if (!isset($_SESSION['role']) || $_SESSION['role'] !== 'admin') {
+    header("Location: /web-fall-project/signUp/wellcome.php");
+    exit();
+}
 $message = '';
 $error = '';
 
+if (!isset($_SESSION['role']) || $_SESSION['role'] !== 'admin') {
+    header("Location: /web-fall-project/signUp/wellcome.php");
+    exit();
+}
 // Handle form submission
 if ($_SERVER['REQUEST_METHOD'] === 'POST') {
     $name = trim($_POST['name'] ?? '');
