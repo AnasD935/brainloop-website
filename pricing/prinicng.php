@@ -9,19 +9,27 @@ if (!isset($_SESSION['user_id'])) {
 
 $user_id = $_SESSION['user_id'];
 $plan   = $_GET['plan'] ?? null;
-$amount = $_GET['amount'] ?? null;
 
-if (!$plan || !$amount) die("No plan selected.");
 
 $duration_map = ["monthly"=>1,"yearly"=>12];
 $duration = $duration_map[$plan] ?? null;
 if ($duration === null) die("Invalid plan.");
 
+// Set amount based on plan
+$amounts = [
+    'monthly' => 19.99,
+    'yearly' => 192.99  // Discounted price for annual subscription
+];
+$amount = $amounts[$plan] ?? 0;
+
 if ($_SERVER['REQUEST_METHOD'] === 'POST') {
+    // Get the final amount (either discounted or original)
+    $finalAmount = $_POST['amount'] ?? $amount;
+    
     $stmt = $conn->prepare(
             "INSERT INTO payment (user_id, amount, duration_months) VALUES (?, ?, ?)"
     );
-    $stmt->bind_param("idi", $user_id, $amount, $duration);
+    $stmt->bind_param("idi", $user_id, $finalAmount, $duration);
 
     if ($stmt->execute()) {
         $stmt->close();
