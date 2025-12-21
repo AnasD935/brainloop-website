@@ -46,7 +46,7 @@ if (isset($_GET['error'])) {
 
             <input type="password" name="login_password" placeholder="Password" required />
 
-            <a href="forgot.php" style="color: #00e098;">Forgot your password?</a>
+            <a href="requst_otp.php" style="color: #00e098;">Forgot your password?</a>
             <button type="submit" name="login">Sign In</button>
         </form>
     </div>

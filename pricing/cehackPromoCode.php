@@ -3,10 +3,8 @@
 error_reporting(E_ALL);
 ini_set('display_errors', 1);
 
-// Start output buffering to catch any unexpected output
 ob_start();
 
-// Start session to access user data
 session_start();
 
 // Set content type header
@@ -15,7 +13,6 @@ header('Content-Type: application/json');
 // Include database connection
 require "../signUp/db.php";
 
-// Function to send JSON response and exit
 function sendJsonResponse($data) {
     ob_clean(); // Clear any previous output
     echo json_encode($data);
@@ -225,26 +222,40 @@ function initializeDatabase($conn) {
         throw new Exception("Failed to create user_promo_usage table: " . $conn->error);
     }
 
-    // Insert sample promo codes
+    // Delete existing promo codes to avoid duplicates
+    $conn->query("DELETE FROM promo_codes WHERE code IN ('WELCOME10', 'SAVE20', 'HALFOFF', 'FLAT10')");
+    
+    // Insert sample promo codes with updated expiration
     $sampleCodes = [
         ['WELCOME10', 10, 'percentage', 100, 30],
         ['SAVE20', 20, 'percentage', 50, 30],
-        ['HALFOFF', 50, 'percentage', 10, 7],
-        ['FLAT10', 10, 'fixed', 20, 15]
+        ['HALFOFF', 50, 'percentage', 100, 30], // 50% off, 100 uses, 30 days
+        ['FLAT10', 10, 'fixed', 20, 30]
     ];
 
+    // Update the table structure if needed
+    $conn->query("ALTER TABLE promo_codes MODIFY COLUMN expires_at DATETIME DEFAULT NULL");
+
+    // First, ensure the promo codes are inserted
     $stmt = $conn->prepare("INSERT IGNORE INTO promo_codes 
-        (code, discount, discount_type, user_limit, duration_days) 
-        VALUES (?, ?, ?, ?, ?)");
+        (code, discount, discount_type, user_limit, duration_days, expires_at) 
+        VALUES (?, ?, ?, ?, ?, DATE_ADD(NOW(), INTERVAL ? DAY))");
 
     if ($stmt === false) {
         throw new Exception("Prepare failed: " . $conn->error);
     }
 
+    // Insert each promo code with proper expiration
     foreach ($sampleCodes as $code) {
-        $stmt->bind_param("sdsii", ...$code);
+        $code[] = $code[4]; // Add duration_days again for the expires_at calculation
+        if (!$stmt->bind_param("sdsiii", ...$code)) {
+            error_log("Bind failed for code {$code[0]}: " . $stmt->error);
+            continue;
+        }
         if (!$stmt->execute()) {
             error_log("Failed to insert promo code {$code[0]}: " . $stmt->error);
+        } else {
+            error_log("Successfully inserted promo code: {$code[0]}");
         }
     }
     $stmt->close();
