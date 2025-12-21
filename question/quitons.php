@@ -121,21 +121,25 @@ $json_quiz_data = json_encode($quiz_data);
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Question</title>
 <link rel="stylesheet" href="style.css">
+<link rel="icon" type="image/png" href="../favicon-96x96.png" sizes="200x200" />
+<link rel="icon" type="image/svg+xml" href="../favicon.svg" />
+<link rel="shortcut icon" href="../favicon.ico" />
+<link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
+<link rel="manifest" href="/site.webmanifest" />
 </head>
 
 <body>
 
 <div id="bar">
     <ul class="barList">
-        <li><img src="/web-fall-project/img/logoWhite.png" width="50" height="50"></li>
-        <li>Courses</li>
-        <li>Problem solving</li>
-        <li>Rooms</li>
-        <li>Sandbox</li>
+        <li><img src="/web-fall-project/img/logoWhite.png" width="50px" height="50px"></li>
+        <li><a href="../main/main.php">Courses</a></li>
+        <li><a href="../question/quitons.php">Quiz</a></li>
+        <li><a href="../pricing/pricing.html">Change plan</a></li>
+        <li><a href="../sandBox.html">Sandbox</a></li>
     </ul>
     <a href="../profile/profile.php">
-        <img id="profile" src="/web-fall-project/img/user.png" height="35" width="35"
-             style="margin: 8px 24px 8px 0;">
+    <img id="profile" src="/web-fall-project/img/user.png" height="35" width="35" style="margin: 8px 24px 8px 0px;">
     </a>
 </div>
 

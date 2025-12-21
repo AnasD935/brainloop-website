@@ -23,7 +23,7 @@ function updateRadarChart(data) {
         const radius = 80;   // max radius inside hex
 
         // Flat-top hex angles in degrees: 0° = right, clockwise
-        const angles = [0, 60, 120, 180, 240, 300].map(a => (a-30) * Math.PI / 180);
+        const angles = [0, 60, 120, 180, 240, 300].map(a => a * Math.PI / 180);
 
         const points = skills.map((val, i) => {
             // Ensure value is between 1-100

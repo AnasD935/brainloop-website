@@ -6,6 +6,12 @@ body {
     font-family: 'Montserrat', sans-serif;
 }
 
+html, body {
+    overflow-x: hidden;
+    overflow-y: hidden;
+}
+
+
 a{
     text-decoration: none; /* removes underline */
     color: inherit;
@@ -269,6 +275,7 @@ a * {
   height: 200px;
   background: #00e098;
   clip-path: polygon(50% 0%, 100% 40%, 80% 100%, 20% 100%, 0% 40%);
+  
 }
 
 .activity{
@@ -340,4 +347,57 @@ a * {
     margin-top: 0;
     left: 50%;
     transform: translateX(-50%);
+}
+
+/* ================================
+   Course Cards Entrance Animation
+================================ */
+
+.course {
+    opacity: 0;
+    transform: translateY(45px);
+    animation: courseEnter 0.9s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+}
+
+/* Staggered delay (top → bottom order) */
+.course-link:nth-child(1) .course {
+    animation-delay: 0.15s;
+}
+
+.course-link:nth-child(2) .course {
+    animation-delay: 0.35s;
+}
+
+.course-link:nth-child(3) .course {
+    animation-delay: 0.55s;
+}
+
+/* Keyframes */
+@keyframes courseEnter {
+    0% {
+        opacity: 0;
+        transform: translateY(45px);
+    }
+    100% {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* ================================
+   Dashboard Entrance Animation
+================================ */
+
+#dashBoard {
+    opacity: 0;
+    transform: translateX(60px);
+    animation: dashboardEnter 0.9s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+    animation-delay: 0.8s; /* starts after courses begin */
+}
+
+@keyframes dashboardEnter {
+    to {
+        opacity: 1;
+        transform: translateX(0);
+    }
 }

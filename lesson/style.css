@@ -106,6 +106,8 @@ content > *:not(.lesson-nav) {
     width: 170px;
 }
 
+
+
 .next-btn:hover, .prev-btn:hover {
     background-color: #1f46c2;
 }

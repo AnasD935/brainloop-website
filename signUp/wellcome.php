@@ -12,6 +12,11 @@ if (isset($_GET['error'])) {
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <link rel="stylesheet" href="style.css">
 <title>Welcome - Brain Loop</title>
+<link rel="icon" type="image/png" href="../favicon-96x96.png" sizes="200x200" />
+<link rel="icon" type="image/svg+xml" href="../favicon.svg" />
+<link rel="shortcut icon" href="../favicon.ico" />
+<link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
+<link rel="manifest" href="/site.webmanifest" />
 </head>
 <body>
 <div class="container" id="container">

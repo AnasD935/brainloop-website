@@ -16,6 +16,11 @@ ul {
     color: #FFFFFF;
 }
 
+a{
+    text-decoration: none; /* removes underline */
+    color: inherit;
+}
+
 .barList{
     display: flex;
     list-style-type: none;

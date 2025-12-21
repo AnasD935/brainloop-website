@@ -40,6 +40,11 @@ $conn->close();
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link href="style.css" rel="stylesheet">
     <title>main</title>
+    <link rel="icon" type="image/png" href="../favicon-96x96.png" sizes="100x100" />
+    <link rel="icon" type="image/svg+xml" href="../favicon.svg" />
+    <link rel="shortcut icon" href="../favicon.ico" />
+    <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
+    <link rel="manifest" href="/site.webmanifest" />
     <script type="text/javascript" src="https://www.gstatic.com/charts/loader.js"></script>
     <script type="text/javascript">
         google.charts.load('current', {'packages':['corechart']});
@@ -85,7 +90,7 @@ $conn->close();
         <li><img src="/web-fall-project/img/logoWhite.png" width="50px" height="50px"></li>
         <li><a href="../main/main.php">Courses</a></li>
         <li><a href="../question/quitons.php">Quiz</a></li>
-        <li>Rooms</li>
+        <li><a href="../pricing/pricing.html">Change plan</a></li>
         <li><a href="../sandBox.html">Sandbox</a></li>
     </ul>
     <a href="../profile/profile.php">
@@ -99,12 +104,12 @@ $conn->close();
             <div class="dot" ></div>
         </div>
         <div class="road" style="position:relative; display:flex; justify-content:center; align-items:center; flex-direction:column;">
-    <div class="dot">
-        <img src="/web-fall-project/img/lock.png" width="13px" height="16px">
-    </div>
-    <!-- Second line moved up -->
-    <div style="position:absolute; top:30px; left:50%; transform:translateX(-50%); width:2px; height:170px; background:white;"></div>
-</div>
+            <div class="dot">
+            <img src="/web-fall-project/img/lock.png" width="13px" height="16px">
+            </div>
+            <!-- Second line moved up -->
+            <div style="position:absolute; top:30px; left:50%; transform:translateX(-50%); width:2px; height:80px; background:white;"></div>
+        </div>
         <div class="road">
             <div class="dot">
                 <img src="/web-fall-project/img/lock.png" width="13px" height="16px">
@@ -114,7 +119,7 @@ $conn->close();
             display: flex;
             justify-content: center;
             align-items: center;
-            margin-top: 10px;
+            margin-top: 18px;
             background-color: #00E098;
             color: #1E1E1E;
             border-radius: 50px;
@@ -320,11 +325,6 @@ document.addEventListener('DOMContentLoaded', () => {
     .catch(err => console.error('Error fetching course progress:', err));
 });
 </script>
-
-
-
-
-
 </div>
 </body>
 </html>
