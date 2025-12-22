@@ -63,11 +63,16 @@
 </div>
 
 
-<script src="cheak.js"></script>
-
-<--!script src="https://cdn.jsdelivr.net/npm/emailjs-com@3/dist/email.min.js"></--script-->
-<script>
-    emailjs.init("uPAaZaPgRMm3c5amk");
-</script>
+    <!-- Add EmailJS library -->
+    <script src="https://cdn.jsdelivr.net/npm/emailjs-com@3/dist/email.min.js"></script>
+    <!-- Add our custom payment processing script -->
+    <script src="cheak.js"></script>
+    
+    <!-- Test button -->
+    <div style="text-align: center; margin: 20px;">
+        <button onclick="sendTestEmail()" style="padding: 10px 20px; font-size: 16px; cursor: pointer;">
+            Send Test Email
+        </button>
+    </div>
 </body>
 </html>
