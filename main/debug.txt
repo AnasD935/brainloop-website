@@ -29299,3 +29299,839 @@
 [00:02:04] Sending response: {"syntax_fundamentals":71,"control_flow_logic":19,"data_structures":79,"oop_design":145,"algorithms_complexity":51,"debugging_problem_solving":30}
 [00:02:04] ===== END =====
 
+[00:09:56] ===== New Request =====
+[00:09:56] Processing request for user_id = 7
+[00:09:56] DEBUG: Total rows in user_matrix = 4
+[00:09:56] DEBUG: ROW: {"user_id":"3","syntax_fundamentals":"17","control_flow_logic":"24","data_structures":"65","oop_design":"80","algorithms_complexity":"99","debugging_problem_solving":"32"}
+[00:09:56] DEBUG: ROW: {"user_id":"6","syntax_fundamentals":"98","control_flow_logic":"25","data_structures":"16","oop_design":"96","algorithms_complexity":"24","debugging_problem_solving":"7"}
+[00:09:56] DEBUG: ROW: {"user_id":"7","syntax_fundamentals":"71","control_flow_logic":"19","data_structures":"79","oop_design":"145","algorithms_complexity":"51","debugging_problem_solving":"30"}
+[00:09:56] DEBUG: ROW: {"user_id":"8","syntax_fundamentals":"0","control_flow_logic":"0","data_structures":"0","oop_design":"0","algorithms_complexity":"0","debugging_problem_solving":"0"}
+[00:09:56] Fetched existing data for user_id=7: {"user_id":7,"syntax_fundamentals":71,"control_flow_logic":19,"data_structures":79,"oop_design":145,"algorithms_complexity":51,"debugging_problem_solving":30}
+[00:09:56] Sending response: {"syntax_fundamentals":71,"control_flow_logic":19,"data_structures":79,"oop_design":145,"algorithms_complexity":51,"debugging_problem_solving":30}
+[00:09:56] ===== END =====
+
+[00:10:06] ===== New Request =====
+[00:10:06] Processing request for user_id = 7
+[00:10:06] DEBUG: Total rows in user_matrix = 4
+[00:10:06] DEBUG: ROW: {"user_id":"3","syntax_fundamentals":"17","control_flow_logic":"24","data_structures":"65","oop_design":"80","algorithms_complexity":"99","debugging_problem_solving":"32"}
+[00:10:06] DEBUG: ROW: {"user_id":"6","syntax_fundamentals":"98","control_flow_logic":"25","data_structures":"16","oop_design":"96","algorithms_complexity":"24","debugging_problem_solving":"7"}
+[00:10:06] DEBUG: ROW: {"user_id":"7","syntax_fundamentals":"71","control_flow_logic":"19","data_structures":"79","oop_design":"145","algorithms_complexity":"51","debugging_problem_solving":"30"}
+[00:10:06] DEBUG: ROW: {"user_id":"8","syntax_fundamentals":"0","control_flow_logic":"0","data_structures":"0","oop_design":"0","algorithms_complexity":"0","debugging_problem_solving":"0"}
+[00:10:06] Fetched existing data for user_id=7: {"user_id":7,"syntax_fundamentals":71,"control_flow_logic":19,"data_structures":79,"oop_design":145,"algorithms_complexity":51,"debugging_problem_solving":30}
+[00:10:06] Sending response: {"syntax_fundamentals":71,"control_flow_logic":19,"data_structures":79,"oop_design":145,"algorithms_complexity":51,"debugging_problem_solving":30}
+[00:10:06] ===== END =====
+
+[00:10:19] ===== New Request =====
+[00:10:19] Processing request for user_id = 7
+[00:10:19] DEBUG: Total rows in user_matrix = 4
+[00:10:19] DEBUG: ROW: {"user_id":"3","syntax_fundamentals":"17","control_flow_logic":"24","data_structures":"65","oop_design":"80","algorithms_complexity":"99","debugging_problem_solving":"32"}
+[00:10:19] DEBUG: ROW: {"user_id":"6","syntax_fundamentals":"98","control_flow_logic":"25","data_structures":"16","oop_design":"96","algorithms_complexity":"24","debugging_problem_solving":"7"}
+[00:10:19] DEBUG: ROW: {"user_id":"7","syntax_fundamentals":"71","control_flow_logic":"19","data_structures":"79","oop_design":"145","algorithms_complexity":"51","debugging_problem_solving":"30"}
+[00:10:19] DEBUG: ROW: {"user_id":"8","syntax_fundamentals":"0","control_flow_logic":"0","data_structures":"0","oop_design":"0","algorithms_complexity":"0","debugging_problem_solving":"0"}
+[00:10:19] Fetched existing data for user_id=7: {"user_id":7,"syntax_fundamentals":71,"control_flow_logic":19,"data_structures":79,"oop_design":145,"algorithms_complexity":51,"debugging_problem_solving":30}
+[00:10:19] Sending response: {"syntax_fundamentals":71,"control_flow_logic":19,"data_structures":79,"oop_design":145,"algorithms_complexity":51,"debugging_problem_solving":30}
+[00:10:19] ===== END =====
+
+[00:10:49] ===== New Request =====
+[00:10:49] Processing request for user_id = 7
+[00:10:49] DEBUG: Total rows in user_matrix = 4
+[00:10:49] DEBUG: ROW: {"user_id":"3","syntax_fundamentals":"17","control_flow_logic":"24","data_structures":"65","oop_design":"80","algorithms_complexity":"99","debugging_problem_solving":"32"}
+[00:10:49] DEBUG: ROW: {"user_id":"6","syntax_fundamentals":"98","control_flow_logic":"25","data_structures":"16","oop_design":"96","algorithms_complexity":"24","debugging_problem_solving":"7"}
+[00:10:49] DEBUG: ROW: {"user_id":"7","syntax_fundamentals":"71","control_flow_logic":"19","data_structures":"79","oop_design":"145","algorithms_complexity":"51","debugging_problem_solving":"30"}
+[00:10:49] DEBUG: ROW: {"user_id":"8","syntax_fundamentals":"0","control_flow_logic":"0","data_structures":"0","oop_design":"0","algorithms_complexity":"0","debugging_problem_solving":"0"}
+[00:10:49] Fetched existing data for user_id=7: {"user_id":7,"syntax_fundamentals":71,"control_flow_logic":19,"data_structures":79,"oop_design":145,"algorithms_complexity":51,"debugging_problem_solving":30}
+[00:10:49] Sending response: {"syntax_fundamentals":71,"control_flow_logic":19,"data_structures":79,"oop_design":145,"algorithms_complexity":51,"debugging_problem_solving":30}
+[00:10:49] ===== END =====
+
+[00:11:19] ===== New Request =====
+[00:11:19] Processing request for user_id = 7
+[00:11:19] DEBUG: Total rows in user_matrix = 4
+[00:11:19] DEBUG: ROW: {"user_id":"3","syntax_fundamentals":"17","control_flow_logic":"24","data_structures":"65","oop_design":"80","algorithms_complexity":"99","debugging_problem_solving":"32"}
+[00:11:19] DEBUG: ROW: {"user_id":"6","syntax_fundamentals":"98","control_flow_logic":"25","data_structures":"16","oop_design":"96","algorithms_complexity":"24","debugging_problem_solving":"7"}
+[00:11:19] DEBUG: ROW: {"user_id":"7","syntax_fundamentals":"71","control_flow_logic":"19","data_structures":"79","oop_design":"145","algorithms_complexity":"51","debugging_problem_solving":"30"}
+[00:11:19] DEBUG: ROW: {"user_id":"8","syntax_fundamentals":"0","control_flow_logic":"0","data_structures":"0","oop_design":"0","algorithms_complexity":"0","debugging_problem_solving":"0"}
+[00:11:19] Fetched existing data for user_id=7: {"user_id":7,"syntax_fundamentals":71,"control_flow_logic":19,"data_structures":79,"oop_design":145,"algorithms_complexity":51,"debugging_problem_solving":30}
+[00:11:19] Sending response: {"syntax_fundamentals":71,"control_flow_logic":19,"data_structures":79,"oop_design":145,"algorithms_complexity":51,"debugging_problem_solving":30}
+[00:11:19] ===== END =====
+
+[00:11:49] ===== New Request =====
+[00:11:49] Processing request for user_id = 7
+[00:11:49] DEBUG: Total rows in user_matrix = 4
+[00:11:49] DEBUG: ROW: {"user_id":"3","syntax_fundamentals":"17","control_flow_logic":"24","data_structures":"65","oop_design":"80","algorithms_complexity":"99","debugging_problem_solving":"32"}
+[00:11:49] DEBUG: ROW: {"user_id":"6","syntax_fundamentals":"98","control_flow_logic":"25","data_structures":"16","oop_design":"96","algorithms_complexity":"24","debugging_problem_solving":"7"}
+[00:11:49] DEBUG: ROW: {"user_id":"7","syntax_fundamentals":"71","control_flow_logic":"19","data_structures":"79","oop_design":"145","algorithms_complexity":"51","debugging_problem_solving":"30"}
+[00:11:49] DEBUG: ROW: {"user_id":"8","syntax_fundamentals":"0","control_flow_logic":"0","data_structures":"0","oop_design":"0","algorithms_complexity":"0","debugging_problem_solving":"0"}
+[00:11:49] Fetched existing data for user_id=7: {"user_id":7,"syntax_fundamentals":71,"control_flow_logic":19,"data_structures":79,"oop_design":145,"algorithms_complexity":51,"debugging_problem_solving":30}
+[00:11:49] Sending response: {"syntax_fundamentals":71,"control_flow_logic":19,"data_structures":79,"oop_design":145,"algorithms_complexity":51,"debugging_problem_solving":30}
+[00:11:49] ===== END =====
+
+[00:12:19] ===== New Request =====
+[00:12:19] Processing request for user_id = 7
+[00:12:19] DEBUG: Total rows in user_matrix = 4
+[00:12:19] DEBUG: ROW: {"user_id":"3","syntax_fundamentals":"17","control_flow_logic":"24","data_structures":"65","oop_design":"80","algorithms_complexity":"99","debugging_problem_solving":"32"}
+[00:12:19] DEBUG: ROW: {"user_id":"6","syntax_fundamentals":"98","control_flow_logic":"25","data_structures":"16","oop_design":"96","algorithms_complexity":"24","debugging_problem_solving":"7"}
+[00:12:19] DEBUG: ROW: {"user_id":"7","syntax_fundamentals":"71","control_flow_logic":"19","data_structures":"79","oop_design":"145","algorithms_complexity":"51","debugging_problem_solving":"30"}
+[00:12:19] DEBUG: ROW: {"user_id":"8","syntax_fundamentals":"0","control_flow_logic":"0","data_structures":"0","oop_design":"0","algorithms_complexity":"0","debugging_problem_solving":"0"}
+[00:12:19] Fetched existing data for user_id=7: {"user_id":7,"syntax_fundamentals":71,"control_flow_logic":19,"data_structures":79,"oop_design":145,"algorithms_complexity":51,"debugging_problem_solving":30}
+[00:12:19] Sending response: {"syntax_fundamentals":71,"control_flow_logic":19,"data_structures":79,"oop_design":145,"algorithms_complexity":51,"debugging_problem_solving":30}
+[00:12:19] ===== END =====
+
+[00:12:49] ===== New Request =====
+[00:12:49] Processing request for user_id = 7
+[00:12:49] DEBUG: Total rows in user_matrix = 4
+[00:12:49] DEBUG: ROW: {"user_id":"3","syntax_fundamentals":"17","control_flow_logic":"24","data_structures":"65","oop_design":"80","algorithms_complexity":"99","debugging_problem_solving":"32"}
+[00:12:49] DEBUG: ROW: {"user_id":"6","syntax_fundamentals":"98","control_flow_logic":"25","data_structures":"16","oop_design":"96","algorithms_complexity":"24","debugging_problem_solving":"7"}
+[00:12:49] DEBUG: ROW: {"user_id":"7","syntax_fundamentals":"71","control_flow_logic":"19","data_structures":"79","oop_design":"145","algorithms_complexity":"51","debugging_problem_solving":"30"}
+[00:12:49] DEBUG: ROW: {"user_id":"8","syntax_fundamentals":"0","control_flow_logic":"0","data_structures":"0","oop_design":"0","algorithms_complexity":"0","debugging_problem_solving":"0"}
+[00:12:49] Fetched existing data for user_id=7: {"user_id":7,"syntax_fundamentals":71,"control_flow_logic":19,"data_structures":79,"oop_design":145,"algorithms_complexity":51,"debugging_problem_solving":30}
+[00:12:49] Sending response: {"syntax_fundamentals":71,"control_flow_logic":19,"data_structures":79,"oop_design":145,"algorithms_complexity":51,"debugging_problem_solving":30}
+[00:12:49] ===== END =====
+
+[00:13:19] ===== New Request =====
+[00:13:19] Processing request for user_id = 7
+[00:13:19] DEBUG: Total rows in user_matrix = 4
+[00:13:19] DEBUG: ROW: {"user_id":"3","syntax_fundamentals":"17","control_flow_logic":"24","data_structures":"65","oop_design":"80","algorithms_complexity":"99","debugging_problem_solving":"32"}
+[00:13:19] DEBUG: ROW: {"user_id":"6","syntax_fundamentals":"98","control_flow_logic":"25","data_structures":"16","oop_design":"96","algorithms_complexity":"24","debugging_problem_solving":"7"}
+[00:13:19] DEBUG: ROW: {"user_id":"7","syntax_fundamentals":"71","control_flow_logic":"19","data_structures":"79","oop_design":"145","algorithms_complexity":"51","debugging_problem_solving":"30"}
+[00:13:19] DEBUG: ROW: {"user_id":"8","syntax_fundamentals":"0","control_flow_logic":"0","data_structures":"0","oop_design":"0","algorithms_complexity":"0","debugging_problem_solving":"0"}
+[00:13:19] Fetched existing data for user_id=7: {"user_id":7,"syntax_fundamentals":71,"control_flow_logic":19,"data_structures":79,"oop_design":145,"algorithms_complexity":51,"debugging_problem_solving":30}
+[00:13:19] Sending response: {"syntax_fundamentals":71,"control_flow_logic":19,"data_structures":79,"oop_design":145,"algorithms_complexity":51,"debugging_problem_solving":30}
+[00:13:19] ===== END =====
+
+[00:13:49] ===== New Request =====
+[00:13:49] Processing request for user_id = 7
+[00:13:49] DEBUG: Total rows in user_matrix = 4
+[00:13:49] DEBUG: ROW: {"user_id":"3","syntax_fundamentals":"17","control_flow_logic":"24","data_structures":"65","oop_design":"80","algorithms_complexity":"99","debugging_problem_solving":"32"}
+[00:13:49] DEBUG: ROW: {"user_id":"6","syntax_fundamentals":"98","control_flow_logic":"25","data_structures":"16","oop_design":"96","algorithms_complexity":"24","debugging_problem_solving":"7"}
+[00:13:49] DEBUG: ROW: {"user_id":"7","syntax_fundamentals":"71","control_flow_logic":"19","data_structures":"79","oop_design":"145","algorithms_complexity":"51","debugging_problem_solving":"30"}
+[00:13:49] DEBUG: ROW: {"user_id":"8","syntax_fundamentals":"0","control_flow_logic":"0","data_structures":"0","oop_design":"0","algorithms_complexity":"0","debugging_problem_solving":"0"}
+[00:13:49] Fetched existing data for user_id=7: {"user_id":7,"syntax_fundamentals":71,"control_flow_logic":19,"data_structures":79,"oop_design":145,"algorithms_complexity":51,"debugging_problem_solving":30}
+[00:13:49] Sending response: {"syntax_fundamentals":71,"control_flow_logic":19,"data_structures":79,"oop_design":145,"algorithms_complexity":51,"debugging_problem_solving":30}
+[00:13:49] ===== END =====
+
+[00:14:19] ===== New Request =====
+[00:14:19] Processing request for user_id = 7
+[00:14:19] DEBUG: Total rows in user_matrix = 4
+[00:14:19] DEBUG: ROW: {"user_id":"3","syntax_fundamentals":"17","control_flow_logic":"24","data_structures":"65","oop_design":"80","algorithms_complexity":"99","debugging_problem_solving":"32"}
+[00:14:19] DEBUG: ROW: {"user_id":"6","syntax_fundamentals":"98","control_flow_logic":"25","data_structures":"16","oop_design":"96","algorithms_complexity":"24","debugging_problem_solving":"7"}
+[00:14:19] DEBUG: ROW: {"user_id":"7","syntax_fundamentals":"71","control_flow_logic":"19","data_structures":"79","oop_design":"145","algorithms_complexity":"51","debugging_problem_solving":"30"}
+[00:14:19] DEBUG: ROW: {"user_id":"8","syntax_fundamentals":"0","control_flow_logic":"0","data_structures":"0","oop_design":"0","algorithms_complexity":"0","debugging_problem_solving":"0"}
+[00:14:19] Fetched existing data for user_id=7: {"user_id":7,"syntax_fundamentals":71,"control_flow_logic":19,"data_structures":79,"oop_design":145,"algorithms_complexity":51,"debugging_problem_solving":30}
+[00:14:19] Sending response: {"syntax_fundamentals":71,"control_flow_logic":19,"data_structures":79,"oop_design":145,"algorithms_complexity":51,"debugging_problem_solving":30}
+[00:14:19] ===== END =====
+
+[00:14:49] ===== New Request =====
+[00:14:49] Processing request for user_id = 7
+[00:14:49] DEBUG: Total rows in user_matrix = 4
+[00:14:49] DEBUG: ROW: {"user_id":"3","syntax_fundamentals":"17","control_flow_logic":"24","data_structures":"65","oop_design":"80","algorithms_complexity":"99","debugging_problem_solving":"32"}
+[00:14:49] DEBUG: ROW: {"user_id":"6","syntax_fundamentals":"98","control_flow_logic":"25","data_structures":"16","oop_design":"96","algorithms_complexity":"24","debugging_problem_solving":"7"}
+[00:14:49] DEBUG: ROW: {"user_id":"7","syntax_fundamentals":"71","control_flow_logic":"19","data_structures":"79","oop_design":"145","algorithms_complexity":"51","debugging_problem_solving":"30"}
+[00:14:49] DEBUG: ROW: {"user_id":"8","syntax_fundamentals":"0","control_flow_logic":"0","data_structures":"0","oop_design":"0","algorithms_complexity":"0","debugging_problem_solving":"0"}
+[00:14:49] Fetched existing data for user_id=7: {"user_id":7,"syntax_fundamentals":71,"control_flow_logic":19,"data_structures":79,"oop_design":145,"algorithms_complexity":51,"debugging_problem_solving":30}
+[00:14:49] Sending response: {"syntax_fundamentals":71,"control_flow_logic":19,"data_structures":79,"oop_design":145,"algorithms_complexity":51,"debugging_problem_solving":30}
+[00:14:49] ===== END =====
+
+[00:15:19] ===== New Request =====
+[00:15:19] Processing request for user_id = 7
+[00:15:19] DEBUG: Total rows in user_matrix = 4
+[00:15:19] DEBUG: ROW: {"user_id":"3","syntax_fundamentals":"17","control_flow_logic":"24","data_structures":"65","oop_design":"80","algorithms_complexity":"99","debugging_problem_solving":"32"}
+[00:15:19] DEBUG: ROW: {"user_id":"6","syntax_fundamentals":"98","control_flow_logic":"25","data_structures":"16","oop_design":"96","algorithms_complexity":"24","debugging_problem_solving":"7"}
+[00:15:19] DEBUG: ROW: {"user_id":"7","syntax_fundamentals":"71","control_flow_logic":"19","data_structures":"79","oop_design":"145","algorithms_complexity":"51","debugging_problem_solving":"30"}
+[00:15:19] DEBUG: ROW: {"user_id":"8","syntax_fundamentals":"0","control_flow_logic":"0","data_structures":"0","oop_design":"0","algorithms_complexity":"0","debugging_problem_solving":"0"}
+[00:15:19] Fetched existing data for user_id=7: {"user_id":7,"syntax_fundamentals":71,"control_flow_logic":19,"data_structures":79,"oop_design":145,"algorithms_complexity":51,"debugging_problem_solving":30}
+[00:15:19] Sending response: {"syntax_fundamentals":71,"control_flow_logic":19,"data_structures":79,"oop_design":145,"algorithms_complexity":51,"debugging_problem_solving":30}
+[00:15:19] ===== END =====
+
+[00:15:49] ===== New Request =====
+[00:15:49] Processing request for user_id = 7
+[00:15:49] DEBUG: Total rows in user_matrix = 4
+[00:15:49] DEBUG: ROW: {"user_id":"3","syntax_fundamentals":"17","control_flow_logic":"24","data_structures":"65","oop_design":"80","algorithms_complexity":"99","debugging_problem_solving":"32"}
+[00:15:49] DEBUG: ROW: {"user_id":"6","syntax_fundamentals":"98","control_flow_logic":"25","data_structures":"16","oop_design":"96","algorithms_complexity":"24","debugging_problem_solving":"7"}
+[00:15:49] DEBUG: ROW: {"user_id":"7","syntax_fundamentals":"71","control_flow_logic":"19","data_structures":"79","oop_design":"145","algorithms_complexity":"51","debugging_problem_solving":"30"}
+[00:15:49] DEBUG: ROW: {"user_id":"8","syntax_fundamentals":"0","control_flow_logic":"0","data_structures":"0","oop_design":"0","algorithms_complexity":"0","debugging_problem_solving":"0"}
+[00:15:49] Fetched existing data for user_id=7: {"user_id":7,"syntax_fundamentals":71,"control_flow_logic":19,"data_structures":79,"oop_design":145,"algorithms_complexity":51,"debugging_problem_solving":30}
+[00:15:49] Sending response: {"syntax_fundamentals":71,"control_flow_logic":19,"data_structures":79,"oop_design":145,"algorithms_complexity":51,"debugging_problem_solving":30}
+[00:15:49] ===== END =====
+
+[00:16:19] ===== New Request =====
+[00:16:19] Processing request for user_id = 7
+[00:16:19] DEBUG: Total rows in user_matrix = 4
+[00:16:19] DEBUG: ROW: {"user_id":"3","syntax_fundamentals":"17","control_flow_logic":"24","data_structures":"65","oop_design":"80","algorithms_complexity":"99","debugging_problem_solving":"32"}
+[00:16:19] DEBUG: ROW: {"user_id":"6","syntax_fundamentals":"98","control_flow_logic":"25","data_structures":"16","oop_design":"96","algorithms_complexity":"24","debugging_problem_solving":"7"}
+[00:16:19] DEBUG: ROW: {"user_id":"7","syntax_fundamentals":"71","control_flow_logic":"19","data_structures":"79","oop_design":"145","algorithms_complexity":"51","debugging_problem_solving":"30"}
+[00:16:19] DEBUG: ROW: {"user_id":"8","syntax_fundamentals":"0","control_flow_logic":"0","data_structures":"0","oop_design":"0","algorithms_complexity":"0","debugging_problem_solving":"0"}
+[00:16:19] Fetched existing data for user_id=7: {"user_id":7,"syntax_fundamentals":71,"control_flow_logic":19,"data_structures":79,"oop_design":145,"algorithms_complexity":51,"debugging_problem_solving":30}
+[00:16:19] Sending response: {"syntax_fundamentals":71,"control_flow_logic":19,"data_structures":79,"oop_design":145,"algorithms_complexity":51,"debugging_problem_solving":30}
+[00:16:19] ===== END =====
+
+[00:16:49] ===== New Request =====
+[00:16:49] Processing request for user_id = 7
+[00:16:49] DEBUG: Total rows in user_matrix = 4
+[00:16:49] DEBUG: ROW: {"user_id":"3","syntax_fundamentals":"17","control_flow_logic":"24","data_structures":"65","oop_design":"80","algorithms_complexity":"99","debugging_problem_solving":"32"}
+[00:16:49] DEBUG: ROW: {"user_id":"6","syntax_fundamentals":"98","control_flow_logic":"25","data_structures":"16","oop_design":"96","algorithms_complexity":"24","debugging_problem_solving":"7"}
+[00:16:49] DEBUG: ROW: {"user_id":"7","syntax_fundamentals":"71","control_flow_logic":"19","data_structures":"79","oop_design":"145","algorithms_complexity":"51","debugging_problem_solving":"30"}
+[00:16:49] DEBUG: ROW: {"user_id":"8","syntax_fundamentals":"0","control_flow_logic":"0","data_structures":"0","oop_design":"0","algorithms_complexity":"0","debugging_problem_solving":"0"}
+[00:16:49] Fetched existing data for user_id=7: {"user_id":7,"syntax_fundamentals":71,"control_flow_logic":19,"data_structures":79,"oop_design":145,"algorithms_complexity":51,"debugging_problem_solving":30}
+[00:16:49] Sending response: {"syntax_fundamentals":71,"control_flow_logic":19,"data_structures":79,"oop_design":145,"algorithms_complexity":51,"debugging_problem_solving":30}
+[00:16:49] ===== END =====
+
+[00:17:19] ===== New Request =====
+[00:17:19] Processing request for user_id = 7
+[00:17:19] DEBUG: Total rows in user_matrix = 4
+[00:17:19] DEBUG: ROW: {"user_id":"3","syntax_fundamentals":"17","control_flow_logic":"24","data_structures":"65","oop_design":"80","algorithms_complexity":"99","debugging_problem_solving":"32"}
+[00:17:19] DEBUG: ROW: {"user_id":"6","syntax_fundamentals":"98","control_flow_logic":"25","data_structures":"16","oop_design":"96","algorithms_complexity":"24","debugging_problem_solving":"7"}
+[00:17:19] DEBUG: ROW: {"user_id":"7","syntax_fundamentals":"71","control_flow_logic":"19","data_structures":"79","oop_design":"145","algorithms_complexity":"51","debugging_problem_solving":"30"}
+[00:17:19] DEBUG: ROW: {"user_id":"8","syntax_fundamentals":"0","control_flow_logic":"0","data_structures":"0","oop_design":"0","algorithms_complexity":"0","debugging_problem_solving":"0"}
+[00:17:19] Fetched existing data for user_id=7: {"user_id":7,"syntax_fundamentals":71,"control_flow_logic":19,"data_structures":79,"oop_design":145,"algorithms_complexity":51,"debugging_problem_solving":30}
+[00:17:19] Sending response: {"syntax_fundamentals":71,"control_flow_logic":19,"data_structures":79,"oop_design":145,"algorithms_complexity":51,"debugging_problem_solving":30}
+[00:17:19] ===== END =====
+
+[00:17:49] ===== New Request =====
+[00:17:49] Processing request for user_id = 7
+[00:17:49] DEBUG: Total rows in user_matrix = 4
+[00:17:49] DEBUG: ROW: {"user_id":"3","syntax_fundamentals":"17","control_flow_logic":"24","data_structures":"65","oop_design":"80","algorithms_complexity":"99","debugging_problem_solving":"32"}
+[00:17:49] DEBUG: ROW: {"user_id":"6","syntax_fundamentals":"98","control_flow_logic":"25","data_structures":"16","oop_design":"96","algorithms_complexity":"24","debugging_problem_solving":"7"}
+[00:17:49] DEBUG: ROW: {"user_id":"7","syntax_fundamentals":"71","control_flow_logic":"19","data_structures":"79","oop_design":"145","algorithms_complexity":"51","debugging_problem_solving":"30"}
+[00:17:49] DEBUG: ROW: {"user_id":"8","syntax_fundamentals":"0","control_flow_logic":"0","data_structures":"0","oop_design":"0","algorithms_complexity":"0","debugging_problem_solving":"0"}
+[00:17:49] Fetched existing data for user_id=7: {"user_id":7,"syntax_fundamentals":71,"control_flow_logic":19,"data_structures":79,"oop_design":145,"algorithms_complexity":51,"debugging_problem_solving":30}
+[00:17:49] Sending response: {"syntax_fundamentals":71,"control_flow_logic":19,"data_structures":79,"oop_design":145,"algorithms_complexity":51,"debugging_problem_solving":30}
+[00:17:49] ===== END =====
+
+[00:18:19] ===== New Request =====
+[00:18:19] Processing request for user_id = 7
+[00:18:19] DEBUG: Total rows in user_matrix = 4
+[00:18:19] DEBUG: ROW: {"user_id":"3","syntax_fundamentals":"17","control_flow_logic":"24","data_structures":"65","oop_design":"80","algorithms_complexity":"99","debugging_problem_solving":"32"}
+[00:18:19] DEBUG: ROW: {"user_id":"6","syntax_fundamentals":"98","control_flow_logic":"25","data_structures":"16","oop_design":"96","algorithms_complexity":"24","debugging_problem_solving":"7"}
+[00:18:19] DEBUG: ROW: {"user_id":"7","syntax_fundamentals":"71","control_flow_logic":"19","data_structures":"79","oop_design":"145","algorithms_complexity":"51","debugging_problem_solving":"30"}
+[00:18:19] DEBUG: ROW: {"user_id":"8","syntax_fundamentals":"0","control_flow_logic":"0","data_structures":"0","oop_design":"0","algorithms_complexity":"0","debugging_problem_solving":"0"}
+[00:18:19] Fetched existing data for user_id=7: {"user_id":7,"syntax_fundamentals":71,"control_flow_logic":19,"data_structures":79,"oop_design":145,"algorithms_complexity":51,"debugging_problem_solving":30}
+[00:18:19] Sending response: {"syntax_fundamentals":71,"control_flow_logic":19,"data_structures":79,"oop_design":145,"algorithms_complexity":51,"debugging_problem_solving":30}
+[00:18:19] ===== END =====
+
+[00:18:49] ===== New Request =====
+[00:18:49] Processing request for user_id = 7
+[00:18:49] DEBUG: Total rows in user_matrix = 4
+[00:18:49] DEBUG: ROW: {"user_id":"3","syntax_fundamentals":"17","control_flow_logic":"24","data_structures":"65","oop_design":"80","algorithms_complexity":"99","debugging_problem_solving":"32"}
+[00:18:49] DEBUG: ROW: {"user_id":"6","syntax_fundamentals":"98","control_flow_logic":"25","data_structures":"16","oop_design":"96","algorithms_complexity":"24","debugging_problem_solving":"7"}
+[00:18:49] DEBUG: ROW: {"user_id":"7","syntax_fundamentals":"71","control_flow_logic":"19","data_structures":"79","oop_design":"145","algorithms_complexity":"51","debugging_problem_solving":"30"}
+[00:18:49] DEBUG: ROW: {"user_id":"8","syntax_fundamentals":"0","control_flow_logic":"0","data_structures":"0","oop_design":"0","algorithms_complexity":"0","debugging_problem_solving":"0"}
+[00:18:49] Fetched existing data for user_id=7: {"user_id":7,"syntax_fundamentals":71,"control_flow_logic":19,"data_structures":79,"oop_design":145,"algorithms_complexity":51,"debugging_problem_solving":30}
+[00:18:49] Sending response: {"syntax_fundamentals":71,"control_flow_logic":19,"data_structures":79,"oop_design":145,"algorithms_complexity":51,"debugging_problem_solving":30}
+[00:18:49] ===== END =====
+
+[00:19:19] ===== New Request =====
+[00:19:19] Processing request for user_id = 7
+[00:19:19] DEBUG: Total rows in user_matrix = 4
+[00:19:19] DEBUG: ROW: {"user_id":"3","syntax_fundamentals":"17","control_flow_logic":"24","data_structures":"65","oop_design":"80","algorithms_complexity":"99","debugging_problem_solving":"32"}
+[00:19:19] DEBUG: ROW: {"user_id":"6","syntax_fundamentals":"98","control_flow_logic":"25","data_structures":"16","oop_design":"96","algorithms_complexity":"24","debugging_problem_solving":"7"}
+[00:19:19] DEBUG: ROW: {"user_id":"7","syntax_fundamentals":"71","control_flow_logic":"19","data_structures":"79","oop_design":"145","algorithms_complexity":"51","debugging_problem_solving":"30"}
+[00:19:19] DEBUG: ROW: {"user_id":"8","syntax_fundamentals":"0","control_flow_logic":"0","data_structures":"0","oop_design":"0","algorithms_complexity":"0","debugging_problem_solving":"0"}
+[00:19:19] Fetched existing data for user_id=7: {"user_id":7,"syntax_fundamentals":71,"control_flow_logic":19,"data_structures":79,"oop_design":145,"algorithms_complexity":51,"debugging_problem_solving":30}
+[00:19:19] Sending response: {"syntax_fundamentals":71,"control_flow_logic":19,"data_structures":79,"oop_design":145,"algorithms_complexity":51,"debugging_problem_solving":30}
+[00:19:19] ===== END =====
+
+[00:19:49] ===== New Request =====
+[00:19:49] Processing request for user_id = 7
+[00:19:49] DEBUG: Total rows in user_matrix = 4
+[00:19:49] DEBUG: ROW: {"user_id":"3","syntax_fundamentals":"17","control_flow_logic":"24","data_structures":"65","oop_design":"80","algorithms_complexity":"99","debugging_problem_solving":"32"}
+[00:19:49] DEBUG: ROW: {"user_id":"6","syntax_fundamentals":"98","control_flow_logic":"25","data_structures":"16","oop_design":"96","algorithms_complexity":"24","debugging_problem_solving":"7"}
+[00:19:49] DEBUG: ROW: {"user_id":"7","syntax_fundamentals":"71","control_flow_logic":"19","data_structures":"79","oop_design":"145","algorithms_complexity":"51","debugging_problem_solving":"30"}
+[00:19:49] DEBUG: ROW: {"user_id":"8","syntax_fundamentals":"0","control_flow_logic":"0","data_structures":"0","oop_design":"0","algorithms_complexity":"0","debugging_problem_solving":"0"}
+[00:19:49] Fetched existing data for user_id=7: {"user_id":7,"syntax_fundamentals":71,"control_flow_logic":19,"data_structures":79,"oop_design":145,"algorithms_complexity":51,"debugging_problem_solving":30}
+[00:19:49] Sending response: {"syntax_fundamentals":71,"control_flow_logic":19,"data_structures":79,"oop_design":145,"algorithms_complexity":51,"debugging_problem_solving":30}
+[00:19:49] ===== END =====
+
+[00:20:19] ===== New Request =====
+[00:20:19] Processing request for user_id = 7
+[00:20:19] DEBUG: Total rows in user_matrix = 4
+[00:20:19] DEBUG: ROW: {"user_id":"3","syntax_fundamentals":"17","control_flow_logic":"24","data_structures":"65","oop_design":"80","algorithms_complexity":"99","debugging_problem_solving":"32"}
+[00:20:19] DEBUG: ROW: {"user_id":"6","syntax_fundamentals":"98","control_flow_logic":"25","data_structures":"16","oop_design":"96","algorithms_complexity":"24","debugging_problem_solving":"7"}
+[00:20:19] DEBUG: ROW: {"user_id":"7","syntax_fundamentals":"71","control_flow_logic":"19","data_structures":"79","oop_design":"145","algorithms_complexity":"51","debugging_problem_solving":"30"}
+[00:20:19] DEBUG: ROW: {"user_id":"8","syntax_fundamentals":"0","control_flow_logic":"0","data_structures":"0","oop_design":"0","algorithms_complexity":"0","debugging_problem_solving":"0"}
+[00:20:19] Fetched existing data for user_id=7: {"user_id":7,"syntax_fundamentals":71,"control_flow_logic":19,"data_structures":79,"oop_design":145,"algorithms_complexity":51,"debugging_problem_solving":30}
+[00:20:19] Sending response: {"syntax_fundamentals":71,"control_flow_logic":19,"data_structures":79,"oop_design":145,"algorithms_complexity":51,"debugging_problem_solving":30}
+[00:20:19] ===== END =====
+
+[06:16:10] ===== New Request =====
+[06:16:10] Processing request for user_id = 7
+[06:16:12] DEBUG: Total rows in user_matrix = 4
+[06:16:12] DEBUG: ROW: {"user_id":"3","syntax_fundamentals":"17","control_flow_logic":"24","data_structures":"65","oop_design":"80","algorithms_complexity":"99","debugging_problem_solving":"32"}
+[06:16:12] DEBUG: ROW: {"user_id":"6","syntax_fundamentals":"98","control_flow_logic":"25","data_structures":"16","oop_design":"96","algorithms_complexity":"24","debugging_problem_solving":"7"}
+[06:16:12] DEBUG: ROW: {"user_id":"7","syntax_fundamentals":"71","control_flow_logic":"19","data_structures":"79","oop_design":"145","algorithms_complexity":"51","debugging_problem_solving":"30"}
+[06:16:12] DEBUG: ROW: {"user_id":"8","syntax_fundamentals":"0","control_flow_logic":"0","data_structures":"0","oop_design":"0","algorithms_complexity":"0","debugging_problem_solving":"0"}
+[06:16:12] Fetched existing data for user_id=7: {"user_id":7,"syntax_fundamentals":71,"control_flow_logic":19,"data_structures":79,"oop_design":145,"algorithms_complexity":51,"debugging_problem_solving":30}
+[06:16:12] Sending response: {"syntax_fundamentals":71,"control_flow_logic":19,"data_structures":79,"oop_design":145,"algorithms_complexity":51,"debugging_problem_solving":30}
+[06:16:12] ===== END =====
+
+[06:16:32] ===== New Request =====
+[06:16:34] Processing request for user_id = 7
+[06:16:34] DEBUG: Total rows in user_matrix = 4
+[06:16:34] DEBUG: ROW: {"user_id":"3","syntax_fundamentals":"17","control_flow_logic":"24","data_structures":"65","oop_design":"80","algorithms_complexity":"99","debugging_problem_solving":"32"}
+[06:16:34] DEBUG: ROW: {"user_id":"6","syntax_fundamentals":"98","control_flow_logic":"25","data_structures":"16","oop_design":"96","algorithms_complexity":"24","debugging_problem_solving":"7"}
+[06:16:34] DEBUG: ROW: {"user_id":"7","syntax_fundamentals":"71","control_flow_logic":"19","data_structures":"79","oop_design":"145","algorithms_complexity":"51","debugging_problem_solving":"30"}
+[06:16:34] DEBUG: ROW: {"user_id":"8","syntax_fundamentals":"0","control_flow_logic":"0","data_structures":"0","oop_design":"0","algorithms_complexity":"0","debugging_problem_solving":"0"}
+[06:16:34] Fetched existing data for user_id=7: {"user_id":7,"syntax_fundamentals":71,"control_flow_logic":19,"data_structures":79,"oop_design":145,"algorithms_complexity":51,"debugging_problem_solving":30}
+[06:16:34] Sending response: {"syntax_fundamentals":71,"control_flow_logic":19,"data_structures":79,"oop_design":145,"algorithms_complexity":51,"debugging_problem_solving":30}
+[06:16:34] ===== END =====
+
+[06:17:33] ===== New Request =====
+[06:17:33] Processing request for user_id = 7
+[06:17:33] DEBUG: Total rows in user_matrix = 4
+[06:17:33] DEBUG: ROW: {"user_id":"3","syntax_fundamentals":"17","control_flow_logic":"24","data_structures":"65","oop_design":"80","algorithms_complexity":"99","debugging_problem_solving":"32"}
+[06:17:33] DEBUG: ROW: {"user_id":"6","syntax_fundamentals":"98","control_flow_logic":"25","data_structures":"16","oop_design":"96","algorithms_complexity":"24","debugging_problem_solving":"7"}
+[06:17:33] DEBUG: ROW: {"user_id":"7","syntax_fundamentals":"71","control_flow_logic":"19","data_structures":"79","oop_design":"145","algorithms_complexity":"51","debugging_problem_solving":"30"}
+[06:17:33] DEBUG: ROW: {"user_id":"8","syntax_fundamentals":"0","control_flow_logic":"0","data_structures":"0","oop_design":"0","algorithms_complexity":"0","debugging_problem_solving":"0"}
+[06:17:33] Fetched existing data for user_id=7: {"user_id":7,"syntax_fundamentals":71,"control_flow_logic":19,"data_structures":79,"oop_design":145,"algorithms_complexity":51,"debugging_problem_solving":30}
+[06:17:33] Sending response: {"syntax_fundamentals":71,"control_flow_logic":19,"data_structures":79,"oop_design":145,"algorithms_complexity":51,"debugging_problem_solving":30}
+[06:17:33] ===== END =====
+
+[06:18:17] ===== New Request =====
+[06:18:17] Processing request for user_id = 7
+[06:18:17] DEBUG: Total rows in user_matrix = 4
+[06:18:17] DEBUG: ROW: {"user_id":"3","syntax_fundamentals":"17","control_flow_logic":"24","data_structures":"65","oop_design":"80","algorithms_complexity":"99","debugging_problem_solving":"32"}
+[06:18:17] DEBUG: ROW: {"user_id":"6","syntax_fundamentals":"98","control_flow_logic":"25","data_structures":"16","oop_design":"96","algorithms_complexity":"24","debugging_problem_solving":"7"}
+[06:18:17] DEBUG: ROW: {"user_id":"7","syntax_fundamentals":"71","control_flow_logic":"19","data_structures":"79","oop_design":"145","algorithms_complexity":"51","debugging_problem_solving":"30"}
+[06:18:17] DEBUG: ROW: {"user_id":"8","syntax_fundamentals":"0","control_flow_logic":"0","data_structures":"0","oop_design":"0","algorithms_complexity":"0","debugging_problem_solving":"0"}
+[06:18:17] Fetched existing data for user_id=7: {"user_id":7,"syntax_fundamentals":71,"control_flow_logic":19,"data_structures":79,"oop_design":145,"algorithms_complexity":51,"debugging_problem_solving":30}
+[06:18:17] Sending response: {"syntax_fundamentals":71,"control_flow_logic":19,"data_structures":79,"oop_design":145,"algorithms_complexity":51,"debugging_problem_solving":30}
+[06:18:17] ===== END =====
+
+[06:18:31] ===== New Request =====
+[06:18:31] Processing request for user_id = 7
+[06:18:31] DEBUG: Total rows in user_matrix = 4
+[06:18:31] DEBUG: ROW: {"user_id":"3","syntax_fundamentals":"17","control_flow_logic":"24","data_structures":"65","oop_design":"80","algorithms_complexity":"99","debugging_problem_solving":"32"}
+[06:18:31] DEBUG: ROW: {"user_id":"6","syntax_fundamentals":"98","control_flow_logic":"25","data_structures":"16","oop_design":"96","algorithms_complexity":"24","debugging_problem_solving":"7"}
+[06:18:31] DEBUG: ROW: {"user_id":"7","syntax_fundamentals":"71","control_flow_logic":"19","data_structures":"79","oop_design":"145","algorithms_complexity":"51","debugging_problem_solving":"30"}
+[06:18:31] DEBUG: ROW: {"user_id":"8","syntax_fundamentals":"0","control_flow_logic":"0","data_structures":"0","oop_design":"0","algorithms_complexity":"0","debugging_problem_solving":"0"}
+[06:18:31] Fetched existing data for user_id=7: {"user_id":7,"syntax_fundamentals":71,"control_flow_logic":19,"data_structures":79,"oop_design":145,"algorithms_complexity":51,"debugging_problem_solving":30}
+[06:18:31] Sending response: {"syntax_fundamentals":71,"control_flow_logic":19,"data_structures":79,"oop_design":145,"algorithms_complexity":51,"debugging_problem_solving":30}
+[06:18:31] ===== END =====
+
+[06:19:01] ===== New Request =====
+[06:19:01] Processing request for user_id = 7
+[06:19:01] DEBUG: Total rows in user_matrix = 4
+[06:19:01] DEBUG: ROW: {"user_id":"3","syntax_fundamentals":"17","control_flow_logic":"24","data_structures":"65","oop_design":"80","algorithms_complexity":"99","debugging_problem_solving":"32"}
+[06:19:01] DEBUG: ROW: {"user_id":"6","syntax_fundamentals":"98","control_flow_logic":"25","data_structures":"16","oop_design":"96","algorithms_complexity":"24","debugging_problem_solving":"7"}
+[06:19:01] DEBUG: ROW: {"user_id":"7","syntax_fundamentals":"71","control_flow_logic":"19","data_structures":"79","oop_design":"145","algorithms_complexity":"51","debugging_problem_solving":"30"}
+[06:19:01] DEBUG: ROW: {"user_id":"8","syntax_fundamentals":"0","control_flow_logic":"0","data_structures":"0","oop_design":"0","algorithms_complexity":"0","debugging_problem_solving":"0"}
+[06:19:01] Fetched existing data for user_id=7: {"user_id":7,"syntax_fundamentals":71,"control_flow_logic":19,"data_structures":79,"oop_design":145,"algorithms_complexity":51,"debugging_problem_solving":30}
+[06:19:01] Sending response: {"syntax_fundamentals":71,"control_flow_logic":19,"data_structures":79,"oop_design":145,"algorithms_complexity":51,"debugging_problem_solving":30}
+[06:19:01] ===== END =====
+
+[06:19:31] ===== New Request =====
+[06:19:31] Processing request for user_id = 7
+[06:19:31] DEBUG: Total rows in user_matrix = 4
+[06:19:31] DEBUG: ROW: {"user_id":"3","syntax_fundamentals":"17","control_flow_logic":"24","data_structures":"65","oop_design":"80","algorithms_complexity":"99","debugging_problem_solving":"32"}
+[06:19:31] DEBUG: ROW: {"user_id":"6","syntax_fundamentals":"98","control_flow_logic":"25","data_structures":"16","oop_design":"96","algorithms_complexity":"24","debugging_problem_solving":"7"}
+[06:19:31] DEBUG: ROW: {"user_id":"7","syntax_fundamentals":"71","control_flow_logic":"19","data_structures":"79","oop_design":"145","algorithms_complexity":"51","debugging_problem_solving":"30"}
+[06:19:31] DEBUG: ROW: {"user_id":"8","syntax_fundamentals":"0","control_flow_logic":"0","data_structures":"0","oop_design":"0","algorithms_complexity":"0","debugging_problem_solving":"0"}
+[06:19:31] Fetched existing data for user_id=7: {"user_id":7,"syntax_fundamentals":71,"control_flow_logic":19,"data_structures":79,"oop_design":145,"algorithms_complexity":51,"debugging_problem_solving":30}
+[06:19:31] Sending response: {"syntax_fundamentals":71,"control_flow_logic":19,"data_structures":79,"oop_design":145,"algorithms_complexity":51,"debugging_problem_solving":30}
+[06:19:31] ===== END =====
+
+[06:20:01] ===== New Request =====
+[06:20:01] Processing request for user_id = 7
+[06:20:01] DEBUG: Total rows in user_matrix = 4
+[06:20:01] DEBUG: ROW: {"user_id":"3","syntax_fundamentals":"17","control_flow_logic":"24","data_structures":"65","oop_design":"80","algorithms_complexity":"99","debugging_problem_solving":"32"}
+[06:20:01] DEBUG: ROW: {"user_id":"6","syntax_fundamentals":"98","control_flow_logic":"25","data_structures":"16","oop_design":"96","algorithms_complexity":"24","debugging_problem_solving":"7"}
+[06:20:01] DEBUG: ROW: {"user_id":"7","syntax_fundamentals":"71","control_flow_logic":"19","data_structures":"79","oop_design":"145","algorithms_complexity":"51","debugging_problem_solving":"30"}
+[06:20:01] DEBUG: ROW: {"user_id":"8","syntax_fundamentals":"0","control_flow_logic":"0","data_structures":"0","oop_design":"0","algorithms_complexity":"0","debugging_problem_solving":"0"}
+[06:20:01] Fetched existing data for user_id=7: {"user_id":7,"syntax_fundamentals":71,"control_flow_logic":19,"data_structures":79,"oop_design":145,"algorithms_complexity":51,"debugging_problem_solving":30}
+[06:20:01] Sending response: {"syntax_fundamentals":71,"control_flow_logic":19,"data_structures":79,"oop_design":145,"algorithms_complexity":51,"debugging_problem_solving":30}
+[06:20:01] ===== END =====
+
+[06:20:31] ===== New Request =====
+[06:20:31] Processing request for user_id = 7
+[06:20:31] DEBUG: Total rows in user_matrix = 4
+[06:20:31] DEBUG: ROW: {"user_id":"3","syntax_fundamentals":"17","control_flow_logic":"24","data_structures":"65","oop_design":"80","algorithms_complexity":"99","debugging_problem_solving":"32"}
+[06:20:31] DEBUG: ROW: {"user_id":"6","syntax_fundamentals":"98","control_flow_logic":"25","data_structures":"16","oop_design":"96","algorithms_complexity":"24","debugging_problem_solving":"7"}
+[06:20:31] DEBUG: ROW: {"user_id":"7","syntax_fundamentals":"71","control_flow_logic":"19","data_structures":"79","oop_design":"145","algorithms_complexity":"51","debugging_problem_solving":"30"}
+[06:20:31] DEBUG: ROW: {"user_id":"8","syntax_fundamentals":"0","control_flow_logic":"0","data_structures":"0","oop_design":"0","algorithms_complexity":"0","debugging_problem_solving":"0"}
+[06:20:31] Fetched existing data for user_id=7: {"user_id":7,"syntax_fundamentals":71,"control_flow_logic":19,"data_structures":79,"oop_design":145,"algorithms_complexity":51,"debugging_problem_solving":30}
+[06:20:31] Sending response: {"syntax_fundamentals":71,"control_flow_logic":19,"data_structures":79,"oop_design":145,"algorithms_complexity":51,"debugging_problem_solving":30}
+[06:20:31] ===== END =====
+
+[06:21:01] ===== New Request =====
+[06:21:01] Processing request for user_id = 7
+[06:21:01] DEBUG: Total rows in user_matrix = 4
+[06:21:01] DEBUG: ROW: {"user_id":"3","syntax_fundamentals":"17","control_flow_logic":"24","data_structures":"65","oop_design":"80","algorithms_complexity":"99","debugging_problem_solving":"32"}
+[06:21:01] DEBUG: ROW: {"user_id":"6","syntax_fundamentals":"98","control_flow_logic":"25","data_structures":"16","oop_design":"96","algorithms_complexity":"24","debugging_problem_solving":"7"}
+[06:21:01] DEBUG: ROW: {"user_id":"7","syntax_fundamentals":"71","control_flow_logic":"19","data_structures":"79","oop_design":"145","algorithms_complexity":"51","debugging_problem_solving":"30"}
+[06:21:01] DEBUG: ROW: {"user_id":"8","syntax_fundamentals":"0","control_flow_logic":"0","data_structures":"0","oop_design":"0","algorithms_complexity":"0","debugging_problem_solving":"0"}
+[06:21:01] Fetched existing data for user_id=7: {"user_id":7,"syntax_fundamentals":71,"control_flow_logic":19,"data_structures":79,"oop_design":145,"algorithms_complexity":51,"debugging_problem_solving":30}
+[06:21:01] Sending response: {"syntax_fundamentals":71,"control_flow_logic":19,"data_structures":79,"oop_design":145,"algorithms_complexity":51,"debugging_problem_solving":30}
+[06:21:01] ===== END =====
+
+[06:21:37] ===== New Request =====
+[06:21:37] Processing request for user_id = 7
+[06:21:37] DEBUG: Total rows in user_matrix = 4
+[06:21:37] DEBUG: ROW: {"user_id":"3","syntax_fundamentals":"17","control_flow_logic":"24","data_structures":"65","oop_design":"80","algorithms_complexity":"99","debugging_problem_solving":"32"}
+[06:21:37] DEBUG: ROW: {"user_id":"6","syntax_fundamentals":"98","control_flow_logic":"25","data_structures":"16","oop_design":"96","algorithms_complexity":"24","debugging_problem_solving":"7"}
+[06:21:37] DEBUG: ROW: {"user_id":"7","syntax_fundamentals":"71","control_flow_logic":"19","data_structures":"79","oop_design":"145","algorithms_complexity":"51","debugging_problem_solving":"30"}
+[06:21:37] DEBUG: ROW: {"user_id":"8","syntax_fundamentals":"0","control_flow_logic":"0","data_structures":"0","oop_design":"0","algorithms_complexity":"0","debugging_problem_solving":"0"}
+[06:21:37] Fetched existing data for user_id=7: {"user_id":7,"syntax_fundamentals":71,"control_flow_logic":19,"data_structures":79,"oop_design":145,"algorithms_complexity":51,"debugging_problem_solving":30}
+[06:21:37] Sending response: {"syntax_fundamentals":71,"control_flow_logic":19,"data_structures":79,"oop_design":145,"algorithms_complexity":51,"debugging_problem_solving":30}
+[06:21:37] ===== END =====
+
+[06:23:24] ===== New Request =====
+[06:23:24] Processing request for user_id = 7
+[06:23:24] DEBUG: Total rows in user_matrix = 4
+[06:23:24] DEBUG: ROW: {"user_id":"3","syntax_fundamentals":"17","control_flow_logic":"24","data_structures":"65","oop_design":"80","algorithms_complexity":"99","debugging_problem_solving":"32"}
+[06:23:24] DEBUG: ROW: {"user_id":"6","syntax_fundamentals":"98","control_flow_logic":"25","data_structures":"16","oop_design":"96","algorithms_complexity":"24","debugging_problem_solving":"7"}
+[06:23:24] DEBUG: ROW: {"user_id":"7","syntax_fundamentals":"71","control_flow_logic":"19","data_structures":"79","oop_design":"145","algorithms_complexity":"51","debugging_problem_solving":"30"}
+[06:23:24] DEBUG: ROW: {"user_id":"8","syntax_fundamentals":"0","control_flow_logic":"0","data_structures":"0","oop_design":"0","algorithms_complexity":"0","debugging_problem_solving":"0"}
+[06:23:24] Fetched existing data for user_id=7: {"user_id":7,"syntax_fundamentals":71,"control_flow_logic":19,"data_structures":79,"oop_design":145,"algorithms_complexity":51,"debugging_problem_solving":30}
+[06:23:24] Sending response: {"syntax_fundamentals":71,"control_flow_logic":19,"data_structures":79,"oop_design":145,"algorithms_complexity":51,"debugging_problem_solving":30}
+[06:23:24] ===== END =====
+
+[06:23:54] ===== New Request =====
+[06:23:54] Processing request for user_id = 7
+[06:23:54] DEBUG: Total rows in user_matrix = 4
+[06:23:54] DEBUG: ROW: {"user_id":"3","syntax_fundamentals":"17","control_flow_logic":"24","data_structures":"65","oop_design":"80","algorithms_complexity":"99","debugging_problem_solving":"32"}
+[06:23:54] DEBUG: ROW: {"user_id":"6","syntax_fundamentals":"98","control_flow_logic":"25","data_structures":"16","oop_design":"96","algorithms_complexity":"24","debugging_problem_solving":"7"}
+[06:23:54] DEBUG: ROW: {"user_id":"7","syntax_fundamentals":"71","control_flow_logic":"19","data_structures":"79","oop_design":"145","algorithms_complexity":"51","debugging_problem_solving":"30"}
+[06:23:54] DEBUG: ROW: {"user_id":"8","syntax_fundamentals":"0","control_flow_logic":"0","data_structures":"0","oop_design":"0","algorithms_complexity":"0","debugging_problem_solving":"0"}
+[06:23:54] Fetched existing data for user_id=7: {"user_id":7,"syntax_fundamentals":71,"control_flow_logic":19,"data_structures":79,"oop_design":145,"algorithms_complexity":51,"debugging_problem_solving":30}
+[06:23:54] Sending response: {"syntax_fundamentals":71,"control_flow_logic":19,"data_structures":79,"oop_design":145,"algorithms_complexity":51,"debugging_problem_solving":30}
+[06:23:54] ===== END =====
+
+[06:24:22] ===== New Request =====
+[06:24:22] Processing request for user_id = 7
+[06:24:22] DEBUG: Total rows in user_matrix = 4
+[06:24:22] DEBUG: ROW: {"user_id":"3","syntax_fundamentals":"17","control_flow_logic":"24","data_structures":"65","oop_design":"80","algorithms_complexity":"99","debugging_problem_solving":"32"}
+[06:24:22] DEBUG: ROW: {"user_id":"6","syntax_fundamentals":"98","control_flow_logic":"25","data_structures":"16","oop_design":"96","algorithms_complexity":"24","debugging_problem_solving":"7"}
+[06:24:22] DEBUG: ROW: {"user_id":"7","syntax_fundamentals":"71","control_flow_logic":"19","data_structures":"79","oop_design":"145","algorithms_complexity":"51","debugging_problem_solving":"30"}
+[06:24:22] DEBUG: ROW: {"user_id":"8","syntax_fundamentals":"0","control_flow_logic":"0","data_structures":"0","oop_design":"0","algorithms_complexity":"0","debugging_problem_solving":"0"}
+[06:24:22] Fetched existing data for user_id=7: {"user_id":7,"syntax_fundamentals":71,"control_flow_logic":19,"data_structures":79,"oop_design":145,"algorithms_complexity":51,"debugging_problem_solving":30}
+[06:24:22] Sending response: {"syntax_fundamentals":71,"control_flow_logic":19,"data_structures":79,"oop_design":145,"algorithms_complexity":51,"debugging_problem_solving":30}
+[06:24:22] ===== END =====
+
+[06:24:25] ===== New Request =====
+[06:24:25] Processing request for user_id = 7
+[06:24:25] DEBUG: Total rows in user_matrix = 4
+[06:24:25] DEBUG: ROW: {"user_id":"3","syntax_fundamentals":"17","control_flow_logic":"24","data_structures":"65","oop_design":"80","algorithms_complexity":"99","debugging_problem_solving":"32"}
+[06:24:25] DEBUG: ROW: {"user_id":"6","syntax_fundamentals":"98","control_flow_logic":"25","data_structures":"16","oop_design":"96","algorithms_complexity":"24","debugging_problem_solving":"7"}
+[06:24:25] DEBUG: ROW: {"user_id":"7","syntax_fundamentals":"71","control_flow_logic":"19","data_structures":"79","oop_design":"145","algorithms_complexity":"51","debugging_problem_solving":"30"}
+[06:24:25] DEBUG: ROW: {"user_id":"8","syntax_fundamentals":"0","control_flow_logic":"0","data_structures":"0","oop_design":"0","algorithms_complexity":"0","debugging_problem_solving":"0"}
+[06:24:25] Fetched existing data for user_id=7: {"user_id":7,"syntax_fundamentals":71,"control_flow_logic":19,"data_structures":79,"oop_design":145,"algorithms_complexity":51,"debugging_problem_solving":30}
+[06:24:25] Sending response: {"syntax_fundamentals":71,"control_flow_logic":19,"data_structures":79,"oop_design":145,"algorithms_complexity":51,"debugging_problem_solving":30}
+[06:24:25] ===== END =====
+
+[06:25:11] ===== New Request =====
+[06:25:11] Processing request for user_id = 7
+[06:25:11] DEBUG: Total rows in user_matrix = 4
+[06:25:11] DEBUG: ROW: {"user_id":"3","syntax_fundamentals":"17","control_flow_logic":"24","data_structures":"65","oop_design":"80","algorithms_complexity":"99","debugging_problem_solving":"32"}
+[06:25:11] DEBUG: ROW: {"user_id":"6","syntax_fundamentals":"98","control_flow_logic":"25","data_structures":"16","oop_design":"96","algorithms_complexity":"24","debugging_problem_solving":"7"}
+[06:25:11] DEBUG: ROW: {"user_id":"7","syntax_fundamentals":"71","control_flow_logic":"19","data_structures":"79","oop_design":"145","algorithms_complexity":"51","debugging_problem_solving":"30"}
+[06:25:11] DEBUG: ROW: {"user_id":"8","syntax_fundamentals":"0","control_flow_logic":"0","data_structures":"0","oop_design":"0","algorithms_complexity":"0","debugging_problem_solving":"0"}
+[06:25:11] Fetched existing data for user_id=7: {"user_id":7,"syntax_fundamentals":71,"control_flow_logic":19,"data_structures":79,"oop_design":145,"algorithms_complexity":51,"debugging_problem_solving":30}
+[06:25:11] Sending response: {"syntax_fundamentals":71,"control_flow_logic":19,"data_structures":79,"oop_design":145,"algorithms_complexity":51,"debugging_problem_solving":30}
+[06:25:11] ===== END =====
+
+[06:25:22] ===== New Request =====
+[06:25:22] Processing request for user_id = 7
+[06:25:22] DEBUG: Total rows in user_matrix = 4
+[06:25:22] DEBUG: ROW: {"user_id":"3","syntax_fundamentals":"17","control_flow_logic":"24","data_structures":"65","oop_design":"80","algorithms_complexity":"99","debugging_problem_solving":"32"}
+[06:25:22] DEBUG: ROW: {"user_id":"6","syntax_fundamentals":"98","control_flow_logic":"25","data_structures":"16","oop_design":"96","algorithms_complexity":"24","debugging_problem_solving":"7"}
+[06:25:22] DEBUG: ROW: {"user_id":"7","syntax_fundamentals":"71","control_flow_logic":"19","data_structures":"79","oop_design":"145","algorithms_complexity":"51","debugging_problem_solving":"30"}
+[06:25:22] DEBUG: ROW: {"user_id":"8","syntax_fundamentals":"0","control_flow_logic":"0","data_structures":"0","oop_design":"0","algorithms_complexity":"0","debugging_problem_solving":"0"}
+[06:25:22] Fetched existing data for user_id=7: {"user_id":7,"syntax_fundamentals":71,"control_flow_logic":19,"data_structures":79,"oop_design":145,"algorithms_complexity":51,"debugging_problem_solving":30}
+[06:25:22] Sending response: {"syntax_fundamentals":71,"control_flow_logic":19,"data_structures":79,"oop_design":145,"algorithms_complexity":51,"debugging_problem_solving":30}
+[06:25:22] ===== END =====
+
+[06:25:29] ===== New Request =====
+[06:25:29] Processing request for user_id = 7
+[06:25:29] DEBUG: Total rows in user_matrix = 4
+[06:25:29] DEBUG: ROW: {"user_id":"3","syntax_fundamentals":"17","control_flow_logic":"24","data_structures":"65","oop_design":"80","algorithms_complexity":"99","debugging_problem_solving":"32"}
+[06:25:29] DEBUG: ROW: {"user_id":"6","syntax_fundamentals":"98","control_flow_logic":"25","data_structures":"16","oop_design":"96","algorithms_complexity":"24","debugging_problem_solving":"7"}
+[06:25:29] DEBUG: ROW: {"user_id":"7","syntax_fundamentals":"71","control_flow_logic":"19","data_structures":"79","oop_design":"145","algorithms_complexity":"51","debugging_problem_solving":"30"}
+[06:25:29] DEBUG: ROW: {"user_id":"8","syntax_fundamentals":"0","control_flow_logic":"0","data_structures":"0","oop_design":"0","algorithms_complexity":"0","debugging_problem_solving":"0"}
+[06:25:29] Fetched existing data for user_id=7: {"user_id":7,"syntax_fundamentals":71,"control_flow_logic":19,"data_structures":79,"oop_design":145,"algorithms_complexity":51,"debugging_problem_solving":30}
+[06:25:29] Sending response: {"syntax_fundamentals":71,"control_flow_logic":19,"data_structures":79,"oop_design":145,"algorithms_complexity":51,"debugging_problem_solving":30}
+[06:25:29] ===== END =====
+
+[06:25:33] ===== New Request =====
+[06:25:33] Processing request for user_id = 7
+[06:25:33] DEBUG: Total rows in user_matrix = 4
+[06:25:33] DEBUG: ROW: {"user_id":"3","syntax_fundamentals":"17","control_flow_logic":"24","data_structures":"65","oop_design":"80","algorithms_complexity":"99","debugging_problem_solving":"32"}
+[06:25:33] DEBUG: ROW: {"user_id":"6","syntax_fundamentals":"98","control_flow_logic":"25","data_structures":"16","oop_design":"96","algorithms_complexity":"24","debugging_problem_solving":"7"}
+[06:25:33] DEBUG: ROW: {"user_id":"7","syntax_fundamentals":"71","control_flow_logic":"19","data_structures":"79","oop_design":"145","algorithms_complexity":"51","debugging_problem_solving":"30"}
+[06:25:33] DEBUG: ROW: {"user_id":"8","syntax_fundamentals":"0","control_flow_logic":"0","data_structures":"0","oop_design":"0","algorithms_complexity":"0","debugging_problem_solving":"0"}
+[06:25:33] Fetched existing data for user_id=7: {"user_id":7,"syntax_fundamentals":71,"control_flow_logic":19,"data_structures":79,"oop_design":145,"algorithms_complexity":51,"debugging_problem_solving":30}
+[06:25:33] Sending response: {"syntax_fundamentals":71,"control_flow_logic":19,"data_structures":79,"oop_design":145,"algorithms_complexity":51,"debugging_problem_solving":30}
+[06:25:33] ===== END =====
+
+[06:26:03] ===== New Request =====
+[06:26:03] Processing request for user_id = 7
+[06:26:03] DEBUG: Total rows in user_matrix = 4
+[06:26:03] DEBUG: ROW: {"user_id":"3","syntax_fundamentals":"17","control_flow_logic":"24","data_structures":"65","oop_design":"80","algorithms_complexity":"99","debugging_problem_solving":"32"}
+[06:26:03] DEBUG: ROW: {"user_id":"6","syntax_fundamentals":"98","control_flow_logic":"25","data_structures":"16","oop_design":"96","algorithms_complexity":"24","debugging_problem_solving":"7"}
+[06:26:03] DEBUG: ROW: {"user_id":"7","syntax_fundamentals":"71","control_flow_logic":"19","data_structures":"79","oop_design":"145","algorithms_complexity":"51","debugging_problem_solving":"30"}
+[06:26:03] DEBUG: ROW: {"user_id":"8","syntax_fundamentals":"0","control_flow_logic":"0","data_structures":"0","oop_design":"0","algorithms_complexity":"0","debugging_problem_solving":"0"}
+[06:26:03] Fetched existing data for user_id=7: {"user_id":7,"syntax_fundamentals":71,"control_flow_logic":19,"data_structures":79,"oop_design":145,"algorithms_complexity":51,"debugging_problem_solving":30}
+[06:26:03] Sending response: {"syntax_fundamentals":71,"control_flow_logic":19,"data_structures":79,"oop_design":145,"algorithms_complexity":51,"debugging_problem_solving":30}
+[06:26:03] ===== END =====
+
+[06:26:33] ===== New Request =====
+[06:26:33] Processing request for user_id = 7
+[06:26:33] DEBUG: Total rows in user_matrix = 4
+[06:26:33] DEBUG: ROW: {"user_id":"3","syntax_fundamentals":"17","control_flow_logic":"24","data_structures":"65","oop_design":"80","algorithms_complexity":"99","debugging_problem_solving":"32"}
+[06:26:33] DEBUG: ROW: {"user_id":"6","syntax_fundamentals":"98","control_flow_logic":"25","data_structures":"16","oop_design":"96","algorithms_complexity":"24","debugging_problem_solving":"7"}
+[06:26:33] DEBUG: ROW: {"user_id":"7","syntax_fundamentals":"71","control_flow_logic":"19","data_structures":"79","oop_design":"145","algorithms_complexity":"51","debugging_problem_solving":"30"}
+[06:26:33] DEBUG: ROW: {"user_id":"8","syntax_fundamentals":"0","control_flow_logic":"0","data_structures":"0","oop_design":"0","algorithms_complexity":"0","debugging_problem_solving":"0"}
+[06:26:33] Fetched existing data for user_id=7: {"user_id":7,"syntax_fundamentals":71,"control_flow_logic":19,"data_structures":79,"oop_design":145,"algorithms_complexity":51,"debugging_problem_solving":30}
+[06:26:33] Sending response: {"syntax_fundamentals":71,"control_flow_logic":19,"data_structures":79,"oop_design":145,"algorithms_complexity":51,"debugging_problem_solving":30}
+[06:26:33] ===== END =====
+
+[06:27:03] ===== New Request =====
+[06:27:03] Processing request for user_id = 7
+[06:27:03] DEBUG: Total rows in user_matrix = 4
+[06:27:03] DEBUG: ROW: {"user_id":"3","syntax_fundamentals":"17","control_flow_logic":"24","data_structures":"65","oop_design":"80","algorithms_complexity":"99","debugging_problem_solving":"32"}
+[06:27:03] DEBUG: ROW: {"user_id":"6","syntax_fundamentals":"98","control_flow_logic":"25","data_structures":"16","oop_design":"96","algorithms_complexity":"24","debugging_problem_solving":"7"}
+[06:27:03] DEBUG: ROW: {"user_id":"7","syntax_fundamentals":"71","control_flow_logic":"19","data_structures":"79","oop_design":"145","algorithms_complexity":"51","debugging_problem_solving":"30"}
+[06:27:03] DEBUG: ROW: {"user_id":"8","syntax_fundamentals":"0","control_flow_logic":"0","data_structures":"0","oop_design":"0","algorithms_complexity":"0","debugging_problem_solving":"0"}
+[06:27:03] Fetched existing data for user_id=7: {"user_id":7,"syntax_fundamentals":71,"control_flow_logic":19,"data_structures":79,"oop_design":145,"algorithms_complexity":51,"debugging_problem_solving":30}
+[06:27:03] Sending response: {"syntax_fundamentals":71,"control_flow_logic":19,"data_structures":79,"oop_design":145,"algorithms_complexity":51,"debugging_problem_solving":30}
+[06:27:03] ===== END =====
+
+[06:27:33] ===== New Request =====
+[06:27:33] Processing request for user_id = 7
+[06:27:33] DEBUG: Total rows in user_matrix = 4
+[06:27:33] DEBUG: ROW: {"user_id":"3","syntax_fundamentals":"17","control_flow_logic":"24","data_structures":"65","oop_design":"80","algorithms_complexity":"99","debugging_problem_solving":"32"}
+[06:27:33] DEBUG: ROW: {"user_id":"6","syntax_fundamentals":"98","control_flow_logic":"25","data_structures":"16","oop_design":"96","algorithms_complexity":"24","debugging_problem_solving":"7"}
+[06:27:33] DEBUG: ROW: {"user_id":"7","syntax_fundamentals":"71","control_flow_logic":"19","data_structures":"79","oop_design":"145","algorithms_complexity":"51","debugging_problem_solving":"30"}
+[06:27:33] DEBUG: ROW: {"user_id":"8","syntax_fundamentals":"0","control_flow_logic":"0","data_structures":"0","oop_design":"0","algorithms_complexity":"0","debugging_problem_solving":"0"}
+[06:27:33] Fetched existing data for user_id=7: {"user_id":7,"syntax_fundamentals":71,"control_flow_logic":19,"data_structures":79,"oop_design":145,"algorithms_complexity":51,"debugging_problem_solving":30}
+[06:27:33] Sending response: {"syntax_fundamentals":71,"control_flow_logic":19,"data_structures":79,"oop_design":145,"algorithms_complexity":51,"debugging_problem_solving":30}
+[06:27:33] ===== END =====
+
+[06:28:03] ===== New Request =====
+[06:28:03] Processing request for user_id = 7
+[06:28:03] DEBUG: Total rows in user_matrix = 4
+[06:28:03] DEBUG: ROW: {"user_id":"3","syntax_fundamentals":"17","control_flow_logic":"24","data_structures":"65","oop_design":"80","algorithms_complexity":"99","debugging_problem_solving":"32"}
+[06:28:03] DEBUG: ROW: {"user_id":"6","syntax_fundamentals":"98","control_flow_logic":"25","data_structures":"16","oop_design":"96","algorithms_complexity":"24","debugging_problem_solving":"7"}
+[06:28:03] DEBUG: ROW: {"user_id":"7","syntax_fundamentals":"71","control_flow_logic":"19","data_structures":"79","oop_design":"145","algorithms_complexity":"51","debugging_problem_solving":"30"}
+[06:28:03] DEBUG: ROW: {"user_id":"8","syntax_fundamentals":"0","control_flow_logic":"0","data_structures":"0","oop_design":"0","algorithms_complexity":"0","debugging_problem_solving":"0"}
+[06:28:03] Fetched existing data for user_id=7: {"user_id":7,"syntax_fundamentals":71,"control_flow_logic":19,"data_structures":79,"oop_design":145,"algorithms_complexity":51,"debugging_problem_solving":30}
+[06:28:03] Sending response: {"syntax_fundamentals":71,"control_flow_logic":19,"data_structures":79,"oop_design":145,"algorithms_complexity":51,"debugging_problem_solving":30}
+[06:28:03] ===== END =====
+
+[06:28:33] ===== New Request =====
+[06:28:33] Processing request for user_id = 7
+[06:28:33] DEBUG: Total rows in user_matrix = 4
+[06:28:33] DEBUG: ROW: {"user_id":"3","syntax_fundamentals":"17","control_flow_logic":"24","data_structures":"65","oop_design":"80","algorithms_complexity":"99","debugging_problem_solving":"32"}
+[06:28:33] DEBUG: ROW: {"user_id":"6","syntax_fundamentals":"98","control_flow_logic":"25","data_structures":"16","oop_design":"96","algorithms_complexity":"24","debugging_problem_solving":"7"}
+[06:28:33] DEBUG: ROW: {"user_id":"7","syntax_fundamentals":"71","control_flow_logic":"19","data_structures":"79","oop_design":"145","algorithms_complexity":"51","debugging_problem_solving":"30"}
+[06:28:33] DEBUG: ROW: {"user_id":"8","syntax_fundamentals":"0","control_flow_logic":"0","data_structures":"0","oop_design":"0","algorithms_complexity":"0","debugging_problem_solving":"0"}
+[06:28:33] Fetched existing data for user_id=7: {"user_id":7,"syntax_fundamentals":71,"control_flow_logic":19,"data_structures":79,"oop_design":145,"algorithms_complexity":51,"debugging_problem_solving":30}
+[06:28:33] Sending response: {"syntax_fundamentals":71,"control_flow_logic":19,"data_structures":79,"oop_design":145,"algorithms_complexity":51,"debugging_problem_solving":30}
+[06:28:33] ===== END =====
+
+[06:29:03] ===== New Request =====
+[06:29:03] Processing request for user_id = 7
+[06:29:03] DEBUG: Total rows in user_matrix = 4
+[06:29:03] DEBUG: ROW: {"user_id":"3","syntax_fundamentals":"17","control_flow_logic":"24","data_structures":"65","oop_design":"80","algorithms_complexity":"99","debugging_problem_solving":"32"}
+[06:29:03] DEBUG: ROW: {"user_id":"6","syntax_fundamentals":"98","control_flow_logic":"25","data_structures":"16","oop_design":"96","algorithms_complexity":"24","debugging_problem_solving":"7"}
+[06:29:03] DEBUG: ROW: {"user_id":"7","syntax_fundamentals":"71","control_flow_logic":"19","data_structures":"79","oop_design":"145","algorithms_complexity":"51","debugging_problem_solving":"30"}
+[06:29:03] DEBUG: ROW: {"user_id":"8","syntax_fundamentals":"0","control_flow_logic":"0","data_structures":"0","oop_design":"0","algorithms_complexity":"0","debugging_problem_solving":"0"}
+[06:29:03] Fetched existing data for user_id=7: {"user_id":7,"syntax_fundamentals":71,"control_flow_logic":19,"data_structures":79,"oop_design":145,"algorithms_complexity":51,"debugging_problem_solving":30}
+[06:29:03] Sending response: {"syntax_fundamentals":71,"control_flow_logic":19,"data_structures":79,"oop_design":145,"algorithms_complexity":51,"debugging_problem_solving":30}
+[06:29:03] ===== END =====
+
+[06:29:27] ===== New Request =====
+[06:29:27] Processing request for user_id = 7
+[06:29:27] DEBUG: Total rows in user_matrix = 4
+[06:29:27] DEBUG: ROW: {"user_id":"3","syntax_fundamentals":"17","control_flow_logic":"24","data_structures":"65","oop_design":"80","algorithms_complexity":"99","debugging_problem_solving":"32"}
+[06:29:27] DEBUG: ROW: {"user_id":"6","syntax_fundamentals":"98","control_flow_logic":"25","data_structures":"16","oop_design":"96","algorithms_complexity":"24","debugging_problem_solving":"7"}
+[06:29:27] DEBUG: ROW: {"user_id":"7","syntax_fundamentals":"71","control_flow_logic":"19","data_structures":"79","oop_design":"145","algorithms_complexity":"51","debugging_problem_solving":"30"}
+[06:29:27] DEBUG: ROW: {"user_id":"8","syntax_fundamentals":"0","control_flow_logic":"0","data_structures":"0","oop_design":"0","algorithms_complexity":"0","debugging_problem_solving":"0"}
+[06:29:27] Fetched existing data for user_id=7: {"user_id":7,"syntax_fundamentals":71,"control_flow_logic":19,"data_structures":79,"oop_design":145,"algorithms_complexity":51,"debugging_problem_solving":30}
+[06:29:27] Sending response: {"syntax_fundamentals":71,"control_flow_logic":19,"data_structures":79,"oop_design":145,"algorithms_complexity":51,"debugging_problem_solving":30}
+[06:29:27] ===== END =====
+
+[06:29:36] ===== New Request =====
+[06:29:36] Processing request for user_id = 7
+[06:29:36] DEBUG: Total rows in user_matrix = 4
+[06:29:36] DEBUG: ROW: {"user_id":"3","syntax_fundamentals":"17","control_flow_logic":"24","data_structures":"65","oop_design":"80","algorithms_complexity":"99","debugging_problem_solving":"32"}
+[06:29:36] DEBUG: ROW: {"user_id":"6","syntax_fundamentals":"98","control_flow_logic":"25","data_structures":"16","oop_design":"96","algorithms_complexity":"24","debugging_problem_solving":"7"}
+[06:29:36] DEBUG: ROW: {"user_id":"7","syntax_fundamentals":"71","control_flow_logic":"19","data_structures":"79","oop_design":"145","algorithms_complexity":"51","debugging_problem_solving":"30"}
+[06:29:36] DEBUG: ROW: {"user_id":"8","syntax_fundamentals":"0","control_flow_logic":"0","data_structures":"0","oop_design":"0","algorithms_complexity":"0","debugging_problem_solving":"0"}
+[06:29:36] Fetched existing data for user_id=7: {"user_id":7,"syntax_fundamentals":71,"control_flow_logic":19,"data_structures":79,"oop_design":145,"algorithms_complexity":51,"debugging_problem_solving":30}
+[06:29:36] Sending response: {"syntax_fundamentals":71,"control_flow_logic":19,"data_structures":79,"oop_design":145,"algorithms_complexity":51,"debugging_problem_solving":30}
+[06:29:36] ===== END =====
+
+[06:34:56] ===== New Request =====
+[06:34:56] Processing request for user_id = 9
+[06:34:56] DEBUG: Total rows in user_matrix = 4
+[06:34:56] DEBUG: ROW: {"user_id":"3","syntax_fundamentals":"17","control_flow_logic":"24","data_structures":"65","oop_design":"80","algorithms_complexity":"99","debugging_problem_solving":"32"}
+[06:34:56] DEBUG: ROW: {"user_id":"6","syntax_fundamentals":"98","control_flow_logic":"25","data_structures":"16","oop_design":"96","algorithms_complexity":"24","debugging_problem_solving":"7"}
+[06:34:56] DEBUG: ROW: {"user_id":"8","syntax_fundamentals":"0","control_flow_logic":"0","data_structures":"0","oop_design":"0","algorithms_complexity":"0","debugging_problem_solving":"0"}
+[06:34:56] DEBUG: ROW: {"user_id":"9","syntax_fundamentals":"0","control_flow_logic":"0","data_structures":"0","oop_design":"0","algorithms_complexity":"0","debugging_problem_solving":"0"}
+[06:34:56] Fetched existing data for user_id=9: {"user_id":9,"syntax_fundamentals":0,"control_flow_logic":0,"data_structures":0,"oop_design":0,"algorithms_complexity":0,"debugging_problem_solving":0}
+[06:34:56] Sending response: {"syntax_fundamentals":0,"control_flow_logic":0,"data_structures":0,"oop_design":0,"algorithms_complexity":0,"debugging_problem_solving":0}
+[06:34:56] ===== END =====
+
+[06:35:27] ===== New Request =====
+[06:35:27] Processing request for user_id = 9
+[06:35:27] DEBUG: Total rows in user_matrix = 4
+[06:35:27] DEBUG: ROW: {"user_id":"3","syntax_fundamentals":"17","control_flow_logic":"24","data_structures":"65","oop_design":"80","algorithms_complexity":"99","debugging_problem_solving":"32"}
+[06:35:27] DEBUG: ROW: {"user_id":"6","syntax_fundamentals":"98","control_flow_logic":"25","data_structures":"16","oop_design":"96","algorithms_complexity":"24","debugging_problem_solving":"7"}
+[06:35:27] DEBUG: ROW: {"user_id":"8","syntax_fundamentals":"0","control_flow_logic":"0","data_structures":"0","oop_design":"0","algorithms_complexity":"0","debugging_problem_solving":"0"}
+[06:35:27] DEBUG: ROW: {"user_id":"9","syntax_fundamentals":"0","control_flow_logic":"0","data_structures":"0","oop_design":"0","algorithms_complexity":"0","debugging_problem_solving":"0"}
+[06:35:27] Fetched existing data for user_id=9: {"user_id":9,"syntax_fundamentals":0,"control_flow_logic":0,"data_structures":0,"oop_design":0,"algorithms_complexity":0,"debugging_problem_solving":0}
+[06:35:27] Sending response: {"syntax_fundamentals":0,"control_flow_logic":0,"data_structures":0,"oop_design":0,"algorithms_complexity":0,"debugging_problem_solving":0}
+[06:35:27] ===== END =====
+
+[06:35:56] ===== New Request =====
+[06:35:56] Processing request for user_id = 9
+[06:35:56] DEBUG: Total rows in user_matrix = 4
+[06:35:56] DEBUG: ROW: {"user_id":"3","syntax_fundamentals":"17","control_flow_logic":"24","data_structures":"65","oop_design":"80","algorithms_complexity":"99","debugging_problem_solving":"32"}
+[06:35:56] DEBUG: ROW: {"user_id":"6","syntax_fundamentals":"98","control_flow_logic":"25","data_structures":"16","oop_design":"96","algorithms_complexity":"24","debugging_problem_solving":"7"}
+[06:35:56] DEBUG: ROW: {"user_id":"8","syntax_fundamentals":"0","control_flow_logic":"0","data_structures":"0","oop_design":"0","algorithms_complexity":"0","debugging_problem_solving":"0"}
+[06:35:56] DEBUG: ROW: {"user_id":"9","syntax_fundamentals":"0","control_flow_logic":"0","data_structures":"0","oop_design":"0","algorithms_complexity":"0","debugging_problem_solving":"0"}
+[06:35:56] Fetched existing data for user_id=9: {"user_id":9,"syntax_fundamentals":0,"control_flow_logic":0,"data_structures":0,"oop_design":0,"algorithms_complexity":0,"debugging_problem_solving":0}
+[06:35:56] Sending response: {"syntax_fundamentals":0,"control_flow_logic":0,"data_structures":0,"oop_design":0,"algorithms_complexity":0,"debugging_problem_solving":0}
+[06:35:56] ===== END =====
+
+[06:36:15] ===== New Request =====
+[06:36:15] Processing request for user_id = 9
+[06:36:15] DEBUG: Total rows in user_matrix = 4
+[06:36:15] DEBUG: ROW: {"user_id":"3","syntax_fundamentals":"17","control_flow_logic":"24","data_structures":"65","oop_design":"80","algorithms_complexity":"99","debugging_problem_solving":"32"}
+[06:36:15] DEBUG: ROW: {"user_id":"6","syntax_fundamentals":"98","control_flow_logic":"25","data_structures":"16","oop_design":"96","algorithms_complexity":"24","debugging_problem_solving":"7"}
+[06:36:15] DEBUG: ROW: {"user_id":"8","syntax_fundamentals":"0","control_flow_logic":"0","data_structures":"0","oop_design":"0","algorithms_complexity":"0","debugging_problem_solving":"0"}
+[06:36:15] DEBUG: ROW: {"user_id":"9","syntax_fundamentals":"0","control_flow_logic":"0","data_structures":"0","oop_design":"0","algorithms_complexity":"0","debugging_problem_solving":"0"}
+[06:36:15] Fetched existing data for user_id=9: {"user_id":9,"syntax_fundamentals":0,"control_flow_logic":0,"data_structures":0,"oop_design":0,"algorithms_complexity":0,"debugging_problem_solving":0}
+[06:36:15] Sending response: {"syntax_fundamentals":0,"control_flow_logic":0,"data_structures":0,"oop_design":0,"algorithms_complexity":0,"debugging_problem_solving":0}
+[06:36:15] ===== END =====
+
+[06:36:45] ===== New Request =====
+[06:36:45] Processing request for user_id = 9
+[06:36:45] DEBUG: Total rows in user_matrix = 4
+[06:36:45] DEBUG: ROW: {"user_id":"3","syntax_fundamentals":"17","control_flow_logic":"24","data_structures":"65","oop_design":"80","algorithms_complexity":"99","debugging_problem_solving":"32"}
+[06:36:45] DEBUG: ROW: {"user_id":"6","syntax_fundamentals":"98","control_flow_logic":"25","data_structures":"16","oop_design":"96","algorithms_complexity":"24","debugging_problem_solving":"7"}
+[06:36:45] DEBUG: ROW: {"user_id":"8","syntax_fundamentals":"0","control_flow_logic":"0","data_structures":"0","oop_design":"0","algorithms_complexity":"0","debugging_problem_solving":"0"}
+[06:36:45] DEBUG: ROW: {"user_id":"9","syntax_fundamentals":"0","control_flow_logic":"0","data_structures":"0","oop_design":"0","algorithms_complexity":"0","debugging_problem_solving":"0"}
+[06:36:45] Fetched existing data for user_id=9: {"user_id":9,"syntax_fundamentals":0,"control_flow_logic":0,"data_structures":0,"oop_design":0,"algorithms_complexity":0,"debugging_problem_solving":0}
+[06:36:45] Sending response: {"syntax_fundamentals":0,"control_flow_logic":0,"data_structures":0,"oop_design":0,"algorithms_complexity":0,"debugging_problem_solving":0}
+[06:36:45] ===== END =====
+
+[06:37:15] ===== New Request =====
+[06:37:15] Processing request for user_id = 9
+[06:37:15] DEBUG: Total rows in user_matrix = 4
+[06:37:15] DEBUG: ROW: {"user_id":"3","syntax_fundamentals":"17","control_flow_logic":"24","data_structures":"65","oop_design":"80","algorithms_complexity":"99","debugging_problem_solving":"32"}
+[06:37:15] DEBUG: ROW: {"user_id":"6","syntax_fundamentals":"98","control_flow_logic":"25","data_structures":"16","oop_design":"96","algorithms_complexity":"24","debugging_problem_solving":"7"}
+[06:37:15] DEBUG: ROW: {"user_id":"8","syntax_fundamentals":"0","control_flow_logic":"0","data_structures":"0","oop_design":"0","algorithms_complexity":"0","debugging_problem_solving":"0"}
+[06:37:15] DEBUG: ROW: {"user_id":"9","syntax_fundamentals":"0","control_flow_logic":"0","data_structures":"0","oop_design":"0","algorithms_complexity":"0","debugging_problem_solving":"0"}
+[06:37:15] Fetched existing data for user_id=9: {"user_id":9,"syntax_fundamentals":0,"control_flow_logic":0,"data_structures":0,"oop_design":0,"algorithms_complexity":0,"debugging_problem_solving":0}
+[06:37:15] Sending response: {"syntax_fundamentals":0,"control_flow_logic":0,"data_structures":0,"oop_design":0,"algorithms_complexity":0,"debugging_problem_solving":0}
+[06:37:15] ===== END =====
+
+[06:37:45] ===== New Request =====
+[06:37:45] Processing request for user_id = 9
+[06:37:45] DEBUG: Total rows in user_matrix = 4
+[06:37:45] DEBUG: ROW: {"user_id":"3","syntax_fundamentals":"17","control_flow_logic":"24","data_structures":"65","oop_design":"80","algorithms_complexity":"99","debugging_problem_solving":"32"}
+[06:37:45] DEBUG: ROW: {"user_id":"6","syntax_fundamentals":"98","control_flow_logic":"25","data_structures":"16","oop_design":"96","algorithms_complexity":"24","debugging_problem_solving":"7"}
+[06:37:45] DEBUG: ROW: {"user_id":"8","syntax_fundamentals":"0","control_flow_logic":"0","data_structures":"0","oop_design":"0","algorithms_complexity":"0","debugging_problem_solving":"0"}
+[06:37:45] DEBUG: ROW: {"user_id":"9","syntax_fundamentals":"0","control_flow_logic":"0","data_structures":"0","oop_design":"0","algorithms_complexity":"0","debugging_problem_solving":"0"}
+[06:37:45] Fetched existing data for user_id=9: {"user_id":9,"syntax_fundamentals":0,"control_flow_logic":0,"data_structures":0,"oop_design":0,"algorithms_complexity":0,"debugging_problem_solving":0}
+[06:37:45] Sending response: {"syntax_fundamentals":0,"control_flow_logic":0,"data_structures":0,"oop_design":0,"algorithms_complexity":0,"debugging_problem_solving":0}
+[06:37:45] ===== END =====
+
+[06:38:15] ===== New Request =====
+[06:38:15] Processing request for user_id = 9
+[06:38:15] DEBUG: Total rows in user_matrix = 4
+[06:38:15] DEBUG: ROW: {"user_id":"3","syntax_fundamentals":"17","control_flow_logic":"24","data_structures":"65","oop_design":"80","algorithms_complexity":"99","debugging_problem_solving":"32"}
+[06:38:15] DEBUG: ROW: {"user_id":"6","syntax_fundamentals":"98","control_flow_logic":"25","data_structures":"16","oop_design":"96","algorithms_complexity":"24","debugging_problem_solving":"7"}
+[06:38:15] DEBUG: ROW: {"user_id":"8","syntax_fundamentals":"0","control_flow_logic":"0","data_structures":"0","oop_design":"0","algorithms_complexity":"0","debugging_problem_solving":"0"}
+[06:38:15] DEBUG: ROW: {"user_id":"9","syntax_fundamentals":"0","control_flow_logic":"0","data_structures":"0","oop_design":"0","algorithms_complexity":"0","debugging_problem_solving":"0"}
+[06:38:15] Fetched existing data for user_id=9: {"user_id":9,"syntax_fundamentals":0,"control_flow_logic":0,"data_structures":0,"oop_design":0,"algorithms_complexity":0,"debugging_problem_solving":0}
+[06:38:15] Sending response: {"syntax_fundamentals":0,"control_flow_logic":0,"data_structures":0,"oop_design":0,"algorithms_complexity":0,"debugging_problem_solving":0}
+[06:38:15] ===== END =====
+
+[06:38:28] ===== New Request =====
+[06:38:28] Processing request for user_id = 9
+[06:38:28] DEBUG: Total rows in user_matrix = 4
+[06:38:28] DEBUG: ROW: {"user_id":"3","syntax_fundamentals":"17","control_flow_logic":"24","data_structures":"65","oop_design":"80","algorithms_complexity":"99","debugging_problem_solving":"32"}
+[06:38:28] DEBUG: ROW: {"user_id":"6","syntax_fundamentals":"98","control_flow_logic":"25","data_structures":"16","oop_design":"96","algorithms_complexity":"24","debugging_problem_solving":"7"}
+[06:38:28] DEBUG: ROW: {"user_id":"8","syntax_fundamentals":"0","control_flow_logic":"0","data_structures":"0","oop_design":"0","algorithms_complexity":"0","debugging_problem_solving":"0"}
+[06:38:28] DEBUG: ROW: {"user_id":"9","syntax_fundamentals":"0","control_flow_logic":"0","data_structures":"0","oop_design":"0","algorithms_complexity":"0","debugging_problem_solving":"0"}
+[06:38:28] Fetched existing data for user_id=9: {"user_id":9,"syntax_fundamentals":0,"control_flow_logic":0,"data_structures":0,"oop_design":0,"algorithms_complexity":0,"debugging_problem_solving":0}
+[06:38:28] Sending response: {"syntax_fundamentals":0,"control_flow_logic":0,"data_structures":0,"oop_design":0,"algorithms_complexity":0,"debugging_problem_solving":0}
+[06:38:28] ===== END =====
+
+[06:38:32] ===== New Request =====
+[06:38:32] Processing request for user_id = 9
+[06:38:32] DEBUG: Total rows in user_matrix = 4
+[06:38:32] DEBUG: ROW: {"user_id":"3","syntax_fundamentals":"17","control_flow_logic":"24","data_structures":"65","oop_design":"80","algorithms_complexity":"99","debugging_problem_solving":"32"}
+[06:38:32] DEBUG: ROW: {"user_id":"6","syntax_fundamentals":"98","control_flow_logic":"25","data_structures":"16","oop_design":"96","algorithms_complexity":"24","debugging_problem_solving":"7"}
+[06:38:32] DEBUG: ROW: {"user_id":"8","syntax_fundamentals":"0","control_flow_logic":"0","data_structures":"0","oop_design":"0","algorithms_complexity":"0","debugging_problem_solving":"0"}
+[06:38:32] DEBUG: ROW: {"user_id":"9","syntax_fundamentals":"0","control_flow_logic":"0","data_structures":"0","oop_design":"0","algorithms_complexity":"0","debugging_problem_solving":"0"}
+[06:38:32] Fetched existing data for user_id=9: {"user_id":9,"syntax_fundamentals":0,"control_flow_logic":0,"data_structures":0,"oop_design":0,"algorithms_complexity":0,"debugging_problem_solving":0}
+[06:38:32] Sending response: {"syntax_fundamentals":0,"control_flow_logic":0,"data_structures":0,"oop_design":0,"algorithms_complexity":0,"debugging_problem_solving":0}
+[06:38:32] ===== END =====
+
+[06:38:43] ===== New Request =====
+[06:38:43] Processing request for user_id = 9
+[06:38:43] DEBUG: Total rows in user_matrix = 4
+[06:38:43] DEBUG: ROW: {"user_id":"3","syntax_fundamentals":"17","control_flow_logic":"24","data_structures":"65","oop_design":"80","algorithms_complexity":"99","debugging_problem_solving":"32"}
+[06:38:43] DEBUG: ROW: {"user_id":"6","syntax_fundamentals":"98","control_flow_logic":"25","data_structures":"16","oop_design":"96","algorithms_complexity":"24","debugging_problem_solving":"7"}
+[06:38:43] DEBUG: ROW: {"user_id":"8","syntax_fundamentals":"0","control_flow_logic":"0","data_structures":"0","oop_design":"0","algorithms_complexity":"0","debugging_problem_solving":"0"}
+[06:38:43] DEBUG: ROW: {"user_id":"9","syntax_fundamentals":"0","control_flow_logic":"0","data_structures":"0","oop_design":"0","algorithms_complexity":"0","debugging_problem_solving":"0"}
+[06:38:43] Fetched existing data for user_id=9: {"user_id":9,"syntax_fundamentals":0,"control_flow_logic":0,"data_structures":0,"oop_design":0,"algorithms_complexity":0,"debugging_problem_solving":0}
+[06:38:43] Sending response: {"syntax_fundamentals":0,"control_flow_logic":0,"data_structures":0,"oop_design":0,"algorithms_complexity":0,"debugging_problem_solving":0}
+[06:38:43] ===== END =====
+
+[06:39:14] ===== New Request =====
+[06:39:14] Processing request for user_id = 9
+[06:39:14] DEBUG: Total rows in user_matrix = 4
+[06:39:14] DEBUG: ROW: {"user_id":"3","syntax_fundamentals":"17","control_flow_logic":"24","data_structures":"65","oop_design":"80","algorithms_complexity":"99","debugging_problem_solving":"32"}
+[06:39:14] DEBUG: ROW: {"user_id":"6","syntax_fundamentals":"98","control_flow_logic":"25","data_structures":"16","oop_design":"96","algorithms_complexity":"24","debugging_problem_solving":"7"}
+[06:39:14] DEBUG: ROW: {"user_id":"8","syntax_fundamentals":"0","control_flow_logic":"0","data_structures":"0","oop_design":"0","algorithms_complexity":"0","debugging_problem_solving":"0"}
+[06:39:14] DEBUG: ROW: {"user_id":"9","syntax_fundamentals":"0","control_flow_logic":"0","data_structures":"0","oop_design":"0","algorithms_complexity":"0","debugging_problem_solving":"0"}
+[06:39:14] Fetched existing data for user_id=9: {"user_id":9,"syntax_fundamentals":0,"control_flow_logic":0,"data_structures":0,"oop_design":0,"algorithms_complexity":0,"debugging_problem_solving":0}
+[06:39:14] Sending response: {"syntax_fundamentals":0,"control_flow_logic":0,"data_structures":0,"oop_design":0,"algorithms_complexity":0,"debugging_problem_solving":0}
+[06:39:14] ===== END =====
+
+[06:39:44] ===== New Request =====
+[06:39:44] Processing request for user_id = 9
+[06:39:44] DEBUG: Total rows in user_matrix = 4
+[06:39:44] DEBUG: ROW: {"user_id":"3","syntax_fundamentals":"17","control_flow_logic":"24","data_structures":"65","oop_design":"80","algorithms_complexity":"99","debugging_problem_solving":"32"}
+[06:39:44] DEBUG: ROW: {"user_id":"6","syntax_fundamentals":"98","control_flow_logic":"25","data_structures":"16","oop_design":"96","algorithms_complexity":"24","debugging_problem_solving":"7"}
+[06:39:44] DEBUG: ROW: {"user_id":"8","syntax_fundamentals":"0","control_flow_logic":"0","data_structures":"0","oop_design":"0","algorithms_complexity":"0","debugging_problem_solving":"0"}
+[06:39:44] DEBUG: ROW: {"user_id":"9","syntax_fundamentals":"0","control_flow_logic":"0","data_structures":"0","oop_design":"0","algorithms_complexity":"0","debugging_problem_solving":"0"}
+[06:39:44] Fetched existing data for user_id=9: {"user_id":9,"syntax_fundamentals":0,"control_flow_logic":0,"data_structures":0,"oop_design":0,"algorithms_complexity":0,"debugging_problem_solving":0}
+[06:39:44] Sending response: {"syntax_fundamentals":0,"control_flow_logic":0,"data_structures":0,"oop_design":0,"algorithms_complexity":0,"debugging_problem_solving":0}
+[06:39:44] ===== END =====
+
+[06:40:14] ===== New Request =====
+[06:40:14] Processing request for user_id = 9
+[06:40:14] DEBUG: Total rows in user_matrix = 4
+[06:40:14] DEBUG: ROW: {"user_id":"3","syntax_fundamentals":"17","control_flow_logic":"24","data_structures":"65","oop_design":"80","algorithms_complexity":"99","debugging_problem_solving":"32"}
+[06:40:14] DEBUG: ROW: {"user_id":"6","syntax_fundamentals":"98","control_flow_logic":"25","data_structures":"16","oop_design":"96","algorithms_complexity":"24","debugging_problem_solving":"7"}
+[06:40:14] DEBUG: ROW: {"user_id":"8","syntax_fundamentals":"0","control_flow_logic":"0","data_structures":"0","oop_design":"0","algorithms_complexity":"0","debugging_problem_solving":"0"}
+[06:40:14] DEBUG: ROW: {"user_id":"9","syntax_fundamentals":"0","control_flow_logic":"0","data_structures":"0","oop_design":"0","algorithms_complexity":"0","debugging_problem_solving":"0"}
+[06:40:14] Fetched existing data for user_id=9: {"user_id":9,"syntax_fundamentals":0,"control_flow_logic":0,"data_structures":0,"oop_design":0,"algorithms_complexity":0,"debugging_problem_solving":0}
+[06:40:14] Sending response: {"syntax_fundamentals":0,"control_flow_logic":0,"data_structures":0,"oop_design":0,"algorithms_complexity":0,"debugging_problem_solving":0}
+[06:40:14] ===== END =====
+
+[06:40:43] ===== New Request =====
+[06:40:43] Processing request for user_id = 9
+[06:40:43] DEBUG: Total rows in user_matrix = 4
+[06:40:43] DEBUG: ROW: {"user_id":"3","syntax_fundamentals":"17","control_flow_logic":"24","data_structures":"65","oop_design":"80","algorithms_complexity":"99","debugging_problem_solving":"32"}
+[06:40:43] DEBUG: ROW: {"user_id":"6","syntax_fundamentals":"98","control_flow_logic":"25","data_structures":"16","oop_design":"96","algorithms_complexity":"24","debugging_problem_solving":"7"}
+[06:40:43] DEBUG: ROW: {"user_id":"8","syntax_fundamentals":"0","control_flow_logic":"0","data_structures":"0","oop_design":"0","algorithms_complexity":"0","debugging_problem_solving":"0"}
+[06:40:43] DEBUG: ROW: {"user_id":"9","syntax_fundamentals":"0","control_flow_logic":"0","data_structures":"0","oop_design":"0","algorithms_complexity":"0","debugging_problem_solving":"0"}
+[06:40:43] Fetched existing data for user_id=9: {"user_id":9,"syntax_fundamentals":0,"control_flow_logic":0,"data_structures":0,"oop_design":0,"algorithms_complexity":0,"debugging_problem_solving":0}
+[06:40:43] Sending response: {"syntax_fundamentals":0,"control_flow_logic":0,"data_structures":0,"oop_design":0,"algorithms_complexity":0,"debugging_problem_solving":0}
+[06:40:43] ===== END =====
+
+[06:40:43] ===== New Request =====
+[06:40:43] Processing request for user_id = 9
+[06:40:43] DEBUG: Total rows in user_matrix = 4
+[06:40:43] DEBUG: ROW: {"user_id":"3","syntax_fundamentals":"17","control_flow_logic":"24","data_structures":"65","oop_design":"80","algorithms_complexity":"99","debugging_problem_solving":"32"}
+[06:40:43] DEBUG: ROW: {"user_id":"6","syntax_fundamentals":"98","control_flow_logic":"25","data_structures":"16","oop_design":"96","algorithms_complexity":"24","debugging_problem_solving":"7"}
+[06:40:43] DEBUG: ROW: {"user_id":"8","syntax_fundamentals":"0","control_flow_logic":"0","data_structures":"0","oop_design":"0","algorithms_complexity":"0","debugging_problem_solving":"0"}
+[06:40:43] DEBUG: ROW: {"user_id":"9","syntax_fundamentals":"0","control_flow_logic":"0","data_structures":"0","oop_design":"0","algorithms_complexity":"0","debugging_problem_solving":"0"}
+[06:40:43] Fetched existing data for user_id=9: {"user_id":9,"syntax_fundamentals":0,"control_flow_logic":0,"data_structures":0,"oop_design":0,"algorithms_complexity":0,"debugging_problem_solving":0}
+[06:40:43] Sending response: {"syntax_fundamentals":0,"control_flow_logic":0,"data_structures":0,"oop_design":0,"algorithms_complexity":0,"debugging_problem_solving":0}
+[06:40:43] ===== END =====
+
+[06:41:08] ===== New Request =====
+[06:41:08] Processing request for user_id = 9
+[06:41:08] DEBUG: Total rows in user_matrix = 4
+[06:41:08] DEBUG: ROW: {"user_id":"3","syntax_fundamentals":"17","control_flow_logic":"24","data_structures":"65","oop_design":"80","algorithms_complexity":"99","debugging_problem_solving":"32"}
+[06:41:08] DEBUG: ROW: {"user_id":"6","syntax_fundamentals":"98","control_flow_logic":"25","data_structures":"16","oop_design":"96","algorithms_complexity":"24","debugging_problem_solving":"7"}
+[06:41:08] DEBUG: ROW: {"user_id":"8","syntax_fundamentals":"0","control_flow_logic":"0","data_structures":"0","oop_design":"0","algorithms_complexity":"0","debugging_problem_solving":"0"}
+[06:41:08] DEBUG: ROW: {"user_id":"9","syntax_fundamentals":"0","control_flow_logic":"0","data_structures":"0","oop_design":"0","algorithms_complexity":"0","debugging_problem_solving":"0"}
+[06:41:08] Fetched existing data for user_id=9: {"user_id":9,"syntax_fundamentals":0,"control_flow_logic":0,"data_structures":0,"oop_design":0,"algorithms_complexity":0,"debugging_problem_solving":0}
+[06:41:08] Sending response: {"syntax_fundamentals":0,"control_flow_logic":0,"data_structures":0,"oop_design":0,"algorithms_complexity":0,"debugging_problem_solving":0}
+[06:41:08] ===== END =====
+
+[06:41:38] ===== New Request =====
+[06:41:38] Processing request for user_id = 9
+[06:41:38] DEBUG: Total rows in user_matrix = 4
+[06:41:38] DEBUG: ROW: {"user_id":"3","syntax_fundamentals":"17","control_flow_logic":"24","data_structures":"65","oop_design":"80","algorithms_complexity":"99","debugging_problem_solving":"32"}
+[06:41:38] DEBUG: ROW: {"user_id":"6","syntax_fundamentals":"98","control_flow_logic":"25","data_structures":"16","oop_design":"96","algorithms_complexity":"24","debugging_problem_solving":"7"}
+[06:41:38] DEBUG: ROW: {"user_id":"8","syntax_fundamentals":"0","control_flow_logic":"0","data_structures":"0","oop_design":"0","algorithms_complexity":"0","debugging_problem_solving":"0"}
+[06:41:38] DEBUG: ROW: {"user_id":"9","syntax_fundamentals":"0","control_flow_logic":"0","data_structures":"0","oop_design":"0","algorithms_complexity":"0","debugging_problem_solving":"0"}
+[06:41:38] Fetched existing data for user_id=9: {"user_id":9,"syntax_fundamentals":0,"control_flow_logic":0,"data_structures":0,"oop_design":0,"algorithms_complexity":0,"debugging_problem_solving":0}
+[06:41:38] Sending response: {"syntax_fundamentals":0,"control_flow_logic":0,"data_structures":0,"oop_design":0,"algorithms_complexity":0,"debugging_problem_solving":0}
+[06:41:38] ===== END =====
+
+[06:42:08] ===== New Request =====
+[06:42:08] Processing request for user_id = 9
+[06:42:08] DEBUG: Total rows in user_matrix = 4
+[06:42:08] DEBUG: ROW: {"user_id":"3","syntax_fundamentals":"17","control_flow_logic":"24","data_structures":"65","oop_design":"80","algorithms_complexity":"99","debugging_problem_solving":"32"}
+[06:42:08] DEBUG: ROW: {"user_id":"6","syntax_fundamentals":"98","control_flow_logic":"25","data_structures":"16","oop_design":"96","algorithms_complexity":"24","debugging_problem_solving":"7"}
+[06:42:08] DEBUG: ROW: {"user_id":"8","syntax_fundamentals":"0","control_flow_logic":"0","data_structures":"0","oop_design":"0","algorithms_complexity":"0","debugging_problem_solving":"0"}
+[06:42:08] DEBUG: ROW: {"user_id":"9","syntax_fundamentals":"0","control_flow_logic":"0","data_structures":"0","oop_design":"0","algorithms_complexity":"0","debugging_problem_solving":"0"}
+[06:42:08] Fetched existing data for user_id=9: {"user_id":9,"syntax_fundamentals":0,"control_flow_logic":0,"data_structures":0,"oop_design":0,"algorithms_complexity":0,"debugging_problem_solving":0}
+[06:42:08] Sending response: {"syntax_fundamentals":0,"control_flow_logic":0,"data_structures":0,"oop_design":0,"algorithms_complexity":0,"debugging_problem_solving":0}
+[06:42:08] ===== END =====
+
+[06:42:39] ===== New Request =====
+[06:42:39] Processing request for user_id = 9
+[06:42:39] DEBUG: Total rows in user_matrix = 4
+[06:42:39] DEBUG: ROW: {"user_id":"3","syntax_fundamentals":"17","control_flow_logic":"24","data_structures":"65","oop_design":"80","algorithms_complexity":"99","debugging_problem_solving":"32"}
+[06:42:39] DEBUG: ROW: {"user_id":"6","syntax_fundamentals":"98","control_flow_logic":"25","data_structures":"16","oop_design":"96","algorithms_complexity":"24","debugging_problem_solving":"7"}
+[06:42:39] DEBUG: ROW: {"user_id":"8","syntax_fundamentals":"0","control_flow_logic":"0","data_structures":"0","oop_design":"0","algorithms_complexity":"0","debugging_problem_solving":"0"}
+[06:42:39] DEBUG: ROW: {"user_id":"9","syntax_fundamentals":"0","control_flow_logic":"0","data_structures":"0","oop_design":"0","algorithms_complexity":"0","debugging_problem_solving":"0"}
+[06:42:39] Fetched existing data for user_id=9: {"user_id":9,"syntax_fundamentals":0,"control_flow_logic":0,"data_structures":0,"oop_design":0,"algorithms_complexity":0,"debugging_problem_solving":0}
+[06:42:39] Sending response: {"syntax_fundamentals":0,"control_flow_logic":0,"data_structures":0,"oop_design":0,"algorithms_complexity":0,"debugging_problem_solving":0}
+[06:42:39] ===== END =====
+
+[06:43:09] ===== New Request =====
+[06:43:09] Processing request for user_id = 9
+[06:43:09] DEBUG: Total rows in user_matrix = 4
+[06:43:09] DEBUG: ROW: {"user_id":"3","syntax_fundamentals":"17","control_flow_logic":"24","data_structures":"65","oop_design":"80","algorithms_complexity":"99","debugging_problem_solving":"32"}
+[06:43:09] DEBUG: ROW: {"user_id":"6","syntax_fundamentals":"98","control_flow_logic":"25","data_structures":"16","oop_design":"96","algorithms_complexity":"24","debugging_problem_solving":"7"}
+[06:43:09] DEBUG: ROW: {"user_id":"8","syntax_fundamentals":"0","control_flow_logic":"0","data_structures":"0","oop_design":"0","algorithms_complexity":"0","debugging_problem_solving":"0"}
+[06:43:09] DEBUG: ROW: {"user_id":"9","syntax_fundamentals":"0","control_flow_logic":"0","data_structures":"0","oop_design":"0","algorithms_complexity":"0","debugging_problem_solving":"0"}
+[06:43:09] Fetched existing data for user_id=9: {"user_id":9,"syntax_fundamentals":0,"control_flow_logic":0,"data_structures":0,"oop_design":0,"algorithms_complexity":0,"debugging_problem_solving":0}
+[06:43:09] Sending response: {"syntax_fundamentals":0,"control_flow_logic":0,"data_structures":0,"oop_design":0,"algorithms_complexity":0,"debugging_problem_solving":0}
+[06:43:09] ===== END =====
+
+[06:43:39] ===== New Request =====
+[06:43:39] Processing request for user_id = 9
+[06:43:39] DEBUG: Total rows in user_matrix = 4
+[06:43:39] DEBUG: ROW: {"user_id":"3","syntax_fundamentals":"17","control_flow_logic":"24","data_structures":"65","oop_design":"80","algorithms_complexity":"99","debugging_problem_solving":"32"}
+[06:43:39] DEBUG: ROW: {"user_id":"6","syntax_fundamentals":"98","control_flow_logic":"25","data_structures":"16","oop_design":"96","algorithms_complexity":"24","debugging_problem_solving":"7"}
+[06:43:39] DEBUG: ROW: {"user_id":"8","syntax_fundamentals":"0","control_flow_logic":"0","data_structures":"0","oop_design":"0","algorithms_complexity":"0","debugging_problem_solving":"0"}
+[06:43:39] DEBUG: ROW: {"user_id":"9","syntax_fundamentals":"0","control_flow_logic":"0","data_structures":"0","oop_design":"0","algorithms_complexity":"0","debugging_problem_solving":"0"}
+[06:43:39] Fetched existing data for user_id=9: {"user_id":9,"syntax_fundamentals":0,"control_flow_logic":0,"data_structures":0,"oop_design":0,"algorithms_complexity":0,"debugging_problem_solving":0}
+[06:43:39] Sending response: {"syntax_fundamentals":0,"control_flow_logic":0,"data_structures":0,"oop_design":0,"algorithms_complexity":0,"debugging_problem_solving":0}
+[06:43:39] ===== END =====
+
+[06:44:09] ===== New Request =====
+[06:44:09] Processing request for user_id = 9
+[06:44:09] DEBUG: Total rows in user_matrix = 4
+[06:44:09] DEBUG: ROW: {"user_id":"3","syntax_fundamentals":"17","control_flow_logic":"24","data_structures":"65","oop_design":"80","algorithms_complexity":"99","debugging_problem_solving":"32"}
+[06:44:09] DEBUG: ROW: {"user_id":"6","syntax_fundamentals":"98","control_flow_logic":"25","data_structures":"16","oop_design":"96","algorithms_complexity":"24","debugging_problem_solving":"7"}
+[06:44:09] DEBUG: ROW: {"user_id":"8","syntax_fundamentals":"0","control_flow_logic":"0","data_structures":"0","oop_design":"0","algorithms_complexity":"0","debugging_problem_solving":"0"}
+[06:44:09] DEBUG: ROW: {"user_id":"9","syntax_fundamentals":"0","control_flow_logic":"0","data_structures":"0","oop_design":"0","algorithms_complexity":"0","debugging_problem_solving":"0"}
+[06:44:09] Fetched existing data for user_id=9: {"user_id":9,"syntax_fundamentals":0,"control_flow_logic":0,"data_structures":0,"oop_design":0,"algorithms_complexity":0,"debugging_problem_solving":0}
+[06:44:09] Sending response: {"syntax_fundamentals":0,"control_flow_logic":0,"data_structures":0,"oop_design":0,"algorithms_complexity":0,"debugging_problem_solving":0}
+[06:44:09] ===== END =====
+
+[06:44:39] ===== New Request =====
+[06:44:39] Processing request for user_id = 9
+[06:44:39] DEBUG: Total rows in user_matrix = 4
+[06:44:39] DEBUG: ROW: {"user_id":"3","syntax_fundamentals":"17","control_flow_logic":"24","data_structures":"65","oop_design":"80","algorithms_complexity":"99","debugging_problem_solving":"32"}
+[06:44:39] DEBUG: ROW: {"user_id":"6","syntax_fundamentals":"98","control_flow_logic":"25","data_structures":"16","oop_design":"96","algorithms_complexity":"24","debugging_problem_solving":"7"}
+[06:44:39] DEBUG: ROW: {"user_id":"8","syntax_fundamentals":"0","control_flow_logic":"0","data_structures":"0","oop_design":"0","algorithms_complexity":"0","debugging_problem_solving":"0"}
+[06:44:39] DEBUG: ROW: {"user_id":"9","syntax_fundamentals":"0","control_flow_logic":"0","data_structures":"0","oop_design":"0","algorithms_complexity":"0","debugging_problem_solving":"0"}
+[06:44:39] Fetched existing data for user_id=9: {"user_id":9,"syntax_fundamentals":0,"control_flow_logic":0,"data_structures":0,"oop_design":0,"algorithms_complexity":0,"debugging_problem_solving":0}
+[06:44:39] Sending response: {"syntax_fundamentals":0,"control_flow_logic":0,"data_structures":0,"oop_design":0,"algorithms_complexity":0,"debugging_problem_solving":0}
+[06:44:39] ===== END =====
+
+[06:45:08] ===== New Request =====
+[06:45:08] Processing request for user_id = 9
+[06:45:08] DEBUG: Total rows in user_matrix = 4
+[06:45:08] DEBUG: ROW: {"user_id":"3","syntax_fundamentals":"17","control_flow_logic":"24","data_structures":"65","oop_design":"80","algorithms_complexity":"99","debugging_problem_solving":"32"}
+[06:45:08] DEBUG: ROW: {"user_id":"6","syntax_fundamentals":"98","control_flow_logic":"25","data_structures":"16","oop_design":"96","algorithms_complexity":"24","debugging_problem_solving":"7"}
+[06:45:08] DEBUG: ROW: {"user_id":"8","syntax_fundamentals":"0","control_flow_logic":"0","data_structures":"0","oop_design":"0","algorithms_complexity":"0","debugging_problem_solving":"0"}
+[06:45:08] DEBUG: ROW: {"user_id":"9","syntax_fundamentals":"0","control_flow_logic":"0","data_structures":"0","oop_design":"0","algorithms_complexity":"0","debugging_problem_solving":"0"}
+[06:45:08] Fetched existing data for user_id=9: {"user_id":9,"syntax_fundamentals":0,"control_flow_logic":0,"data_structures":0,"oop_design":0,"algorithms_complexity":0,"debugging_problem_solving":0}
+[06:45:08] Sending response: {"syntax_fundamentals":0,"control_flow_logic":0,"data_structures":0,"oop_design":0,"algorithms_complexity":0,"debugging_problem_solving":0}
+[06:45:08] ===== END =====
+

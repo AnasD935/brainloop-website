@@ -19,7 +19,7 @@ function updateRadarChart(data) {
         ];
 
         const centerX = 105; // half of width
-        const centerY = 91;  // half of height
+        const centerY = 95;  // half of height
         const radius = 80;   // max radius inside hex
 
         // Flat-top hex angles in degrees: 0° = right, clockwise
